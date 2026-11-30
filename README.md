@@ -14,11 +14,12 @@ The local site runs at `http://localhost:4321`. Search (Pagefind) is built from 
 ## Checks
 
 ```bash
+npm test
 npm run typecheck
 npm run build
 ```
 
-The production build fails on broken internal links and anchors (starlight-links-validator), and on component part names (`scripts/check-part-names.mjs`).
+`npm test` runs the unit tests in `tests/` with Node's built-in runner, and runs again before every build. The production build fails on broken internal links and anchors (starlight-links-validator), and on component part names (`scripts/check-part-names.mjs`).
 
 ## Content structure
 

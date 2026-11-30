@@ -6,6 +6,7 @@ English documentation for docs.grillo.io, built with Astro Starlight. Pages live
 
 - `npm ci && npm run dev`: local site at http://localhost:4321 (search works only in a build: `npm run build && npm run preview`)
 - `npm run typecheck`
+- `npm test`: unit tests in `tests/` (Node's built-in runner; also run before every build)
 - `npm run build`: fails on broken internal links and anchors, and on component part names (below)
 
 ## Writing pages

@@ -5,12 +5,13 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "prebuild": "node scripts/check-part-names.mjs",
+    "prebuild": "node scripts/check-part-names.mjs && npm test",
     "check:part-names": "node scripts/check-part-names.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "typecheck": "astro check",
-    "astro": "astro"
+    "astro": "astro",
+    "test": "node --test 'tests/*.test.ts'"
   },
   "dependencies": {
     "@astrojs/react": "7.1.9",

@@ -33,18 +33,9 @@
 </grillo-search>
 
 <script>
-  type SubResult = { title: string; url: string; excerpt: string };
-  type ResultData = { url: string; excerpt: string; meta: { title?: string }; sub_results: SubResult[] };
-  type Pagefind = {
-    options: (o: object) => Promise<void>;
-    debouncedSearch: (q: string, o?: object, ms?: number) => Promise<{ results: { data: () => Promise<ResultData> }[] } | null>;
-  };
+  import { enterTarget, initialState, reduce, runSearch, type Option, type PagefindLike, type SearchEvent, type State } from './search-state';
 
-  const MAX_PAGES = 8;
-  const MAX_SECTIONS = 3;
-
-  // Pages are built as hardware/grillo-pulse.html, so Pagefind returns .html URLs; show the canonical one.
-  const canonical = (href: string) => href.replace(/(?:\/index)?\.html(?=#|$)/, '') || '/';
+  type Pagefind = PagefindLike & { options: (o: object) => Promise<void> };
 
   let pagefind: Promise<Pagefind> | undefined;
   const loadPagefind = () =>
@@ -55,39 +46,44 @@
       return pf;
     })());
 
+  const DEV_MESSAGE = 'Search works in a production build: npm run build && npm run preview';
+
   class GrilloSearch extends HTMLElement {
     input = this.querySelector('input')!;
     panel = this.querySelector<HTMLElement>('.gs-panel')!;
     list = this.querySelector<HTMLUListElement>('.gs-results')!;
     status = this.querySelector<HTMLElement>('.gs-status')!;
     clear = this.querySelector<HTMLButtonElement>('.gs-clear')!;
-    active = -1;
+    state: State = initialState;
+    dev = this.dataset.dev !== undefined;
+
+    dispatch = (e: SearchEvent) => {
+      const prev = this.state;
+      this.state = reduce(prev, e);
+      if (this.state !== prev) this.render(prev);
+    };
 
     connectedCallback() {
       const key = this.querySelector('.gs-key');
       if (key && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) key.textContent = '⌘ K';
 
       this.input.addEventListener('focus', () => {
-        if (this.dataset.dev === undefined) loadPagefind();
-        if (this.input.value.trim()) this.open();
+        if (!this.dev) loadPagefind();
+        this.dispatch({ type: 'focus' });
       });
-      this.input.addEventListener('input', () => {
-        this.clear.hidden = !this.input.value;
-        this.search(this.input.value.trim());
-      });
+      this.input.addEventListener('input', () => this.setQuery(this.input.value));
       this.clear.addEventListener('click', () => {
         this.input.value = '';
-        this.clear.hidden = true;
-        this.close();
+        this.setQuery('');
         this.input.focus();
       });
       this.input.addEventListener('keydown', (e) => this.onKey(e));
       this.list.addEventListener('mousemove', (e) => {
         const option = (e.target as Element).closest<HTMLElement>('[role=option]');
-        if (option) this.select(this.options().indexOf(option));
+        if (option) this.dispatch({ type: 'hover', index: Number(option.dataset.index) });
       });
       document.addEventListener('pointerdown', (e) => {
-        if (!this.contains(e.target as Node)) this.close();
+        if (!this.contains(e.target as Node) && this.state.open) this.dispatch({ type: 'dismiss' });
       });
       window.addEventListener('keydown', (e) => {
         const typing = e.target instanceof HTMLElement && e.target.matches('input, textarea, select, [contenteditable]');
@@ -99,114 +95,76 @@
       });
     }
 
-    async search(query: string) {
-      if (!query) return this.close();
-      if (this.dataset.dev !== undefined) {
-        return this.show([], 'Search works in a production build: npm run build && npm run preview');
-      }
-      const pf = await loadPagefind();
-      const found = await pf.debouncedSearch(query, {}, 150);
-      if (found === null || query !== this.input.value.trim()) return; // a newer search replaced this one
-      const pages = await Promise.all(found.results.slice(0, MAX_PAGES).map((r) => r.data()));
-      if (query !== this.input.value.trim()) return;
-      this.show(pages, pages.length ? '' : `No results for “${query}”.`);
-    }
-
-    show(pages: ResultData[], message: string) {
-      this.list.replaceChildren(...pages.flatMap((page) => this.renderPage(page)));
-      this.status.textContent = message;
-      this.status.hidden = !message;
-      this.active = -1;
-      this.input.removeAttribute('aria-activedescendant');
-      this.open();
-    }
-
-    renderPage(page: ResultData) {
-      const url = canonical(page.url);
-      const sections = page.sub_results
-        .filter((s) => canonical(s.url) !== url && !s.url.endsWith('#_top'))
-        .slice(0, MAX_SECTIONS);
-      const items = [this.option(url, page.meta.title ?? url, sections.length ? '' : page.excerpt, 'gs-page')];
-      for (const s of sections) items.push(this.option(canonical(s.url), s.title, s.excerpt, 'gs-section'));
-      return items;
-    }
-
-    option(href: string, title: string, excerptHtml: string, kind: string) {
-      const li = document.createElement('li');
-      li.setAttribute('role', 'presentation');
-      const a = document.createElement('a');
-      a.href = href;
-      a.className = `gs-option ${kind}`;
-      a.id = `gs-option-${this.list.childElementCount}-${Math.random().toString(36).slice(2, 7)}`;
-      a.setAttribute('role', 'option');
-      a.setAttribute('aria-selected', 'false');
-      a.tabIndex = -1;
-      const t = document.createElement('span');
-      t.className = 'gs-title';
-      t.textContent = title;
-      a.append(t);
-      if (excerptHtml) {
-        const x = document.createElement('span');
-        x.className = 'gs-excerpt';
-        x.innerHTML = excerptHtml; // Pagefind escapes page text and wraps matches in <mark>
-        a.append(x);
-      }
-      li.append(a);
-      return li;
-    }
-
-    options() {
-      return [...this.list.querySelectorAll<HTMLElement>('[role=option]')];
-    }
-
-    select(index: number) {
-      const options = this.options();
-      options.forEach((o, i) => o.setAttribute('aria-selected', String(i === index)));
-      this.active = index;
-      const current = options[index];
-      if (current) {
-        this.input.setAttribute('aria-activedescendant', current.id);
-        current.scrollIntoView({ block: 'nearest' });
-      } else {
-        this.input.removeAttribute('aria-activedescendant');
-      }
+    setQuery(value: string) {
+      this.clear.hidden = !value;
+      this.dispatch({ type: 'input', query: value });
+      const { query, gen } = this.state;
+      if (!query) return;
+      if (this.dev) this.dispatch({ type: 'results', gen, options: [], message: DEV_MESSAGE });
+      else runSearch(() => this.state, this.dispatch, loadPagefind(), query);
     }
 
     onKey(e: KeyboardEvent) {
-      const count = this.options().length;
-      if (e.key === 'ArrowDown' && count) {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
         e.preventDefault();
-        this.open();
-        this.select((this.active + 1) % count);
-      } else if (e.key === 'ArrowUp' && count) {
-        e.preventDefault();
-        this.select((this.active - 1 + count) % count);
+        this.dispatch({ type: 'move', delta: e.key === 'ArrowDown' ? 1 : -1 });
       } else if (e.key === 'Enter') {
-        const target = this.options()[this.active >= 0 ? this.active : 0] as HTMLAnchorElement | undefined;
-        if (target && !this.panel.hidden) {
+        const target = enterTarget(this.state);
+        if (target) {
           e.preventDefault();
           window.location.href = target.href;
         }
       } else if (e.key === 'Escape') {
-        if (!this.panel.hidden) this.close();
+        e.preventDefault(); // a search input would otherwise clear itself on Escape, dropping the results
+        if (this.state.open) this.dispatch({ type: 'dismiss' });
         else {
           this.input.value = '';
-          this.clear.hidden = true;
+          this.setQuery('');
           this.input.blur();
         }
       }
     }
 
-    open() {
-      if (!this.list.childElementCount && !this.status.textContent) return;
-      this.panel.hidden = false;
-      this.input.setAttribute('aria-expanded', 'true');
+    render(prev: State) {
+      const s = this.state;
+      if (s.options !== prev.options) this.list.replaceChildren(...s.options.map((o, i) => this.renderOption(o, i)));
+      const options = this.list.querySelectorAll<HTMLElement>('[role=option]');
+      options.forEach((o, i) => o.setAttribute('aria-selected', String(s.open && i === s.active)));
+      const active = s.open ? options[s.active] : undefined;
+      if (active) {
+        this.input.setAttribute('aria-activedescendant', active.id);
+        if (s.active !== prev.active) active.scrollIntoView({ block: 'nearest' });
+      } else {
+        this.input.removeAttribute('aria-activedescendant');
+      }
+      this.status.textContent = s.message;
+      this.status.hidden = !s.message;
+      this.panel.hidden = !s.open;
+      this.input.setAttribute('aria-expanded', String(s.open));
     }
 
-    close() {
-      this.panel.hidden = true;
-      this.input.setAttribute('aria-expanded', 'false');
-      this.select(-1);
+    renderOption(o: Option, index: number) {
+      const li = document.createElement('li');
+      li.setAttribute('role', 'presentation');
+      const a = document.createElement('a');
+      a.href = o.href;
+      a.className = `gs-option gs-${o.kind}`;
+      a.id = `gs-option-${this.state.gen}-${index}`;
+      a.dataset.index = String(index);
+      a.setAttribute('role', 'option');
+      a.tabIndex = -1;
+      const t = document.createElement('span');
+      t.className = 'gs-title';
+      t.textContent = o.title;
+      a.append(t);
+      if (o.excerpt) {
+        const x = document.createElement('span');
+        x.className = 'gs-excerpt';
+        x.innerHTML = o.excerpt; // Pagefind escapes page text and wraps matches in <mark>
+        a.append(x);
+      }
+      li.append(a);
+      return li;
     }
   }
 

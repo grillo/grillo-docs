@@ -8,12 +8,12 @@ Grillo decides whether an earthquake warrants an alert, from its automatic check
 
 <video controls preload="metadata" poster="/videos/dashboard/alerts.jpg" width="1280" height="720" style="width:100%;height:auto">
   <source src="/videos/dashboard/alerts.mp4" type="video/mp4" />
-  <track kind="subtitles" src="/videos/dashboard/alerts.en.vtt" srclang="en" label="English" default />
+  <track kind="subtitles" src="/videos/dashboard/alerts.en.vtt" srclang="en" label="English" />
   <track kind="subtitles" src="/videos/dashboard/alerts.fr.vtt" srclang="fr" label="Français" />
   <track kind="subtitles" src="/videos/dashboard/alerts.es.vtt" srclang="es" label="Español" />
 </video>
 
-*Earthquake alerts, 34 s, on sample data: what Grillo decided for each earthquake, how each alert was delivered, and the alert settings. Subtitles in English, French and Spanish (CC in the player).*
+*Earthquake alerts, 41 s, on sample data: what Grillo decided for each earthquake, how each alert was delivered, and the alert settings. Spoken in English; subtitles in English, French and Spanish (CC in the player).*
 
 ## Set up alerts
 

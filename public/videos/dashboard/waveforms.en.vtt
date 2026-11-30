@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:06.443
+Waveforms shows what a sensor recorded, over any time window.
+
+2
+00:00:06.443 --> 00:00:16.124
+Pick a sensor, and the channels to show: vertical, north and east.
+
+3
+00:00:16.124 --> 00:00:27.086
+Choose a span from ten seconds to thirty days, or zoom with the wheel and drag to pan.
+
+4
+00:00:27.087 --> 00:00:34.852
+The arrows step back and forward in time, by half the window.
+
+5
+00:00:34.852 --> 00:00:40.437
+Download saves the station, channels and window you are looking at.

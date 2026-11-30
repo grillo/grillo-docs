@@ -1,25 +1,25 @@
 WEBVTT
 
 1
-00:00:00.500 --> 00:00:07.020
+00:00:00.500 --> 00:00:06.690
 Esta es la vista en vivo. Cada rombo del mapa es un sensor de su red.
 
 2
-00:00:07.020 --> 00:00:14.451
+00:00:06.690 --> 00:00:14.360
 El panel lateral dice qué hace la red: vigilancia, detección o un sismo localizado.
 
 3
-00:00:14.451 --> 00:00:20.553
+00:00:14.360 --> 00:00:20.975
 Eventos lista los sismos que detectó su red, del más reciente al más antiguo.
 
 4
-00:00:20.553 --> 00:00:27.891
+00:00:20.975 --> 00:00:28.357
 Abra uno para ver dónde fue, su magnitud y qué sensores lo registraron.
 
 5
-00:00:27.891 --> 00:00:42.751
-Reproducir lo muestra de nuevo en el mapa, segundo a segundo, como lo vio la red.
+00:00:28.357 --> 00:00:43.348
+Repetir lo muestra de nuevo en el mapa, segundo a segundo, como lo vio la red.
 
 6
-00:00:42.751 --> 00:00:48.141
+00:00:43.348 --> 00:00:49.194
 El menú Ayuda, arriba, abre la guía de la página en la que está.

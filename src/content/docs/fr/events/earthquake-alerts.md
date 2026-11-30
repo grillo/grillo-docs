@@ -6,14 +6,14 @@ Avec les [forfaits](/fr/dashboard/plans) Seismic et Enterprise, Grillo peut aler
 
 Grillo décide si un séisme justifie une alerte, d'après ses vérifications automatiques de la détection. Votre projet choisit où vont ses alertes, et à partir de quelle magnitude.
 
-<video controls preload="metadata" poster="/videos/dashboard/alerts.jpg" width="1280" height="720" style="width:100%;height:auto">
-  <source src="/videos/dashboard/alerts.mp4" type="video/mp4" />
+<video controls preload="metadata" poster="/videos/dashboard/alerts.fr.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/alerts.fr.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/alerts.fr.vtt" srclang="fr" label="Français" />
   <track kind="subtitles" src="/videos/dashboard/alerts.en.vtt" srclang="en" label="English" />
-  <track kind="subtitles" src="/videos/dashboard/alerts.fr.vtt" srclang="fr" label="Français" default />
   <track kind="subtitles" src="/videos/dashboard/alerts.es.vtt" srclang="es" label="Español" />
 </video>
 
-*Alertes sismiques, 41 s, sur des données d'exemple : ce que Grillo a décidé pour chaque séisme, comment chaque alerte a été envoyée, et les réglages des alertes. Narration en anglais ; sous-titres en anglais, en français et en espagnol (CC dans le lecteur).*
+*Alertes séisme, 42 s, sur des données d'exemple : ce que Grillo a décidé pour chaque séisme, comment chaque alerte a été envoyée, et les réglages d'alerte. Commentaire en français ; sous-titres en français, anglais et espagnol (CC dans le lecteur).*
 
 ## Configurer les alertes
 

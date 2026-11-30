@@ -4,6 +4,15 @@ title: Disparos
 
 Un disparo es un movimiento en un sensor que superó su umbral de disparo. Grillo lo registra desde unos segundos antes de que empezara el movimiento hasta que se calmó, con su aceleración máxima del suelo (PGA), su velocidad máxima del suelo (PGV), su duración y su frecuencia dominante.
 
+<video controls preload="metadata" poster="/videos/dashboard/triggers.es.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/triggers.es.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/triggers.es.vtt" srclang="es" label="Español" />
+  <track kind="subtitles" src="/videos/dashboard/triggers.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/triggers.fr.vtt" srclang="fr" label="Français" />
+</video>
+
+*Disparos, 37 s, en un edificio de ejemplo: la lista con los valores máximos, los sensores de un disparo lado a lado, sus señales y la descarga miniSEED. Narración en español; subtítulos en español, inglés y francés (CC en el reproductor).*
+
 ![La lista Triggers: hora de inicio, sensores, PGA máxima, PGV máxima, duración, frecuencia dominante y alerta](/img/screenshots/cloud/triggers.png)
 
 Los disparos no son detecciones de sismos. Cada uno es un movimiento en un sensor, sea cual sea su causa: un sismo, maquinaria, tráfico, viento, obras o alguien que golpea el sensor.

@@ -6,14 +6,14 @@ Grillo Cloud, sur [cloud.grillo.io](https://cloud.grillo.io), est l'endroit où 
 
 Grillo Slide utilise un tableau de bord distinct. Voir [Grillo Cloud pour Slide](/fr/slide-cloud).
 
-<video controls preload="metadata" poster="/videos/dashboard/first-look.jpg" width="1280" height="720" style="width:100%;height:auto">
-  <source src="/videos/dashboard/first-look.mp4" type="video/mp4" />
+<video controls preload="metadata" poster="/videos/dashboard/first-look.fr.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/first-look.fr.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/first-look.fr.vtt" srclang="fr" label="Français" />
   <track kind="subtitles" src="/videos/dashboard/first-look.en.vtt" srclang="en" label="English" />
-  <track kind="subtitles" src="/videos/dashboard/first-look.fr.vtt" srclang="fr" label="Français" default />
   <track kind="subtitles" src="/videos/dashboard/first-look.es.vtt" srclang="es" label="Español" />
 </video>
 
-*Un premier aperçu, 48 s, sur des données d'exemple : la carte en direct, la liste des séismes, un séisme, une relecture, et où trouver de l'aide. Commentaire en anglais ; sous-titres en anglais, français et espagnol (CC dans le lecteur).*
+*Un premier aperçu, 49 s, sur des données d'exemple : la carte en direct, la liste des séismes, un séisme, une relecture, et où trouver de l'aide. Commentaire en français ; sous-titres en français, anglais et espagnol (CC dans le lecteur).*
 
 ## Ce que vous pouvez faire
 

@@ -6,6 +6,15 @@ sidebar:
 
 Owners and admins manage who belongs to a project in **Project settings → Members**. Members can see the list but not change it.
 
+<video controls preload="metadata" poster="/videos/dashboard/adding-colleagues.en.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/adding-colleagues.en.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/adding-colleagues.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/adding-colleagues.fr.vtt" srclang="fr" label="Français" />
+  <track kind="subtitles" src="/videos/dashboard/adding-colleagues.es.vtt" srclang="es" label="Español" />
+</video>
+
+*Adding a colleague, 35 s, on sample data: Members in project settings, their email and role, and the pending invitation. Spoken in English; subtitles in English, French and Spanish (CC in the player).*
+
 ![Project settings, Members: each member's role and last sign-in, with Remove, and pending invitations with Resend and Revoke](/img/screenshots/cloud/members.png)
 
 ## Add someone

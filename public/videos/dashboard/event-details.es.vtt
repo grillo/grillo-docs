@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:07.447
+Eventos lista cada sismo que localizó su red. Abra uno para ver su página.
+
+2
+00:00:07.447 --> 00:00:14.199
+El mapa muestra el epicentro, unido a los sensores que captaron sus primeras ondas.
+
+3
+00:00:14.199 --> 00:00:23.119
+Al lado: la hora, la ubicación y la profundidad, cada una con su incertidumbre, y la magnitud.
+
+4
+00:00:23.119 --> 00:00:31.309
+Debajo, las señales de los sensores más cercanos. La marca naranja indica la primera onda de cada uno.
+
+5
+00:00:31.309 --> 00:00:38.594
+Llegadas lista cada lectura, con su tiempo tras el origen, su distancia y su residuo.
+
+6
+00:00:38.594 --> 00:00:47.677
+Repetir lo muestra de nuevo en el mapa en vivo, y Descargar guarda las señales de cada estación.

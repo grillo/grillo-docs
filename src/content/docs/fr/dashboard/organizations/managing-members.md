@@ -6,6 +6,15 @@ sidebar:
 
 Les propriétaires et les administrateurs gèrent les membres d'un projet dans **Project settings → Members**. Les membres peuvent voir la liste mais pas la modifier.
 
+<video controls preload="metadata" poster="/videos/dashboard/adding-colleagues.fr.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/adding-colleagues.fr.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/adding-colleagues.fr.vtt" srclang="fr" label="Français" />
+  <track kind="subtitles" src="/videos/dashboard/adding-colleagues.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/adding-colleagues.es.vtt" srclang="es" label="Español" />
+</video>
+
+*Ajouter un collègue, 35 s, sur des données d'exemple : Membres dans les paramètres du projet, son e-mail et son rôle, et l'invitation en attente. Commentaire en français ; sous-titres en français, anglais et espagnol (CC dans le lecteur).*
+
 ![Project settings, Members : le rôle et la dernière connexion de chaque membre, avec Remove, et les invitations en attente avec Resend et Revoke](/img/screenshots/cloud/members.png)
 
 ## Ajouter quelqu'un

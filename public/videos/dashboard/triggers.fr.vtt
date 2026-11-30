@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:08.956
+Dans un projet structurel, Déclenchements liste les secousses enregistrées par vos capteurs, les plus récentes d'abord.
+
+2
+00:00:08.956 --> 00:00:16.729
+Chacune a son accélération et sa vitesse maximales, sa durée et sa fréquence dominante.
+
+3
+00:00:16.729 --> 00:00:24.094
+Ouvrez-en une pour comparer côte à côte chaque capteur déclenché.
+
+4
+00:00:24.094 --> 00:00:31.029
+En dessous, leurs signaux tirés de l'archive, avec le début et le pic marqués.
+
+5
+00:00:31.029 --> 00:00:36.960
+miniSEED télécharge les enregistrements pour vos propres analyses.

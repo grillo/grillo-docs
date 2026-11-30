@@ -4,6 +4,15 @@ title: Formas de onda
 
 Abra **Waveforms** para examinar los datos que registraron sus sensores y descargarlos. Está en la barra de menús en los [planes](/es/dashboard/plans) Seismic, Enterprise y Structural, para los propietarios, administradores y miembros del proyecto.
 
+<video controls preload="metadata" poster="/videos/dashboard/waveforms.es.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/waveforms.es.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/waveforms.es.vtt" srclang="es" label="Español" />
+  <track kind="subtitles" src="/videos/dashboard/waveforms.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/waveforms.fr.vtt" srclang="fr" label="Français" />
+</video>
+
+*Formas de onda, 41 s, con datos de ejemplo: elegir una estación y sus canales, cambiar el intervalo, acercar y desplazarse, avanzar en el tiempo y descargar. Narración en español; subtítulos en español, inglés y francés (CC en el reproductor).*
+
 ![La página Waveforms con una ventana de un minuto de los tres canales de una estación al llegar un sismo pequeño, con el selector de estación y canales, los botones de duración, la hora de fin y Download](/img/screenshots/cloud/waveforms.png)
 
 Los proyectos que [envían sus datos a su propio servidor](/es/dashboard/data/data-server), como los del plan Network, no tienen formas de onda en Grillo Cloud.

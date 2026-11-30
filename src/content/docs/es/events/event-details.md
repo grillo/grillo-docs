@@ -4,6 +4,15 @@ title: Detalles del evento
 
 Seleccione un evento en **Events**, en el mapa en vivo o en la página **Alerts** para abrir su página. El título indica la magnitud y el lugar, junto con el estado del evento, su Event ID y su revisión.
 
+<video controls preload="metadata" poster="/videos/dashboard/event-details.es.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/event-details.es.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/event-details.es.vtt" srclang="es" label="Español" />
+  <track kind="subtitles" src="/videos/dashboard/event-details.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/event-details.fr.vtt" srclang="fr" label="Français" />
+</video>
+
+*La página de un sismo, 48 s, con datos de ejemplo: el mapa y las estaciones que lo captaron, el origen y la magnitud, las señales más cercanas, las llegadas, Repetir y Descargar. Narración en español; subtítulos en español, inglés y francés (CC en el reproductor).*
+
 ![La página de un evento: mapa con rayos hacia las estaciones, origen, magnitudes, alerta y formas de onda de las estaciones más cercanas](/img/screenshots/cloud/event-page.png)
 
 Un evento importado del Grillo Cloud anterior lleva la marca **old system**, con una línea que indica de dónde proviene y, para un evento del catálogo de otra agencia como el USGS o el EMSC, un enlace a su página allí.

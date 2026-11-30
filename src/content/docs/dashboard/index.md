@@ -6,14 +6,14 @@ Grillo Cloud at [cloud.grillo.io](https://cloud.grillo.io) is where you watch yo
 
 Grillo Slide uses a separate dashboard. See [Grillo Cloud for Slide](/slide-cloud).
 
-<video controls preload="metadata" poster="/videos/dashboard/first-look.jpg" width="1280" height="720" style="width:100%;height:auto">
-  <source src="/videos/dashboard/first-look.mp4" type="video/mp4" />
+<video controls preload="metadata" poster="/videos/dashboard/first-look.en.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/first-look.en.mp4" type="video/mp4" />
   <track kind="subtitles" src="/videos/dashboard/first-look.en.vtt" srclang="en" label="English" />
   <track kind="subtitles" src="/videos/dashboard/first-look.fr.vtt" srclang="fr" label="Français" />
   <track kind="subtitles" src="/videos/dashboard/first-look.es.vtt" srclang="es" label="Español" />
 </video>
 
-*A first look, 48 s, on sample data: the Live map, the earthquake list, one earthquake, a replay, and where help is. Spoken in English; subtitles in English, French and Spanish (CC in the player).*
+*A first look, 49 s, on sample data: the Live map, the earthquake list, one earthquake, a replay, and where help is. Spoken in English; subtitles in English, French and Spanish (CC in the player).*
 
 ## What you can do
 

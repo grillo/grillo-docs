@@ -8,14 +8,14 @@ Cada sensor Grillo se registra en el inventario de Grillo en fábrica, así que 
 
 Los propietarios y administradores del proyecto pueden vincular sensores.
 
-<video controls preload="metadata" poster="/videos/dashboard/adding-a-sensor.jpg" width="1280" height="720" style="width:100%;height:auto">
-  <source src="/videos/dashboard/adding-a-sensor.mp4" type="video/mp4" />
+<video controls preload="metadata" poster="/videos/dashboard/adding-a-sensor.es.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/adding-a-sensor.es.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.es.vtt" srclang="es" label="Español" />
   <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.en.vtt" srclang="en" label="English" />
   <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.fr.vtt" srclang="fr" label="Français" />
-  <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.es.vtt" srclang="es" label="Español" default />
 </video>
 
-*Cómo se añade un sensor, 40 s, con datos de ejemplo: vincularlo por su Device ID, indicar dónde está y esperar su primer reporte. Narrado en inglés; subtítulos en inglés, francés y español (CC en el reproductor).*
+*Cómo se añade un sensor, 40 s, con datos de ejemplo: asociarlo por su Device ID, indicar dónde está y esperar su primer reporte. Narración en español; subtítulos en español, inglés y francés (CC en el reproductor).*
 
 ## Antes de empezar
 

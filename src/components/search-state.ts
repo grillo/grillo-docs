@@ -114,6 +114,7 @@ export async function runSearch(
   dispatch: (e: SearchEvent) => void,
   pagefind: PagefindLike | Promise<PagefindLike>,
   query: string,
+  noResults = 'No results for “{query}”.',
 ): Promise<void> {
   const gen = get().gen;
   const current = () => get().gen === gen;
@@ -123,5 +124,5 @@ export async function runSearch(
   if (found === null || !current()) return;
   const pages = await Promise.all(found.results.slice(0, MAX_PAGES).map((r) => r.data()));
   if (!current()) return;
-  dispatch({ type: 'results', gen, options: toOptions(pages), message: pages.length ? '' : `No results for “${query}”.` });
+  dispatch({ type: 'results', gen, options: toOptions(pages), message: pages.length ? '' : noResults.replace('{query}', () => query) });
 }

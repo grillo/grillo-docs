@@ -3,6 +3,7 @@ import Default from '@astrojs/starlight/components/PageTitle.astro';
 import { markdownPath } from '../markdown';
 
 const route = Astro.locals.starlightRoute;
+const { t } = Astro.locals;
 const showMenu = route.entry.data.template !== 'splash';
 const href = markdownPath(route.id);
 ---
@@ -14,8 +15,8 @@ const href = markdownPath(route.id);
       <details class="md-menu" data-pagefind-ignore>
         <summary>Markdown</summary>
         <div class="md-menu-items">
-          <button type="button" data-md-copy={href}>Copy as Markdown</button>
-          <a href={href} download>Download .md</a>
+          <button type="button" data-md-copy={href} data-copied={t('grillo.markdown.copied')}>{t('grillo.markdown.copy')}</button>
+          <a href={href} download>{t('grillo.markdown.download')}</a>
         </div>
       </details>
     )
@@ -24,11 +25,12 @@ const href = markdownPath(route.id);
 
 <script>
   for (const button of document.querySelectorAll<HTMLButtonElement>('[data-md-copy]')) {
+    const label = button.textContent;
     button.addEventListener('click', async () => {
       const response = await fetch(button.dataset.mdCopy!);
       await navigator.clipboard.writeText(await response.text());
-      button.textContent = 'Copied';
-      setTimeout(() => (button.textContent = 'Copy as Markdown'), 2000);
+      button.textContent = button.dataset.copied ?? label;
+      setTimeout(() => (button.textContent = label), 2000);
     });
   }
 </script>

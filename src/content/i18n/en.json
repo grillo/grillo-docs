@@ -1,0 +1,11 @@
+{
+  "grillo.search.label": "Search the docs",
+  "grillo.search.clear": "Clear search",
+  "grillo.search.results": "Search results",
+  "grillo.search.pending": "Searching…",
+  "grillo.search.noResults": "No results for “{query}”.",
+  "grillo.theme.toggle": "Switch between dark and light theme",
+  "grillo.markdown.copy": "Copy as Markdown",
+  "grillo.markdown.download": "Download .md",
+  "grillo.markdown.copied": "Copied"
+}

@@ -1,0 +1,61 @@
+---
+title: Monitoreo de deslizamientos con GNSS
+---
+
+import {LandslideKitDiagram} from '../../../../components/Diagrams';
+
+Muchos deslizamientos se mueven lentamente, milímetros o centímetros a lo largo de días o meses, antes de moverse rápido. Medir ese movimiento lento muestra qué terreno está activo, a qué velocidad se mueve y si se está acelerando.
+
+Grillo Slide lo mide con posicionamiento satelital (GNSS).
+
+## Por qué un GPS común no basta
+
+Un teléfono o un receptor GPS básico conoce su posición con un margen de unos pocos metros. El movimiento de un deslizamiento es mucho menor que eso, así que se perdería dentro del error.
+
+El posicionamiento **RTK** (cinemático en tiempo real) elimina la mayor parte de ese error. Un receptor **base**, en un punto conocido y estable, observa los mismos satélites que un **rover** situado en el terreno que se mueve. Los errores debidos a la atmósfera y a los satélites afectan a ambos receptores casi de la misma forma, así que la base envía correcciones y el rover anula esos errores. En distancias cortas, esto lleva la posición del rover respecto de la base a una precisión de centímetros o mejor.
+
+<LandslideKitDiagram />
+
+Cuando el rover ha usado las correcciones para resolver su posición con precisión, reporta una solución **RTK Fixed**. Grillo Slide solo usa lecturas RTK Fixed para medir el movimiento.
+
+## El movimiento se mide respecto de la base
+
+El movimiento de cada rover es el cambio de su posición respecto de la base. Eso convierte a la base en la referencia de todo el sitio:
+
+- La base debe estar en **terreno estable**, fuera de la zona que se mueve. Si la base se mueve, todos los rovers parecen moverse en la misma medida.
+- La base primero **levanta** su propia posición promediando el GNSS durante varios minutos. Consulte [Levantar la posición de la base](/es/hardware/grillo-slide/installation#hacer-el-levantamiento-de-la-base).
+- La primera lectura válida de cada rover es su **línea base**, su cero. Las lecturas posteriores se reportan como movimiento hacia el este, hacia el norte y hacia arriba respecto de esa línea base, en milímetros.
+
+Si un dispositivo se mueve a propósito, restablezca su línea base para que el traslado no cuente como movimiento del terreno. Consulte [Restablecer la línea base de movimiento](/es/slide-cloud/sites-and-devices#restablecer-la-referencia-de-desplazamiento).
+
+## Interpretar los resultados
+
+- **Las lecturas individuales se dispersan.** Cada lectura incluye algo de ruido, hasta unos 2 cm en Grillo Slide. Juzgue el movimiento por la tendencia de muchas lecturas, no por un solo punto.
+- **La vertical tiene más ruido que la horizontal.** El GNSS mide la altura con menos precisión que la posición horizontal, así que espere más dispersión en la componente vertical.
+- **RTK Fixed se refiere a la solución, no al sitio.** Indica que el receptor resolvió su posición, no que la instalación esté libre de errores. Un montaje suelto, una antena que se desplaza o reflexiones cercanas pueden producir un movimiento falso.
+- **La deriva constante, los saltos y la aceleración significan cosas distintas.** Una deriva constante sugiere reptación; un salto repentino puede ser un movimiento real o un dispositivo alterado; una velocidad que sigue aumentando merece la atención urgente de un especialista en geotecnia.
+
+## Qué afecta la calidad
+
+| Factor | Efecto | Qué hacer |
+|---|---|---|
+| Vista del cielo | Los árboles, los muros y las pendientes pronunciadas bloquean los satélites | Coloque las antenas con el cielo lo más despejado posible |
+| Reflexiones | Las señales que rebotan en superficies cercanas sesgan la posición | Mantenga las antenas lejos de metales, paredes de roca y edificios |
+| Montaje | Un montaje que se inclina, se asienta o vibra parece movimiento | Use montajes rígidos y profundos; fije bien las antenas |
+| Distancia a la base | Las correcciones son menos exactas lejos de la base | Mantenga los rovers dentro del sitio, cerca de la base |
+| Nieve, hielo y vegetación | Pueden cubrir las antenas o inclinar los montajes | Inspeccione después de tormentas y cambios de estación |
+
+## Con qué frecuencia medir
+
+Grillo Slide toma una lectura cada 6 horas. Esto se adapta a las laderas de movimiento lento, donde lo que más importa es la tendencia a lo largo de días y semanas, y permite que los dispositivos funcionen con batería y panel solar. No está diseñado para captar una falla repentina mientras ocurre; para eso se necesitan sensores continuos y un sistema de alerta dedicado.
+
+## Usar los datos de forma responsable
+
+Los datos de movimiento apoyan las decisiones; no las toman. Interprételos con un ingeniero geotécnico o un geólogo que conozca el sitio, y defina con ellos cualquier umbral de respuesta. Grillo Slide no envía actualmente alertas de movimiento.
+
+## Guías relacionadas
+
+- [Grillo Slide](/es/hardware/grillo-slide)
+- [Instalar Grillo Slide en el sitio](/es/hardware/grillo-slide/installation)
+- [Sitios y dispositivos](/es/slide-cloud/sites-and-devices)
+- [Exportar datos](/es/slide-cloud/exports), incluidos los archivos GNSS brutos para su propio procesamiento

@@ -1,6 +1,6 @@
 # Grillo Docs Site Map
 
-The documentation is English-only.
+The documentation is available in English at the root, in French at `/fr`, and in Spanish at `/es`. Each locale uses the same guide paths.
 
 ```text
 /                           # Task-based documentation home
@@ -120,4 +120,3 @@ The sidebar is defined in `astro.config.mjs` and has two levels: a section, then
 
 - On-premises Grillo Cloud (the appliance) will be documented when it is released.
 - Self-setup of a new Slide kit, Slide alerts, and the iOS app will be documented when they ship.
-- Additional languages will return after the English guides are stable.

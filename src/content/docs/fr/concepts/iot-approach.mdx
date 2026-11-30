@@ -1,0 +1,101 @@
+---
+title: Réseaux de capteurs connectés
+---
+
+import {DataPathDiagram} from '../../../../components/Diagrams';
+
+La détection connectée associe des instruments compacts, des communications standard, une télémétrie de santé à distance et un traitement centralisé. Elle peut rendre réalistes des déploiements denses, mais la connectivité ne remplace pas une bonne instrumentation ni une bonne conception du réseau.
+
+## Ce que permettent les stations connectées
+
+- L'inventaire et la surveillance de l'état à distance
+- L'identification rapide des coupures d'alimentation et de communication
+- La transmission des données en temps réel ou quasi réel
+- Des métadonnées de station centralisées
+- L'extension progressive du réseau
+- Le traitement automatisé sur de nombreuses stations
+
+Ces avantages dépendent d'une exploitation sécurisée, d'une alimentation fiable, d'un horodatage correct et d'un chemin de données entretenu entre le terrain et sa destination.
+
+## Le choix de l'instrument compte toujours
+
+Les différentes technologies de mesure répondent à des objectifs différents :
+
+- Les accéléromètres MEMS conviennent bien aux mouvements forts et peuvent offrir une large plage dynamique dans des systèmes compacts.
+- Les géophones et les sismomètres à courte période améliorent la sensibilité aux signaux locaux et régionaux plus faibles dans leur plage de fréquences utile.
+- Les instruments large bande permettent les observations faibles et à longue période dont ont besoin de nombreux réseaux de recherche.
+
+Grillo Pulse associe un géophone vertical à un accéléromètre MEMS triaxial, et Grillo One utilise un accéléromètre MEMS triaxial seul. Un réseau mixte peut aussi associer Pulse à d'autres types de stations, à condition que le traitement utilise les bonnes réponses, fréquences d'échantillonnage, orientations et métadonnées de canal.
+
+Évitez les étiquettes générales comme « grand public » ou les seuils de magnitude fixes. L'utilité d'un capteur dépend du bruit, du couplage, du gain, de la réponse en fréquence, de la distance, de la géologie et du signal recherché, et pas seulement de sa catégorie de prix.
+
+## Compromis de communication
+
+### Ethernet
+
+- Liaison filaire stable là où l'infrastructure existe
+- Gestion simple du DHCP et du pare-feu
+- Le cheminement des câbles et une protection contre les surtensions et l'environnement peuvent être nécessaires
+
+### Cellulaire
+
+- Utile là où aucune infrastructure filaire n'est disponible
+- Dépend des bandes de l'opérateur, de la couverture, du cycle de vie de la carte SIM, de l'APN, du forfait de données et de l'emplacement de l'antenne
+- Le NAT de niveau opérateur (CGNAT) favorise les communications sortantes initiées par l'appareil
+
+### Wi-Fi
+
+- Pratique sur les sites gérés
+- Dépend des identifiants, de la couverture radio, des interférences et de la politique du point d'accès
+- La récupération des identifiants peut nécessiter un accès au site si elle n'est pas conçue avec soin
+
+### Maillage radio local
+
+- Permet à des appareils sur batterie de partager une seule connexion Internet, comme le font les rovers Grillo Slide via leur base
+- Chaque appareil doit être à portée radio d'un voisin, ce qui dépend du relief et de la végétation
+- Les appareils peuvent se mettre en veille entre les cycles programmés, ce qui économise de l'énergie au prix de la latence
+
+Aucun chemin de communication ne doit être supposé fiable sans essais sur site. L'exploitation du réseau doit distinguer « le capteur échantillonne » de « le serveur reçoit des données ».
+
+## Traitement en périphérie et centralisé
+
+Les appareils de terrain peuvent regrouper les échantillons, rendre compte de leur état et rétablir les liaisons locales. Les services centraux peuvent combiner les stations, conserver les données, surveiller l'état du parc et détecter les événements.
+
+Les choix de conception portent notamment sur :
+
+- La quantité de données mises en mémoire tampon pendant une coupure
+- La priorité donnée à la latence en temps réel ou à la récupération complète
+- L'authentification des changements de firmware et de configuration
+- La gestion de l'identité et des métadonnées des stations
+- La façon dont les horloges se rétablissent après une perte d'alimentation ou de réseau
+- La façon dont les opérateurs observent les défaillances sur l'ensemble de la chaîne
+
+## Sécurité et maintenance
+
+Une station connectée est un système opérationnel. Prévoyez :
+
+- Une identité unique pour chaque appareil
+- Une politique réseau pour le trafic sortant
+- La gestion des identifiants et des cartes SIM
+- Des versions de firmware signées et compatibles avec le matériel
+- Des mises à jour sûres pour chaque variante et des tests de retour arrière
+- La surveillance et la réponse aux incidents
+- La sécurité physique et un accès de service contrôlé
+- Des responsables documentés pour les composants de terrain et cloud
+
+## Architecture Grillo
+
+<DataPathDiagram />
+
+- **Grillo Pulse et Grillo One** envoient des rapports d'état et des données sismiques en temps réel par Ethernet, Wi-Fi ou réseau cellulaire, en initiant chaque connexion vers l'extérieur.
+- **Grillo Cloud** gère les projets, les capteurs associés, les métadonnées des stations, l'état des appareils et les mises à jour de firmware à distance. Selon le [forfait](/fr/dashboard/plans), il enregistre aussi les déclenchements, stocke les formes d'onde et transforme les données sismiques en [événements sismiques](/fr/events).
+- Les **données sismiques** peuvent aller à Grillo ou, projet par projet, [à votre propre serveur](/fr/dashboard/data/data-server), tandis que la surveillance de l'état reste dans Grillo Cloud.
+- **Grillo Slide** fonctionne différemment : les appareils se réveillent selon un calendrier, les rovers relaient leurs mesures par la base via un maillage radio, et la base les envoie par LTE à [Grillo Cloud for Slide](/fr/slide-cloud).
+
+## Concepts associés
+
+- [Réseaux sismiques](/fr/concepts/seismic-networks)
+- [Emplacement des capteurs](/fr/concepts/sensor-placement)
+- [Qualité des données](/fr/concepts/data-quality)
+- [Alerte sismique précoce](/fr/concepts/earthquake-early-warning)
+- [Surveillance des glissements de terrain par GNSS](/fr/concepts/landslide-monitoring)

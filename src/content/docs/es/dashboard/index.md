@@ -56,7 +56,7 @@ A la derecha de las pestañas:
 - **Selector de proyecto:** los proyectos a los que pertenece, con su rol y el plan de cada proyecto. Elija uno para cambiar todo el panel a ese proyecto. Si pertenece a un solo proyecto, solo muestra su nombre.
 - **Menú de la cuenta** (sus iniciales): **Your settings**, **Project settings**, el **Theme** (**System**, **Light** o **Dark**, que se recuerda en este navegador) y **Sign out**.
 
-Todas las horas en Grillo Cloud están en UTC. El panel está en inglés.
+Todas las horas en Grillo Cloud están en UTC.
 
 ## Lo que todavía hace el soporte de Grillo
 

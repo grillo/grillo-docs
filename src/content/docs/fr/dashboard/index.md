@@ -56,7 +56,7 @@ Les lecteurs voient moins d'onglets ; voir [Rôles](/fr/dashboard/organizations#
 - **Sélecteur de projet :** les projets dont vous êtes membre, avec votre rôle et le forfait de chaque projet. Choisissez-en un pour y basculer tout le tableau de bord. Si vous n'êtes membre que d'un projet, seul son nom s'affiche.
 - **Menu du compte** (vos initiales) : **Your settings**, **Project settings**, le **Theme** (**System**, **Light** ou **Dark**, mémorisé dans ce navigateur) et **Sign out**.
 
-Toutes les heures dans Grillo Cloud sont en UTC. Le tableau de bord est en anglais.
+Toutes les heures dans Grillo Cloud sont en UTC.
 
 ## Ce que le support Grillo fait encore
 

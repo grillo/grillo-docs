@@ -56,7 +56,7 @@ To the right of the tabs:
 - **Project selector:** the projects you belong to, with your role and each project's plan. Pick one to switch the whole dashboard to it. If you belong to one project, it shows just its name.
 - **Account menu** (your initials): **Your settings**, **Project settings**, the **Theme** (**System**, **Light**, or **Dark**, remembered in this browser), and **Sign out**.
 
-All times in Grillo Cloud are in UTC. The dashboard is in English.
+All times in Grillo Cloud are in UTC.
 
 ## What Grillo Support still does
 

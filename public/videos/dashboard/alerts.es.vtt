@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.500 --> 00:00:07.431
+00:00:00.500 --> 00:00:07.701
 Alertas muestra qué decidió Grillo para cada sismo y cómo se entregó cada alerta.
 
 2
-00:00:07.431 --> 00:00:14.791
+00:00:07.701 --> 00:00:15.093
 Abra una para ver cada envío: correo, SMS o webhook, y cuándo llegó.
 
 3
-00:00:14.791 --> 00:00:25.206
+00:00:15.093 --> 00:00:24.958
 En la configuración del proyecto, propietarios y administradores eligen desde qué magnitud salen las alertas y quién las recibe por correo.
 
 4
-00:00:25.206 --> 00:00:33.581
+00:00:24.958 --> 00:00:34.064
 También pueden enviar las alertas a sus sistemas o a su chat por webhook, y por SMS a los números que confirmaron.
 
 5
-00:00:33.581 --> 00:00:40.597
+00:00:34.064 --> 00:00:41.551
 El resto del proyecto ve aquí las mismas alertas, tal como las configuraron los propietarios.

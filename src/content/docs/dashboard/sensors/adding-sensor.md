@@ -8,8 +8,8 @@ Every Grillo sensor is registered in Grillo's inventory at the factory, so there
 
 Project owners and admins can claim sensors.
 
-<video controls preload="metadata" poster="/videos/dashboard/adding-a-sensor.jpg" width="1280" height="720" style="width:100%;height:auto">
-  <source src="/videos/dashboard/adding-a-sensor.mp4" type="video/mp4" />
+<video controls preload="metadata" poster="/videos/dashboard/adding-a-sensor.en.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/adding-a-sensor.en.mp4" type="video/mp4" />
   <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.en.vtt" srclang="en" label="English" />
   <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.fr.vtt" srclang="fr" label="Français" />
   <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.es.vtt" srclang="es" label="Español" />

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:08.955
+En un proyecto estructural, Disparos lista las sacudidas que registraron sus sensores, las más recientes primero.
+
+2
+00:00:08.955 --> 00:00:16.729
+Cada una tiene su aceleración y velocidad máximas, su duración y su frecuencia dominante.
+
+3
+00:00:16.729 --> 00:00:24.094
+Abra una para comparar lado a lado cada sensor que se disparó.
+
+4
+00:00:24.094 --> 00:00:31.028
+Debajo, sus señales del archivo, con el inicio y el pico marcados.
+
+5
+00:00:31.028 --> 00:00:36.960
+miniSEED descarga los registros para sus propios análisis.

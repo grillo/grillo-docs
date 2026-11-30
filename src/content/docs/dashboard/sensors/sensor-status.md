@@ -4,6 +4,15 @@ title: Verify sensor status
 
 Use the **Sensors** page and the sensor's page to confirm that Grillo Cloud is receiving data from a sensor.
 
+<video controls preload="metadata" poster="/videos/dashboard/sensor-health.en.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/sensor-health.en.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/sensor-health.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/sensor-health.fr.vtt" srclang="fr" label="Français" />
+  <track kind="subtitles" src="/videos/dashboard/sensor-health.es.vtt" srclang="es" label="Español" />
+</video>
+
+*Checking a sensor's health, 43 s, on sample data: filter the list by state, open a sensor, and read its connectivity, events, connection and station. Spoken in English; subtitles in English, French and Spanish (CC in the player).*
+
 ## States
 
 The **State** column comes from the sensor's health reports, which it sends every minute or less:

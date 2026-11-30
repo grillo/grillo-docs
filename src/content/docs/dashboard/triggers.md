@@ -4,6 +4,15 @@ title: Triggers
 
 A trigger is shaking at one sensor that crossed its trigger threshold. Grillo records it from a few seconds before the shaking started until it died down, with its peak ground acceleration (PGA), peak ground velocity (PGV), duration, and dominant frequency.
 
+<video controls preload="metadata" poster="/videos/dashboard/triggers.en.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/triggers.en.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/triggers.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/triggers.fr.vtt" srclang="fr" label="Français" />
+  <track kind="subtitles" src="/videos/dashboard/triggers.es.vtt" srclang="es" label="Español" />
+</video>
+
+*Triggers, 37 s, on a sample building: the list with peak values, one trigger's sensors side by side, their waveforms, and the miniSEED download. Spoken in English; subtitles in English, French and Spanish (CC in the player).*
+
 ![The Triggers list: start time, sensors, peak PGA, peak PGV, duration, dominant frequency, and alert](/img/screenshots/cloud/triggers.png)
 
 Triggers are not earthquake detections. Each one is shaking at a sensor, whatever caused it: an earthquake, machinery, traffic, wind, construction, or someone bumping the sensor.

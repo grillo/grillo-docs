@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.500 --> 00:00:07.431
+00:00:00.500 --> 00:00:07.700
 Alerts shows what Grillo decided for each earthquake, and how each alert was delivered.
 
 2
-00:00:07.431 --> 00:00:14.791
+00:00:07.700 --> 00:00:15.077
 Open one to see each delivery: email, SMS or webhook, and when it arrived.
 
 3
-00:00:14.791 --> 00:00:25.206
+00:00:15.077 --> 00:00:24.942
 In Project settings, owners and admins choose from what magnitude alerts go out, and who gets them by email.
 
 4
-00:00:25.206 --> 00:00:33.581
+00:00:24.942 --> 00:00:34.047
 They can also send alerts to your own systems or chat by webhook, and by SMS to numbers that confirmed.
 
 5
-00:00:33.581 --> 00:00:40.597
+00:00:34.048 --> 00:00:41.534
 Everyone else in the project sees the same alerts here, as the owners set them up.

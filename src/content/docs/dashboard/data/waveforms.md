@@ -4,6 +4,15 @@ title: Waveforms
 
 Open **Waveforms** to look at the data your sensors recorded and download it. It is in the menu bar on the Seismic, Enterprise, and Structural [plans](/dashboard/plans), for the project's owners, admins, and members.
 
+<video controls preload="metadata" poster="/videos/dashboard/waveforms.en.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/waveforms.en.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/waveforms.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/waveforms.fr.vtt" srclang="fr" label="Français" />
+  <track kind="subtitles" src="/videos/dashboard/waveforms.es.vtt" srclang="es" label="Español" />
+</video>
+
+*Waveforms, 41 s, on sample data: pick a station and its channels, change the span, zoom and pan, step through time, and download. Spoken in English; subtitles in English, French and Spanish (CC in the player).*
+
 ![The Waveforms page showing a one-minute window of a station's three channels as a small earthquake arrives, with the station and channel picker, span buttons, end time, and Download](/img/screenshots/cloud/waveforms.png)
 
 Projects that [send their data to their own server](/dashboard/data/data-server), such as those on the Network plan, have no waveforms in Grillo Cloud.

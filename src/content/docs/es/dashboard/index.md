@@ -6,14 +6,14 @@ Grillo Cloud, en [cloud.grillo.io](https://cloud.grillo.io), es donde supervisa 
 
 Grillo Slide usa un panel aparte. Consulte [Grillo Cloud para Slide](/es/slide-cloud).
 
-<video controls preload="metadata" poster="/videos/dashboard/first-look.jpg" width="1280" height="720" style="width:100%;height:auto">
-  <source src="/videos/dashboard/first-look.mp4" type="video/mp4" />
+<video controls preload="metadata" poster="/videos/dashboard/first-look.es.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/first-look.es.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/first-look.es.vtt" srclang="es" label="Español" />
   <track kind="subtitles" src="/videos/dashboard/first-look.en.vtt" srclang="en" label="English" />
   <track kind="subtitles" src="/videos/dashboard/first-look.fr.vtt" srclang="fr" label="Français" />
-  <track kind="subtitles" src="/videos/dashboard/first-look.es.vtt" srclang="es" label="Español" default />
 </video>
 
-*Un primer vistazo, 48 s, con datos de ejemplo: el mapa en vivo, la lista de sismos, un sismo, una repetición y dónde encontrar ayuda. Narrado en inglés; subtítulos en inglés, francés y español (CC en el reproductor).*
+*Un primer vistazo, 49 s, con datos de ejemplo: el mapa en vivo, la lista de sismos, un sismo, una repetición y dónde encontrar ayuda. Narración en español; subtítulos en español, inglés y francés (CC en el reproductor).*
 
 ## Qué puede hacer
 

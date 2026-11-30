@@ -6,14 +6,14 @@ En los [planes](/es/dashboard/plans) Seismic y Enterprise, Grillo puede alertar 
 
 Grillo decide si un sismo amerita una alerta a partir de sus comprobaciones automáticas de la detección. Su proyecto elige a dónde van sus alertas y a partir de qué magnitud.
 
-<video controls preload="metadata" poster="/videos/dashboard/alerts.jpg" width="1280" height="720" style="width:100%;height:auto">
-  <source src="/videos/dashboard/alerts.mp4" type="video/mp4" />
+<video controls preload="metadata" poster="/videos/dashboard/alerts.es.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/alerts.es.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/alerts.es.vtt" srclang="es" label="Español" />
   <track kind="subtitles" src="/videos/dashboard/alerts.en.vtt" srclang="en" label="English" />
   <track kind="subtitles" src="/videos/dashboard/alerts.fr.vtt" srclang="fr" label="Français" />
-  <track kind="subtitles" src="/videos/dashboard/alerts.es.vtt" srclang="es" label="Español" default />
 </video>
 
-*Alertas de sismos, 41 s, con datos de ejemplo: lo que Grillo decidió para cada sismo, cómo se entregó cada alerta y la configuración de alertas. Narración en inglés; subtítulos en inglés, francés y español (CC en el reproductor).*
+*Alertas de sismos, 42 s, con datos de ejemplo: lo que Grillo decidió para cada sismo, cómo se entregó cada alerta y la configuración de alertas. Narración en español; subtítulos en español, inglés y francés (CC en el reproductor).*
 
 ## Configurar las alertas
 

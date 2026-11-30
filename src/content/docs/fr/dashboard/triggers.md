@@ -4,6 +4,15 @@ title: Déclenchements
 
 Un déclenchement est une secousse à un capteur qui a dépassé son seuil de déclenchement. Grillo l'enregistre de quelques secondes avant le début de la secousse jusqu'à ce qu'elle s'estompe, avec son accélération maximale du sol (PGA), sa vitesse maximale du sol (PGV), sa durée et sa fréquence dominante.
 
+<video controls preload="metadata" poster="/videos/dashboard/triggers.fr.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/triggers.fr.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/triggers.fr.vtt" srclang="fr" label="Français" />
+  <track kind="subtitles" src="/videos/dashboard/triggers.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/triggers.es.vtt" srclang="es" label="Español" />
+</video>
+
+*Déclenchements, 37 s, sur un bâtiment d'exemple : la liste avec les valeurs maximales, les capteurs d'un déclenchement côte à côte, leurs signaux, et le téléchargement miniSEED. Commentaire en français ; sous-titres en français, anglais et espagnol (CC dans le lecteur).*
+
 ![La liste Triggers : heure de début, capteurs, PGA maximale, PGV maximale, durée, fréquence dominante et alerte](/img/screenshots/cloud/triggers.png)
 
 Les déclenchements ne sont pas des détections de séismes. Chacun correspond à une secousse à un capteur, quelle qu'en soit la cause : un séisme, des machines, la circulation, le vent, des travaux ou quelqu'un qui heurte le capteur.

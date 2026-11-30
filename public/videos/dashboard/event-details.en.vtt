@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:07.384
+Events lists every earthquake your network located. Open one to see its page.
+
+2
+00:00:07.385 --> 00:00:14.135
+The map shows the epicentre, and lines to the sensors that picked up its first waves.
+
+3
+00:00:14.135 --> 00:00:23.055
+Beside it: the time, location and depth, each with its uncertainty, and the magnitude.
+
+4
+00:00:23.055 --> 00:00:31.245
+Below are the nearest sensors' waveforms. The orange mark is where each one picked the first wave.
+
+5
+00:00:31.245 --> 00:00:38.570
+Arrivals lists every pick, with its time after the origin, distance and residual.
+
+6
+00:00:38.570 --> 00:00:47.686
+Replay plays it back on the live map, and Download saves every station's waveforms.

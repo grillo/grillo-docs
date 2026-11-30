@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:07.250
+Sensors lists every sensor in the project, with its state and its last report.
+
+2
+00:00:07.250 --> 00:00:14.727
+Filter by state to see the ones that need attention: late or offline.
+
+3
+00:00:14.727 --> 00:00:19.110
+Open a sensor to see its page.
+
+4
+00:00:19.110 --> 00:00:26.715
+Connectivity shows how much of the time it reported, its outages, restarts and signal.
+
+5
+00:00:26.715 --> 00:00:33.749
+Below, each time it went offline, came back or restarted, and why.
+
+6
+00:00:33.749 --> 00:00:43.130
+Then how it connects now, where it is installed, and its hardware.

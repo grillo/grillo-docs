@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:07.250
+Capteurs liste chaque capteur du projet, avec son état et son dernier rapport.
+
+2
+00:00:07.251 --> 00:00:14.765
+Filtrez par état pour voir ceux qui demandent attention : en retard ou hors ligne.
+
+3
+00:00:14.765 --> 00:00:19.146
+Ouvrez un capteur pour voir sa page.
+
+4
+00:00:19.146 --> 00:00:26.768
+Connectivité montre la part du temps où il a émis, ses coupures, ses redémarrages et son signal.
+
+5
+00:00:26.768 --> 00:00:33.802
+En dessous, chaque fois qu'il s'est déconnecté, est revenu ou a redémarré, et pourquoi.
+
+6
+00:00:33.802 --> 00:00:43.182
+Puis sa connexion actuelle, son lieu d'installation et son matériel.

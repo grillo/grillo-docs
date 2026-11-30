@@ -6,6 +6,15 @@ sidebar:
 
 Los propietarios y administradores gestionan quién pertenece a un proyecto en **Project settings → Members**. Los miembros pueden ver la lista, pero no cambiarla.
 
+<video controls preload="metadata" poster="/videos/dashboard/adding-colleagues.es.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/adding-colleagues.es.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/adding-colleagues.es.vtt" srclang="es" label="Español" />
+  <track kind="subtitles" src="/videos/dashboard/adding-colleagues.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/adding-colleagues.fr.vtt" srclang="fr" label="Français" />
+</video>
+
+*Añadir un colega, 35 s, con datos de ejemplo: Miembros en la configuración del proyecto, su correo y su rol, y la invitación pendiente. Narración en español; subtítulos en español, inglés y francés (CC en el reproductor).*
+
 ![Project settings, Members: el rol y el último inicio de sesión de cada miembro, con Remove, y las invitaciones pendientes con Resend y Revoke](/img/screenshots/cloud/members.png)
 
 ## Añadir a alguien

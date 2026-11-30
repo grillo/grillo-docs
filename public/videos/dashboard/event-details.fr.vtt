@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:07.435
+Événements liste chaque séisme localisé par votre réseau. Ouvrez-en un pour voir sa page.
+
+2
+00:00:07.435 --> 00:00:14.185
+La carte montre l'épicentre, relié aux capteurs qui ont capté ses premières ondes.
+
+3
+00:00:14.185 --> 00:00:23.105
+À côté : l'heure, la position et la profondeur, chacune avec son incertitude, et la magnitude.
+
+4
+00:00:23.105 --> 00:00:31.295
+En dessous, les signaux des capteurs les plus proches. La marque orange indique la première onde de chacun.
+
+5
+00:00:31.295 --> 00:00:38.567
+Arrivées liste chaque pointé, avec son délai après l'origine, sa distance et son résidu.
+
+6
+00:00:38.567 --> 00:00:47.649
+Rejouer le repasse sur la carte en direct, et Télécharger enregistre les signaux de chaque station.

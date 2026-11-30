@@ -8,14 +8,14 @@ Chaque capteur Grillo est enregistré dans l'inventaire de Grillo en usine ; il 
 
 Les propriétaires et administrateurs du projet peuvent associer des capteurs.
 
-<video controls preload="metadata" poster="/videos/dashboard/adding-a-sensor.jpg" width="1280" height="720" style="width:100%;height:auto">
-  <source src="/videos/dashboard/adding-a-sensor.mp4" type="video/mp4" />
+<video controls preload="metadata" poster="/videos/dashboard/adding-a-sensor.fr.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/adding-a-sensor.fr.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.fr.vtt" srclang="fr" label="Français" />
   <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.en.vtt" srclang="en" label="English" />
-  <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.fr.vtt" srclang="fr" label="Français" default />
   <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.es.vtt" srclang="es" label="Español" />
 </video>
 
-*Comment ajouter un capteur, 40 s, sur des données d'exemple : l’associer par son Device ID, indiquer où il se trouve, attendre son premier rapport. Commentaire en anglais ; sous-titres en anglais, français et espagnol (CC dans le lecteur).*
+*Ajouter un capteur, 40 s, sur des données d'exemple : le rattacher par son Device ID, indiquer où il est, attendre son premier rapport. Commentaire en français ; sous-titres en français, anglais et espagnol (CC dans le lecteur).*
 
 ## Avant de commencer
 

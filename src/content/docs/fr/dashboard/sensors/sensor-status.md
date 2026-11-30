@@ -4,6 +4,15 @@ title: Vérifier l'état d'un capteur
 
 Utilisez la page **Sensors** et la page du capteur pour vérifier que Grillo Cloud reçoit bien les données d'un capteur.
 
+<video controls preload="metadata" poster="/videos/dashboard/sensor-health.fr.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/sensor-health.fr.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/sensor-health.fr.vtt" srclang="fr" label="Français" />
+  <track kind="subtitles" src="/videos/dashboard/sensor-health.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/sensor-health.es.vtt" srclang="es" label="Español" />
+</video>
+
+*Vérifier l'état d'un capteur, 43 s, sur des données d'exemple : filtrer la liste par état, ouvrir un capteur, lire sa connectivité, ses événements, sa connexion et sa station. Commentaire en français ; sous-titres en français, anglais et espagnol (CC dans le lecteur).*
+
 ## États
 
 La colonne **State** provient des rapports d'état du capteur, qu'il envoie au moins toutes les minutes :

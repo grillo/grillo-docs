@@ -1,21 +1,21 @@
 WEBVTT
 
 1
-00:00:00.500 --> 00:00:07.094
+00:00:00.500 --> 00:00:07.021
 Les propriétaires et administrateurs d'un projet ajoutent ses capteurs. Voici comment.
 
 2
-00:00:07.094 --> 00:00:15.414
+00:00:07.021 --> 00:00:15.178
 Chaque capteur Grillo a un identifiant (Device ID) sur son étiquette. Saisissez-le pour l'ajouter.
 
 3
-00:00:15.414 --> 00:00:27.164
+00:00:15.178 --> 00:00:27.111
 Indiquez ensuite où il est : un nom, le site et sa position. La détection l'utilise dès lors.
 
 4
-00:00:27.164 --> 00:00:33.574
+00:00:27.111 --> 00:00:33.941
 Il envoie son premier rapport une ou deux minutes après avoir été alimenté et connecté.
 
 5
-00:00:33.574 --> 00:00:39.566
+00:00:33.941 --> 00:00:39.829
 Il apparaît alors dans Capteurs, avec son état et son dernier rapport.

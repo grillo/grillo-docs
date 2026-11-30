@@ -4,6 +4,15 @@ title: Event details
 
 Select an event in **Events**, on the Live map, or on the **Alerts** page to open its page. The title gives the magnitude and the place, with the event's status, its Event ID, and its revision.
 
+<video controls preload="metadata" poster="/videos/dashboard/event-details.en.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/event-details.en.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/event-details.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/event-details.fr.vtt" srclang="fr" label="Français" />
+  <track kind="subtitles" src="/videos/dashboard/event-details.es.vtt" srclang="es" label="Español" />
+</video>
+
+*An event's page, 48 s, on sample data: the map and the stations that picked it up, the origin and magnitude, the nearest waveforms, the arrivals, and Replay and Download. Spoken in English; subtitles in English, French and Spanish (CC in the player).*
+
 ![An event's page: map with rays to the stations, origin, magnitudes, alert, and waveforms of the nearest stations](/img/screenshots/cloud/event-page.png)
 
 An event imported from the previous Grillo Cloud is marked **old system**, with a line saying where it came from and, for an event from another agency's catalog such as USGS or EMSC, a link to its page there.

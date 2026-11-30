@@ -4,6 +4,15 @@ title: Verificar el estado de un sensor
 
 Use la página **Sensors** y la página del sensor para confirmar que Grillo Cloud está recibiendo datos de un sensor.
 
+<video controls preload="metadata" poster="/videos/dashboard/sensor-health.es.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/sensor-health.es.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/sensor-health.es.vtt" srclang="es" label="Español" />
+  <track kind="subtitles" src="/videos/dashboard/sensor-health.en.vtt" srclang="en" label="English" />
+  <track kind="subtitles" src="/videos/dashboard/sensor-health.fr.vtt" srclang="fr" label="Français" />
+</video>
+
+*Revisar el estado de un sensor, 43 s, con datos de ejemplo: filtrar la lista por estado, abrir un sensor y leer su conectividad, sus eventos, su conexión y su estación. Narración en español; subtítulos en español, inglés y francés (CC en el reproductor).*
+
 ## Estados
 
 La columna **State** procede de los reportes de estado del sensor, que envía cada minuto o con más frecuencia:

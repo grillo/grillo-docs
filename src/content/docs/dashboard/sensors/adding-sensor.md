@@ -8,6 +8,15 @@ Every Grillo sensor is registered in Grillo's inventory at the factory, so there
 
 Project owners and admins can claim sensors.
 
+<video controls preload="metadata" poster="/videos/dashboard/adding-a-sensor.jpg" width="1280" height="720" style="width:100%;height:auto">
+  <source src="/videos/dashboard/adding-a-sensor.mp4" type="video/mp4" />
+  <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.en.vtt" srclang="en" label="English" default />
+  <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.fr.vtt" srclang="fr" label="Français" />
+  <track kind="subtitles" src="/videos/dashboard/adding-a-sensor.es.vtt" srclang="es" label="Español" />
+</video>
+
+*How a sensor is added, 39 s, on sample data: claim it by its Device ID, say where it is, wait for its first report. Subtitles in English, French and Spanish (CC in the player).*
+
 ## Before you begin
 
 You need the sensor's 12-character Device ID, for example `A0B1C2D3E4F5`. It is printed on the sensor label. Record it before you close or install the enclosure.

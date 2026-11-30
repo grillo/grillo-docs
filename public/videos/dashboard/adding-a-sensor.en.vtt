@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:06.282
+A project's owners and admins add its sensors. Here is how they do it.
+
+2
+00:00:06.282 --> 00:00:14.289
+Every Grillo sensor has a Device ID on its label. Type it in and claim the sensor.
+
+3
+00:00:14.289 --> 00:00:26.038
+Then say where it is: a name, the site, and its position. Detection uses it from then on.
+
+4
+00:00:26.038 --> 00:00:32.294
+It reports within a minute or two of being powered and connected.
+
+5
+00:00:32.294 --> 00:00:38.154
+From then on it is in Sensors, with its state and last report.

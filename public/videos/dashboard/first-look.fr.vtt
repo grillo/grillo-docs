@@ -1,25 +1,25 @@
 WEBVTT
 
 1
-00:00:00.500 --> 00:00:06.332
+00:00:00.500 --> 00:00:07.020
 Voici le direct. Chaque losange sur la carte est un capteur de votre réseau.
 
 2
-00:00:06.332 --> 00:00:12.114
+00:00:07.020 --> 00:00:14.451
 Le panneau latéral dit ce que fait le réseau : surveillance, détection, ou séisme localisé.
 
 3
-00:00:12.114 --> 00:00:17.513
+00:00:14.451 --> 00:00:20.553
 Événements liste les séismes détectés par votre réseau, du plus récent au plus ancien.
 
 4
-00:00:17.514 --> 00:00:24.859
+00:00:20.553 --> 00:00:27.891
 Ouvrez-en un pour voir où il a eu lieu, sa magnitude et les capteurs qui l'ont enregistré.
 
 5
-00:00:24.859 --> 00:00:39.730
+00:00:27.891 --> 00:00:42.751
 Rejouer le repasse sur la carte, seconde par seconde, tel que le réseau l'a vu.
 
 6
-00:00:39.730 --> 00:00:45.091
-Le ? en haut renvoie au guide. Chaque page a aussi son ? à côté de son titre.
+00:00:42.751 --> 00:00:48.141
+Le menu Aide, en haut, ouvre le guide de la page où vous êtes.

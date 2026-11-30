@@ -1,25 +1,25 @@
 WEBVTT
 
 1
-00:00:00.500 --> 00:00:06.332
+00:00:00.500 --> 00:00:07.020
 This is Live. Each diamond on the map is one of your network's sensors.
 
 2
-00:00:06.332 --> 00:00:12.114
+00:00:07.020 --> 00:00:14.451
 The side panel says what the network is doing now: monitoring, detecting, or an earthquake located.
 
 3
-00:00:12.114 --> 00:00:17.513
+00:00:14.451 --> 00:00:20.553
 Events lists the earthquakes your network detected, newest first.
 
 4
-00:00:17.514 --> 00:00:24.859
+00:00:20.553 --> 00:00:27.891
 Open one to see where it was, how big it was, and which sensors recorded it.
 
 5
-00:00:24.859 --> 00:00:39.730
+00:00:27.891 --> 00:00:42.751
 Replay plays it back on the map, second by second, as the network saw it.
 
 6
-00:00:39.730 --> 00:00:45.091
-The ? at the top links to the guide. Every page has its own ? beside its title.
+00:00:42.751 --> 00:00:48.141
+Help, at the top, opens the guide for the page you are on.

@@ -1,0 +1,79 @@
+---
+title: Alerte sismique précoce
+---
+
+import {WarningTimeDiagram} from '../../../../components/Diagrams';
+
+L'alerte sismique précoce (EEW, pour *earthquake early warning*) détecte un séisme après son déclenchement et tente de prévenir les lieux concernés avant que les secousses destructrices ne les atteignent. Ce n'est pas une prédiction des séismes.
+
+## Pourquoi une alerte peut être possible
+
+Les ondes sismiques se propagent dans la Terre beaucoup plus lentement que les messages électroniques. Un système peut détecter les premières arrivées, estimer l'événement et les secousses attendues, et diffuser un message pendant que des ondes plus fortes se dirigent encore vers des lieux plus éloignés.
+
+```text
+Le séisme commence
+      ↓
+Les stations détectent le mouvement initial
+      ↓
+Le traitement associe les observations et estime l'événement
+      ↓
+Les secousses attendues sont évaluées pour les lieux ciblés
+      ↓
+Les alertes sont diffusées
+      ↓
+Les fortes secousses atteignent les lieux suffisamment éloignés
+```
+
+Chaque étape prend du temps. Le délai d'alerte dépend du séisme, de la géométrie des stations, des seuils de détection, du traitement, des communications, de la politique d'alerte et de la distance du destinataire à la source. Un tableau fixe du délai d'alerte en fonction de la distance épicentrale est trompeur, car la profondeur, la vitesse des ondes, la disposition du réseau et la latence varient.
+
+## Zone aveugle
+
+Les lieux proches de la source peuvent subir de fortes secousses avant que le système ait suffisamment d'observations pour émettre une alerte utile. Aucune densité de réseau ni aucune technologie de communication n'élimine complètement cette zone aveugle.
+
+<WarningTimeDiagram />
+
+## Les estimations initiales évoluent
+
+Les premières données ne représentent que le début d'une rupture. Les estimations automatiques peuvent changer à mesure que :
+
+- D'autres stations détectent l'événement
+- La rupture s'étend
+- Les pointés bruités ou incorrects sont rejetés
+- Les calculs de magnitude disposent de fenêtres de forme d'onde plus longues
+
+La conception des alertes doit tenir compte des messages tardifs, manqués, erronés et mis à jour. Les actions automatiques doivent reposer sur une évaluation des risques par des ingénieurs, et pas uniquement sur un seuil de magnitude.
+
+## Composantes d'un service d'EEW
+
+### Réseau de détection
+
+Les stations nécessitent une géométrie adaptée, un bruit suffisamment faible, un horodatage précis, une télémétrie fiable et des métadonnées connues.
+
+### Traitement
+
+Le système identifie les arrivées candidates, associe les stations, estime les paramètres de la source, prédit les secousses attendues et décide si les critères d'alerte sont remplis.
+
+### Diffusion des alertes
+
+Les messages peuvent être diffusés par des canaux d'alerte publics, des applications, des sirènes ou des interfaces directes entre machines. La latence et la disponibilité de la diffusion doivent être mesurées de bout en bout.
+
+### Réponse préparée
+
+Une alerte n'est utile que si les destinataires savent quoi faire. Les procédures, la formation, l'accessibilité, les tests et le comportement de repli font partie du système.
+
+## Actions appropriées
+
+Selon la juridiction et l'examen technique, les alertes peuvent appuyer des actions comme inciter les personnes à se baisser, s'abriter et s'agripper (*Drop, Cover, and Hold On*) ou mettre des systèmes contrôlés dans un état plus sûr. Le contrôle automatique de trains, de réseaux de services publics, de procédés industriels, d'ascenseurs ou de systèmes médicaux exige une conception spécialisée, un comportement à sécurité intégrée et l'approbation des exploitants responsables.
+
+## Détection des séismes dans Grillo Cloud
+
+Les capteurs Grillo fournissent des observations à un réseau. Avec les forfaits Seismic et Enterprise, Grillo Cloud transforme ces observations en informations automatiques sur les événements et affiche les détections sur une carte en direct pour votre équipe. Ce n'est pas un service d'alerte public : diffuser des alertes au public exige ses propres canaux de diffusion, sa gouvernance et ses tests.
+
+Ne présentez pas une installation de capteurs comme un système d'EEW opérationnel tant que toute la chaîne de détection, d'alerte, de gouvernance et de réponse n'a pas été validée.
+
+## Pour aller plus loin
+
+- [USGS ShakeAlert](https://www.usgs.gov/programs/earthquake-hazards/science/shakealert)
+- [Earthquake Country Alliance : Drop, Cover, and Hold On](https://www.earthquakecountry.org/step5/)
+- [Fonctionnement de la détection des séismes](/fr/events/how-detection-works)
+- [Détection des séismes](/fr/events)

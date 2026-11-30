@@ -13,7 +13,7 @@ export const onRequest = defineRouteMiddleware((context) => {
     const attrs = tag.attrs;
     if (!attrs) continue;
     if (description && (attrs.name === 'description' || attrs.property === 'og:description')) attrs.content = description;
-    if (attrs.rel === 'canonical' && typeof attrs.href === 'string') attrs.href = withoutHtml(attrs.href);
+    if ((attrs.rel === 'canonical' || attrs.hreflang) && typeof attrs.href === 'string') attrs.href = withoutHtml(attrs.href);
     if (attrs.property === 'og:url' && typeof attrs.content === 'string') attrs.content = withoutHtml(attrs.content);
   }
   route.head.push({tag: 'link', attrs: {rel: 'alternate', type: 'text/markdown', href: markdownPath(route.id)}});

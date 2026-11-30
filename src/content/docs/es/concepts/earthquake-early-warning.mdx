@@ -1,0 +1,79 @@
+---
+title: Alerta sísmica temprana
+---
+
+import {WarningTimeDiagram} from '../../../../components/Diagrams';
+
+La alerta sísmica temprana (EEW, por sus siglas en inglés) detecta un sismo después de que comienza e intenta avisar a los lugares antes de que les llegue el sacudimiento destructivo. No es una predicción de sismos.
+
+## Por qué puede ser posible alertar
+
+Las ondas sísmicas viajan por la Tierra mucho más despacio que los mensajes electrónicos. Un sistema puede detectar las primeras llegadas, estimar el evento y el sacudimiento esperado, y distribuir un mensaje mientras las ondas más fuertes todavía viajan hacia lugares más lejanos.
+
+```text
+Comienza el sismo
+      ↓
+Las estaciones detectan el movimiento inicial
+      ↓
+El procesamiento asocia las observaciones y estima el evento
+      ↓
+Se evalúa el sacudimiento esperado en los lugares de interés
+      ↓
+Se distribuyen las alertas
+      ↓
+El sacudimiento fuerte llega a los lugares suficientemente lejanos
+```
+
+Cada paso consume tiempo. El tiempo de alerta depende del sismo, la geometría de las estaciones, los umbrales de detección, el procesamiento, las comunicaciones, la política de alertas y la distancia del destinatario a la fuente. Una tabla fija de tiempo de alerta según la distancia epicentral es engañosa, porque la profundidad, las velocidades de las ondas, la disposición de la red y la latencia varían.
+
+## Zona ciega
+
+Los lugares cercanos a la fuente pueden sentir un sacudimiento fuerte antes de que el sistema tenga suficientes observaciones para emitir una alerta útil. Ninguna densidad de red ni tecnología de comunicaciones elimina por completo esta zona ciega.
+
+<WarningTimeDiagram />
+
+## Las estimaciones iniciales cambian
+
+Los primeros datos representan solo el comienzo de una ruptura. Las estimaciones automáticas pueden cambiar a medida que:
+
+- Más estaciones detectan el evento
+- La ruptura crece
+- Se descartan lecturas ruidosas o incorrectas
+- Los cálculos de magnitud reciben ventanas de forma de onda más largas
+
+El diseño de las alertas debe tener en cuenta mensajes tardíos, perdidos, falsos y actualizados. Las acciones automáticas deben basarse en una evaluación de riesgos de ingeniería, no solo en un umbral de magnitud.
+
+## Componentes de un servicio de EEW
+
+### Red de detección
+
+Las estaciones requieren una geometría adecuada, un ruido suficientemente bajo, una sincronización precisa, una telemetría confiable y metadatos conocidos.
+
+### Procesamiento
+
+El sistema identifica las llegadas candidatas, asocia las estaciones, estima los parámetros de la fuente, predice el sacudimiento esperado y decide si se cumplen los criterios de alerta.
+
+### Entrega de alertas
+
+Los mensajes pueden entregarse por canales públicos de alerta, aplicaciones, sirenas o interfaces directas entre máquinas. La latencia y la disponibilidad de la entrega deben medirse de extremo a extremo.
+
+### Respuesta preparada
+
+Una alerta solo es útil cuando los destinatarios saben qué hacer. Los procedimientos, la capacitación, la accesibilidad, las pruebas y el comportamiento de respaldo forman parte del sistema.
+
+## Acciones apropiadas
+
+Según la jurisdicción y la revisión de ingeniería, las alertas pueden apoyar acciones como indicar a las personas que se agachen, se cubran y se sujeten (*Drop, Cover, and Hold On*) o llevar sistemas controlados a un estado más seguro. El control automático de trenes, servicios públicos, procesos industriales, ascensores o sistemas médicos requiere un diseño especializado, un comportamiento a prueba de fallos y la aprobación de los operadores responsables.
+
+## Detección de sismos en Grillo Cloud
+
+Los sensores Grillo aportan observaciones a una red. En los planes Seismic y Enterprise, Grillo Cloud convierte esas observaciones en información automática de eventos y muestra las detecciones en un mapa en vivo para su equipo. No es un servicio público de alerta: entregar alertas al público requiere sus propios canales de entrega, gobernanza y pruebas.
+
+No presente una instalación de sensores como un sistema de EEW operativo hasta que se haya validado toda la cadena de detección, alerta, gobernanza y respuesta.
+
+## Lecturas adicionales
+
+- [USGS ShakeAlert](https://www.usgs.gov/programs/earthquake-hazards/science/shakealert)
+- [Earthquake Country Alliance: Drop, Cover, and Hold On](https://www.earthquakecountry.org/step5/)
+- [Cómo funciona la detección de sismos](/es/events/how-detection-works)
+- [Detección de sismos](/es/events)

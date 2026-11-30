@@ -1,6 +1,6 @@
 # Grillo Docs
 
-English documentation for [docs.grillo.io](https://docs.grillo.io), covering Grillo sensors (Pulse, One, Slide), Grillo Cloud and its plans (Structural, Network, Seismic, Enterprise), the Grillo Cloud data API, Grillo Cloud for Slide, seismic concepts, and support.
+English, French, and Spanish documentation for [docs.grillo.io](https://docs.grillo.io), covering Grillo sensors (Pulse, One, Slide), Grillo Cloud and its plans (Structural, Network, Seismic, Enterprise), the Grillo Cloud data API, Grillo Cloud for Slide, seismic concepts, and support.
 
 ## Quick start
 
@@ -41,6 +41,8 @@ src/content/docs/
 
 Folder and file names under `src/content/docs/` are public URLs (`hardware/grillo-pulse/index.md` is `/hardware/grillo-pulse`). Keep them stable even when a product is renamed, and change the page title instead.
 
+French (`fr/`) and Spanish (`es/`) mirror the English paths under `src/content/docs/`. Update both translations when you change a page. Link to pages under the same locale and use the translated heading IDs for fragment links. Images and videos are shared across locales.
+
 See [SITE.md](SITE.md) for the supported navigation.
 
 ## Content rules
@@ -50,7 +52,6 @@ See [SITE.md](SITE.md) for the supported navigation.
 - Use the product names from `grillo-web`: **Grillo Cloud**, **Grillo Pulse**, **Grillo One**, **Grillo Slide**. Treat `grillo-web` as naming and positioning context, not an electrical or API authority.
 - Use the labels shown in the product UI: **project**, **claim**, **Device ID**, **station code** in Grillo Cloud; **site**, **sensor group**, **base**, **rover** for Slide.
 - Do not publish planned controls, placeholder values, unapproved warranty terms, or an API without a deployed contract.
-- Keep documentation English-only until the content and translation process are stable.
 
 ## Images
 

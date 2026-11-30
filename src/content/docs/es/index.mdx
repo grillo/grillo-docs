@@ -1,0 +1,58 @@
+---
+title: Documentación de Grillo
+---
+
+import { Aside, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+Instale sus sensores Grillo, conéctelos y trabaje con sus datos en Grillo Cloud.
+
+<CardGrid>
+  <LinkCard
+    title="Grillo Pulse"
+    description="Sensor sísmico con geófono y acelerómetro, con conexión móvil o Ethernet. Revise el equipo, vincúlelo a su proyecto, conéctelo, instálelo y verifique que funcione."
+    href="/es/hardware/grillo-pulse/quick-start"
+  />
+  <LinkCard
+    title="Grillo One"
+    description="Sensor de código abierto para movimientos fuertes, con conexión Ethernet o Wi-Fi. Conéctelo a su red y fíjelo en su sitio."
+    href="/es/hardware/grillo-one"
+  />
+  <LinkCard
+    title="Grillo Slide"
+    description="Base y receptores móviles GNSS para monitorear deslizamientos de tierra. Coloque la tarjeta SIM, configure el APN con la app e instale los equipos en el sitio."
+    href="/es/hardware/grillo-slide"
+  />
+  <LinkCard
+    title="Grillo Cloud"
+    description="Vincule sus sensores Pulse y One, revise su estado y actualice el firmware. Según su plan, registre disparos en estructuras, descargue formas de onda o detecte sismos."
+    href="/es/dashboard"
+  />
+  <LinkCard
+    title="Grillo Cloud para Slide"
+    description="Consulte el movimiento del terreno y el estado de los dispositivos de sus kits Slide y exporte los datos."
+    href="/es/slide-cloud"
+  />
+</CardGrid>
+
+## Lista de verificación para un sensor nuevo
+
+**Grillo Pulse y Grillo One**
+
+1. [Cree una cuenta de Grillo Cloud](/es/dashboard/account/creating-account) desde la invitación a su proyecto.
+2. [Vincule el sensor](/es/dashboard/sensors/adding-sensor) con su identificador de 12 caracteres (Device ID) o con el código QR de su etiqueta.
+3. Siga la guía de instalación de su sensor: [Pulse](/es/hardware/grillo-pulse) o [One](/es/hardware/grillo-one).
+4. [Compruebe que el sensor esté en línea](/es/dashboard/sensors/sensor-status) en la lista de sensores.
+
+**Grillo Slide**
+
+1. [Coloque la tarjeta SIM y configure el APN](/es/hardware/grillo-slide/sim-and-apn) en la base.
+2. [Instale los dispositivos en el sitio](/es/hardware/grillo-slide/installation) y deje que la base [determine su posición](/es/hardware/grillo-slide/installation#hacer-el-levantamiento-de-la-base).
+3. [Compruebe las primeras mediciones](/es/slide-cloud/sites-and-devices) en slide.grillo.io.
+
+<Aside type="caution" title="Compruebe la alimentación antes de conectar un Pulse">
+Grillo Pulse funciona con una fuente de 12 V CC. Sus puertos USB solo transmiten datos y no pueden alimentarlo. Contacte al equipo de soporte de Grillo si los accesorios suministrados no coinciden con su pedido.
+</Aside>
+
+## ¿Necesita ayuda?
+
+Use el chat de este sitio, lea las [preguntas frecuentes](/es/support/faq) o [contacte al equipo de soporte de Grillo](/es/support/contact).

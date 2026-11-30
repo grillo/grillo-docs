@@ -1,0 +1,58 @@
+---
+title: Documentation Grillo
+---
+
+import { Aside, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+Installez vos capteurs Grillo, connectez-les et exploitez leurs données dans Grillo Cloud.
+
+<CardGrid>
+  <LinkCard
+    title="Grillo Pulse"
+    description="Capteur sismique avec géophone et accéléromètre, sur réseau mobile ou Ethernet. Inspectez-le, associez-le à votre projet, connectez-le, installez-le et vérifiez son fonctionnement."
+    href="/fr/hardware/grillo-pulse/quick-start"
+  />
+  <LinkCard
+    title="Grillo One"
+    description="Capteur open source pour les fortes secousses, sur Ethernet ou Wi-Fi. Connectez-le à votre réseau et fixez-le."
+    href="/fr/hardware/grillo-one"
+  />
+  <LinkCard
+    title="Grillo Slide"
+    description="Base et mobiles GNSS pour la surveillance des glissements de terrain. Insérez la carte SIM, configurez l’APN avec l’application et installez le matériel sur le site."
+    href="/fr/hardware/grillo-slide"
+  />
+  <LinkCard
+    title="Grillo Cloud"
+    description="Associez vos capteurs Pulse et One, vérifiez leur état et mettez à jour leur micrologiciel. Selon votre forfait, enregistrez les déclenchements dans les structures, téléchargez des formes d’onde ou détectez des séismes."
+    href="/fr/dashboard"
+  />
+  <LinkCard
+    title="Grillo Cloud pour Slide"
+    description="Consultez les déplacements du terrain et l’état des appareils de vos kits Slide, puis exportez les données."
+    href="/fr/slide-cloud"
+  />
+</CardGrid>
+
+## Vérifications pour un nouveau capteur
+
+**Grillo Pulse et Grillo One**
+
+1. [Créez un compte Grillo Cloud](/fr/dashboard/account/creating-account) à partir de l’invitation à votre projet.
+2. [Associez le capteur](/fr/dashboard/sensors/adding-sensor) à l’aide de son identifiant à 12 caractères (Device ID) ou du code QR sur son étiquette.
+3. Suivez le guide d’installation de votre capteur : [Pulse](/fr/hardware/grillo-pulse) ou [One](/fr/hardware/grillo-one).
+4. [Vérifiez que le capteur est en ligne](/fr/dashboard/sensors/sensor-status) dans la liste des capteurs.
+
+**Grillo Slide**
+
+1. [Insérez la carte SIM et configurez l’APN](/fr/hardware/grillo-slide/sim-and-apn) de la base.
+2. [Installez les appareils sur le site](/fr/hardware/grillo-slide/installation) et laissez la base [déterminer sa position](/fr/hardware/grillo-slide/installation#effectuer-le-levé-de-la-base).
+3. [Vérifiez les premières mesures](/fr/slide-cloud/sites-and-devices) sur slide.grillo.io.
+
+<Aside type="caution" title="Vérifiez l’alimentation avant de brancher un Pulse">
+Grillo Pulse fonctionne avec une alimentation de 12 V CC. Ses ports USB servent uniquement au transfert de données et ne peuvent pas l’alimenter. Contactez l’assistance Grillo si les accessoires fournis ne correspondent pas à votre commande.
+</Aside>
+
+## Besoin d’aide ?
+
+Utilisez le chat de ce site, consultez la [FAQ](/fr/support/faq) ou [contactez l’assistance Grillo](/fr/support/contact).

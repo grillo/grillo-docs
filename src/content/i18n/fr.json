@@ -1,0 +1,11 @@
+{
+  "grillo.search.label": "Rechercher dans la documentation",
+  "grillo.search.clear": "Effacer la recherche",
+  "grillo.search.results": "Résultats de recherche",
+  "grillo.search.pending": "Recherche en cours…",
+  "grillo.search.noResults": "Aucun résultat pour « {query} ».",
+  "grillo.theme.toggle": "Basculer entre le thème sombre et le thème clair",
+  "grillo.markdown.copy": "Copier au format Markdown",
+  "grillo.markdown.download": "Télécharger le fichier .md",
+  "grillo.markdown.copied": "Copié"
+}

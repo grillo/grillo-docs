@@ -1,9 +1,15 @@
 ---
 // Inline search: type in the header field and results drop down beneath it (no modal).
 // Uses the Pagefind index Starlight builds; it only exists in a production build.
+const { t } = Astro.locals;
 ---
 
-<grillo-search class="gs" data-dev={import.meta.env.DEV ? '' : undefined}>
+<grillo-search
+  class="gs"
+  data-dev-message={import.meta.env.DEV ? t('search.devWarning') : undefined}
+  data-pending={t('grillo.search.pending')}
+  data-no-results={t('grillo.search.noResults')}
+>
   <div class="gs-field">
     <svg class="gs-icon" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16">
       <path
@@ -13,21 +19,21 @@
     </svg>
     <input
       type="search"
-      placeholder="Search"
+      placeholder={t('search.label')}
       autocomplete="off"
       spellcheck="false"
       role="combobox"
-      aria-label="Search the docs"
+      aria-label={t('grillo.search.label')}
       aria-expanded="false"
       aria-controls="gs-results"
       aria-autocomplete="list"
       aria-keyshortcuts="Control+K Meta+K /"
     />
-    <button type="button" class="gs-clear" aria-label="Clear search" hidden>×</button>
+    <button type="button" class="gs-clear" aria-label={t('grillo.search.clear')} hidden>×</button>
     <kbd class="gs-key" aria-hidden="true">Ctrl K</kbd>
   </div>
   <div class="gs-panel" hidden>
-    <ul id="gs-results" class="gs-results" role="listbox" aria-label="Search results"></ul>
+    <ul id="gs-results" class="gs-results" role="listbox" aria-label={t('grillo.search.results')}></ul>
     <p class="gs-status" role="status"></p>
   </div>
 </grillo-search>
@@ -46,8 +52,6 @@
       return pf;
     })());
 
-  const DEV_MESSAGE = 'Search works in a production build: npm run build && npm run preview';
-
   class GrilloSearch extends HTMLElement {
     input = this.querySelector('input')!;
     panel = this.querySelector<HTMLElement>('.gs-panel')!;
@@ -55,7 +59,7 @@
     status = this.querySelector<HTMLElement>('.gs-status')!;
     clear = this.querySelector<HTMLButtonElement>('.gs-clear')!;
     state: State = initialState;
-    dev = this.dataset.dev !== undefined;
+    devMessage = this.dataset.devMessage;
 
     dispatch = (e: SearchEvent) => {
       const prev = this.state;
@@ -68,7 +72,7 @@
       if (key && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) key.textContent = '⌘ K';
 
       this.input.addEventListener('focus', () => {
-        if (!this.dev) loadPagefind();
+        if (!this.devMessage) loadPagefind();
         this.dispatch({ type: 'focus' });
       });
       this.input.addEventListener('input', () => this.setQuery(this.input.value));
@@ -100,8 +104,8 @@
       this.dispatch({ type: 'input', query: value });
       const { query, gen } = this.state;
       if (!query) return;
-      if (this.dev) this.dispatch({ type: 'results', gen, options: [], message: DEV_MESSAGE });
-      else runSearch(() => this.state, this.dispatch, loadPagefind(), query);
+      if (this.devMessage) this.dispatch({ type: 'results', gen, options: [], message: this.devMessage });
+      else runSearch(() => this.state, this.dispatch, loadPagefind(), query, this.dataset.noResults);
     }
 
     onKey(e: KeyboardEvent) {
@@ -137,8 +141,8 @@
       } else {
         this.input.removeAttribute('aria-activedescendant');
       }
-      this.status.textContent = s.message;
-      this.status.hidden = !s.message;
+      this.status.textContent = s.pending ? this.dataset.pending ?? s.message : s.message;
+      this.status.hidden = !this.status.textContent;
       this.panel.hidden = !s.open;
       this.input.setAttribute('aria-expanded', String(s.open));
     }

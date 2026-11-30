@@ -1,6 +1,6 @@
 # grillo-docs
 
-English documentation for docs.grillo.io, built with Astro Starlight. Pages live in `src/content/docs/`, images in `public/img/`, and the sidebar in `astro.config.mjs`. See `README.md` for the content structure and `SITE.md` for the site map.
+English, French, and Spanish documentation for docs.grillo.io, built with Astro Starlight. Pages live in `src/content/docs/`, images in `public/img/`, and the sidebar in `astro.config.mjs`. See `README.md` for the content structure and `SITE.md` for the site map.
 
 ## Commands
 
@@ -13,7 +13,7 @@ English documentation for docs.grillo.io, built with Astro Starlight. Pages live
 
 - Admonitions are `:::note`, `:::tip`, `:::caution` and `:::danger`, with an optional title: `:::caution[Power it only from 12 V DC]`.
 - Diagrams: use a ```` ```mermaid ```` block. Add `:::accent` to a node to draw it in Grillo orange.
-- Each page is also published as Markdown at its URL plus `.md`, and all pages together at `/llms.txt` and `/llms-full.txt`.
+- Each page is also published as Markdown at its URL plus `.md`. The `llms.txt` index and `llms-full.txt` collection are available at the root for English, under `/fr` for French, and under `/es` for Spanish.
 
 ## Copy rules
 

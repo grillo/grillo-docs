@@ -8,7 +8,11 @@ import starlightLinksValidator from 'starlight-links-validator';
 const INTERCOM_APP_ID = 'hkgzlx5c';
 
 /** @param {string} slug */
-const overview = (slug) => ({slug, label: 'Overview'});
+const overview = (slug) => ({
+  slug,
+  label: 'Overview',
+  translations: {fr: 'Vue d’ensemble', es: 'Descripción general'},
+});
 
 export default defineConfig({
   site: 'https://docs.grillo.io',
@@ -29,6 +33,11 @@ export default defineConfig({
     }),
     starlight({
       title: 'Grillo Docs',
+      locales: {
+        root: {label: 'English', lang: 'en'},
+        fr: {label: 'Français'},
+        es: {label: 'Español'},
+      },
       description: 'Earthquake and landslide monitoring made simple',
       favicon: '/favicon.svg',
       head: [
@@ -53,16 +62,17 @@ export default defineConfig({
         PageTitle: './src/components/PageTitle.astro',
         Search: './src/components/Search.astro',
       },
-      plugins: [starlightLinksValidator({errorOnLocalLinks: false})],
+      plugins: [starlightLinksValidator({errorOnLocalLinks: false, errorOnInconsistentLocale: true})],
       sidebar: [
-        {slug: 'index', label: 'Home'},
+        {slug: 'index', label: 'Home', translations: {fr: 'Accueil', es: 'Inicio'}},
         {
           label: 'Start here',
+          translations: {fr: 'Premiers pas', es: 'Primeros pasos'},
           items: [
             overview('getting-started'),
             'getting-started/what-is-grillo',
             'getting-started/choosing-your-sensor',
-            {slug: 'hardware', label: 'All sensors'},
+            {slug: 'hardware', label: 'All sensors', translations: {fr: 'Tous les capteurs', es: 'Todos los sensores'}},
           ],
         },
         {
@@ -109,6 +119,7 @@ export default defineConfig({
         },
         {
           label: 'Sensors in Grillo Cloud',
+          translations: {fr: 'Capteurs dans Grillo Cloud', es: 'Sensores en Grillo Cloud'},
           collapsed: true,
           items: [
             overview('dashboard/sensors'),
@@ -124,11 +135,13 @@ export default defineConfig({
         },
         {
           label: 'Structural monitoring',
+          translations: {fr: 'Surveillance des structures', es: 'Monitoreo estructural'},
           collapsed: true,
           items: [overview('modules/structural-health-monitoring'), 'dashboard/triggers', 'dashboard/alerts'],
         },
         {
           label: 'Earthquake detection',
+          translations: {fr: 'Détection des séismes', es: 'Detección de sismos'},
           collapsed: true,
           items: [
             overview('events'),
@@ -141,6 +154,7 @@ export default defineConfig({
         },
         {
           label: 'Data',
+          translations: {fr: 'Données', es: 'Datos'},
           collapsed: true,
           items: [
             'dashboard/data/waveforms',
@@ -151,6 +165,7 @@ export default defineConfig({
         },
         {
           label: 'Grillo Cloud for Slide',
+          translations: {fr: 'Grillo Cloud pour Slide', es: 'Grillo Cloud para Slide'},
           collapsed: true,
           items: [
             overview('slide-cloud'),
@@ -161,6 +176,7 @@ export default defineConfig({
         },
         {
           label: 'Concepts',
+          translations: {fr: 'Concepts', es: 'Conceptos'},
           collapsed: true,
           items: [
             'concepts/seismic-networks',
@@ -173,6 +189,7 @@ export default defineConfig({
         },
         {
           label: 'Support',
+          translations: {fr: 'Assistance', es: 'Soporte'},
           collapsed: true,
           items: ['support/faq', 'support/contact'],
         },

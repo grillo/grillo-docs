@@ -16,14 +16,15 @@ Grillo Pulse runs from 9–16 V DC (12 V nominal) through its M12 power connecto
 | Accelerometer | Three-axis MEMS. Channels `HNZ`, `HNN`, `HNE` at 125 samples per second. |
 | Connectivity | **Pulse Cellular:** LTE Cat-1. **Pulse Ethernet:** 10/100 wired Ethernet through an M12 connector. |
 | Power | 9–16 V DC (12 V nominal), through the M12 4-pin power connector. No built-in solar or battery. |
-| Connectors | M12 power and SMA GPS antenna on both variants. Plus SMA cellular antenna on Pulse Cellular, or M12 Ethernet on Pulse Ethernet. See [What's in the Box](/hardware/grillo-pulse/whats-in-the-box). |
+| Connectors | M12 power and SMA GPS antenna on both variants, plus M12 Ethernet on Pulse Ethernet. Pulse Cellular has a built-in cellular antenna. See [What's in the Box](/hardware/grillo-pulse/whats-in-the-box). |
 | Timing | GPS, or network time (NTP) |
-| Status lights | Inside the enclosure only. Use Grillo Cloud to check the sensor. |
+| Enclosure | IP68 plastic shell on a steel base plate, 194 × 97 mm, 54.5 mm tall. |
+| Status light | On the connector end. See [Status light](/hardware/grillo-pulse/troubleshooting#status-light). |
 | Managed in | [Grillo Cloud](/dashboard) |
 
 ## Two variants
 
-The two variants are the same sensor with a different connection. Check your order or the enclosure label to see which one you have.
+The two variants are the same sensor with a different connection. Check your order or the enclosure label to see which one you have. Pulse Ethernet has three sockets on its connector end, marked `gps`, `eth` and `dc 12v`; Pulse Cellular has no `eth` socket.
 
 - **Pulse Cellular** connects over the mobile network. Use it where there is mobile coverage and no wired network. See [Cellular and SIM](/hardware/grillo-pulse/sim-card-setup).
 - **Pulse Ethernet** connects to a wired network. Use it where you have a network port and want a fixed connection. See [Connectivity](/hardware/grillo-pulse/network-setup).

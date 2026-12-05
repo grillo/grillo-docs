@@ -10,7 +10,7 @@ Chaque Pulse utilise une seule connexion, déterminée par sa version. Consultez
 
 Pulse Cellular se connecte en LTE. Si votre commande comprend une carte SIM Grillo, Grillo l'installe et la configure : vous n'avez pas à saisir d'APN ni aucun autre paramètre.
 
-1. Vissez l'antenne cellulaire sur le connecteur cellulaire SMA, et l'antenne GPS (palet) sur le connecteur GPS SMA.
+1. Vissez l'antenne GPS (palet) sur la prise SMA marquée `gps`. L'antenne cellulaire est intégrée : il n'y a rien d'autre à monter.
 2. Vérifiez qu'il y a une couverture mobile au point d'installation.
 3. Branchez le 12 V CC sur le connecteur d'alimentation M12, à l'aide du câble d'alimentation M12 vers CC.
 

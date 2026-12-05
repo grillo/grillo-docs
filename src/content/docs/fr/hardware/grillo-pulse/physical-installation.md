@@ -15,7 +15,7 @@ Privilégiez un emplacement :
 - À l'écart des machines, pompes, équipements CVC, portes, routes et zones de passage
 - Protégé des inondations, de l'eau stagnante, des chocs, des manipulations malveillantes et des tensions sur les câbles
 - Accessible pour la maintenance
-- Adapté aux antennes cellulaire, Ethernet et de positionnement nécessaires
+- Adapté à la connexion : une couverture mobile pour Pulse Cellular (son antenne est à l'intérieur de la coque, donc pas dans un coffret métallique), ou un câble réseau pour Pulse Ethernet, et une vue dégagée sur le ciel pour l'antenne GPS
 
 Notez les sources de bruit ambiant inévitables.
 
@@ -25,29 +25,29 @@ Notez les sources de bruit ambiant inévitables.
 2. Vérifiez que le capteur est associé au bon projet.
 3. Notez et photographiez les étiquettes extérieures.
 4. Vérifiez que la visserie de fixation est adaptée à la surface.
-5. Relisez les instructions fournies pour le boîtier, les câbles et l'étanchéité.
+5. Prévoyez quatre boulons ou chevilles M5 adaptés à la surface.
 6. Coupez l'alimentation avant toute intervention d'installation.
 
 ## Fixer et orienter
 
-Le géophone mesure le mouvement vertical : le boîtier doit donc être installé dans l'orientation verticale indiquée et mis de niveau à l'aide des repères fournis.
+Boulonnez la plaque de base en acier à plat sur une surface horizontale, coque vers le haut. Elle comporte deux trous de 5,5 mm à chaque extrémité, pour des boulons ou chevilles M5.
+
+![Grillo Pulse vu de dessus : la coque mesure 164 mm de long, la plaque de base en acier 194 × 97 mm, avec deux trous de fixation à chaque extrémité. Le repère nord, un triangle et la lettre n, se trouve sur le dessus, dans le coin à l'extrémité opposée aux connecteurs.](/img/products/grillo-pulse-top.webp)
 
 - Débarrassez la surface de fixation des matériaux non adhérents.
-- Fixez le support de façon qu'il ne puisse ni basculer, ni glisser, ni pivoter.
-- Utilisez un niveau sur la surface de référence indiquée sur le schéma d'installation.
-- Ne déduisez pas l'orientation d'un connecteur ou d'une entrée de câble.
+- Orientez vers le nord le repère nord situé sur le dessus de la coque (un triangle et la lettre `n`, dans le coin opposé aux connecteurs). Le capteur rapporte ses canaux horizontaux par rapport à ce repère.
+- Vérifiez avec un niveau posé sur le dessus de la plaque de base que le capteur est de niveau.
+- Serrez les quatre boulons de façon que la plaque ne puisse ni basculer, ni glisser, ni pivoter.
 - Faites passer les câbles avec un serre-câble anti-traction et une boucle d'égouttement si nécessaire.
 - Respectez les limites de courbure et d'étanchéité des câbles d'antenne.
 
 ## Alimentation et étanchéité
 
-- Vérifiez que le géophone est branché (voir [Démarrage rapide Pulse](/fr/hardware/grillo-pulse/quick-start#3-brancher-le-géophone)) avant de refermer le boîtier pour la dernière fois.
 - Alimentez le capteur en 9–16 V CC (12 V nominal) via son connecteur d'alimentation M12.
-- Ne branchez rien sur les ports USB. Ils ne transportent que des données, pour la maintenance, et ne peuvent pas alimenter le capteur.
-- N'ouvrez pas et ne modifiez pas le boîtier, sauf pour brancher le géophone ou à la demande du support Grillo.
+- N'ouvrez pas et ne modifiez pas le capteur, sauf à la demande du support Grillo.
 - Assurez-vous que chaque connecteur M12 et SMA est serré à fond.
-- Inspectez les joints, les entrées de câbles et les serre-câbles avant de mettre sous tension.
-- Veillez à ce que les câbles ne puissent pas recueillir d'eau ni la diriger vers le boîtier.
+- Posez un capuchon sur chaque prise inutilisée et vérifiez les serre-câbles avant de mettre sous tension.
+- Faites passer les câbles de façon que l'eau s'en écoule, et non qu'elle les suive jusqu'aux connecteurs.
 
 ## Réception finale
 

@@ -5,17 +5,17 @@ title: Inicio rápido de Pulse
 Pruebe un Grillo Pulse en el banco antes de llevarlo al sitio. Lleva unos 15 minutos y detecta la mayoría de los problemas mientras aún son fáciles de corregir.
 
 :::caution[Antes de conectar nada]
-Alimente el sensor solo con 9–16 V CC (12 V nominales), a través de su conector de alimentación M12. No conecte ningún cable USB. Abra la caja solo para conectar el geófono (paso 3), o cuando el soporte de Grillo se lo pida.
+Alimente el sensor solo con 9–16 V CC (12 V nominales), a través de su conector de alimentación M12. No abra la caja: todo lo que hay dentro viene conectado de fábrica. La única excepción es instalar su propia SIM en Pulse Cellular; consulte [Celular y SIM](/es/hardware/grillo-pulse/sim-card-setup).
 :::
 
 ```mermaid
 flowchart TD
-  A[1. Inspeccionar y anotar] --> B[2. Vincularlo a Grillo Cloud] --> C[3. Conectar el geófono] --> D{4. Conectarlo}
-  D -->|Pulse Cellular| E[Montar las antenas celular y GPS]
+  A[1. Inspeccionar y anotar] --> B[2. Vincularlo a Grillo Cloud] --> D{3. Conectarlo}
+  D -->|Pulse Cellular| E[Montar la antena GPS]
   D -->|Pulse Ethernet| F[Conectar el cable Ethernet]
-  E --> G[5. Encender con 9–16 V CC]
+  E --> G[4. Encender con 9–16 V CC]
   F --> G
-  G --> H[6. En línea en Grillo Cloud]:::accent --> I[7. Preparar el sitio]
+  G --> H[5. En línea en Grillo Cloud]:::accent --> I[6. Preparar el sitio]
   classDef accent stroke-width:2px
 ```
 
@@ -38,22 +38,11 @@ Deténgase y [contacte con el soporte](/es/support/contact) si algo está dañad
 
 El sensor aparece en la lista como **not seen**. Es lo esperado hasta que esté alimentado y conectado.
 
-## 3. Conectar el geófono
-
-El geófono se envía desconectado. Hágalo una sola vez, con la alimentación desconectada:
-
-1. Abra la tapa de la caja.
-2. Conecte el cable JST del geófono a su conector JST de la placa de circuito. Empújelo hasta el fondo.
-3. No toque los puertos USB ni la SIM.
-4. Cierre la tapa, comprobando que la junta está bien asentada y que no queda ningún cable atrapado.
-
-Sin esto, el sensor no registra datos del geófono (canal `EHZ`).
-
-## 4. Conectarlo
+## 3. Conectarlo
 
 **Pulse Cellular**
 
-- [ ] Enrosque la antena celular en el conector celular SMA, y la antena GPS tipo disco en el conector GPS SMA.
+- [ ] Enrosque la antena GPS tipo disco en la toma SMA marcada `gps`. La antena celular está integrada.
 - [ ] Compruebe que tiene cobertura móvil en el lugar de la prueba.
 
 Si Grillo suministró la SIM, ya está configurada; no hay nada que ajustar.
@@ -64,16 +53,16 @@ Si Grillo suministró la SIM, ya está configurada; no hay nada que ajustar.
 - [ ] Para usar la sincronización GPS, enrosque la antena GPS tipo disco en el conector GPS SMA.
 - [ ] Asegúrese de que la red permite UDP saliente en los puertos 5683 y 5684.
 
-## 5. Encender
+## 4. Encender
 
 Conecte el cable de alimentación M12 a CC al conector de alimentación M12 y luego a una fuente de 9–16 V CC (12 V nominales) o a un kit solar. El sensor arranca, se conecta y empieza a enviar informes.
 
 - Pulse Ethernet suele estar en línea en menos de un minuto.
 - Pulse Cellular puede tardar hasta 5 minutos la primera vez, mientras se registra en la red móvil y ajusta su reloj.
 
-Las luces de estado están dentro de la caja y no se ven desde fuera, así que use Grillo Cloud para comprobar el sensor.
+Observe la luz de estado en el extremo de los conectores, junto a la toma GPS: consulte [Luz de estado](/es/hardware/grillo-pulse/troubleshooting#luz-de-estado). Luego confírmelo en Grillo Cloud.
 
-## 6. Comprobar Grillo Cloud
+## 5. Comprobar Grillo Cloud
 
 - [ ] Busque el sensor por su ID del dispositivo o su código de estación.
 - [ ] Muestra **online**.
@@ -84,7 +73,7 @@ Las luces de estado están dentro de la caja y no se ven desde fuera, así que u
 
 Si falla alguna comprobación, consulte [Solución de problemas](/es/hardware/grillo-pulse/troubleshooting) antes de ir al sitio.
 
-## 7. Preparar el sitio
+## 6. Preparar el sitio
 
 - [ ] Planifique dónde irán el sensor, las antenas y los cables.
 - [ ] Lleve un nivel y fijaciones adecuadas para la superficie de montaje.

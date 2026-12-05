@@ -4,11 +4,11 @@ sidebar:
   label: Dépannage
 ---
 
-Commencez par Grillo Cloud : c'est le seul moyen de vérifier un Pulse depuis l'extérieur, car les voyants d'état se trouvent à l'intérieur du boîtier. N'ouvrez pas, ne réinitialisez pas et ne recâblez pas le capteur, sauf à la demande du support Grillo.
+Commencez par le voyant d'état côté connecteurs, puis Grillo Cloud. N'ouvrez pas, ne réinitialisez pas et ne recâblez pas le capteur, sauf à la demande du support Grillo.
 
-## Voyants d'état
+## Voyant d'état
 
-Grillo Pulse possède trois voyants d'état sur sa carte électronique. Ils ne sont pas visibles lorsque le boîtier est fermé ; ils ne sont donc utiles que si le support Grillo vous demande de l'ouvrir.
+Grillo Pulse possède un voyant d'état côté connecteurs, à côté de la prise GPS. Il indique l'état du capteur par sa couleur :
 
 | Voyant | Signification |
 |---|---|
@@ -43,7 +43,7 @@ Avant de contacter le support, notez :
 1. Consultez **Last SOH** et l'[historique de connectivité](/fr/dashboard/sensors/sensor-details#connectivité) du capteur pour voir quand il a cessé d'envoyer des rapports et s'il subit des coupures.
 2. Vérifiez que le câble d'alimentation M12 est branché et serré, et que l'alimentation 12 V CC ou le kit solaire fournit du courant.
 3. Vérifiez la connexion :
-   - Pulse Cellular : vérifiez que l'antenne cellulaire est sur le connecteur cellulaire SMA, ainsi que la couverture mobile sur le site.
+   - Pulse Cellular : vérifiez la couverture mobile sur le site, et que le capteur n'est pas dans un coffret ou une armoire métallique. Son antenne cellulaire est intégrée.
    - Pulse Ethernet : vérifiez que le câble est bien enfoncé à travers l'entrée étanche, que le port est actif et que le réseau attribue les adresses par DHCP.
 4. Pulse Ethernet sur un réseau administré : vérifiez que l'UDP sortant sur les ports 5683 et 5684 est autorisé. Adressez-vous à l'administrateur réseau.
 5. Redémarrez le capteur : débranchez le câble d'alimentation M12, attendez 30 secondes et rebranchez-le.
@@ -56,9 +56,9 @@ Ouvrez le capteur dans Grillo Cloud, sélectionnez **Edit**, corrigez le nom, le
 
 ## Données bruitées ou invraisemblables
 
-- Si le canal du géophone (`EHZ`) est plat ou absent alors que les canaux de l'accéléromètre semblent normaux, vérifiez que le géophone est branché sur son connecteur de la carte électronique. Voir [Démarrage rapide Pulse](/fr/hardware/grillo-pulse/quick-start#3-brancher-le-géophone).
+- Si le canal du géophone (`EHZ`) est plat ou absent alors que les canaux de l'accéléromètre semblent normaux, contactez le support. N'ouvrez pas le capteur pour le vérifier.
 
-- Vérifiez que le boîtier est fixé rigidement, vertical et de niveau.
+- Vérifiez que la plaque de base est solidement boulonnée, de niveau, et que le repère nord pointe vers le nord.
 - Recherchez des fixations desserrées, ou des câbles qui touchent ou tirent le boîtier.
 - Notez les machines, la circulation, le vent et les personnes à proximité.
 - Vérifiez l'extérieur du boîtier à la recherche de dommages ou de signes d'infiltration d'eau.
@@ -68,6 +68,6 @@ Ouvrez le capteur dans Grillo Cloud, sélectionnez **Edit**, corrigez le nom, le
 
 Le Grillo Pulse actuel ne peut pas encore être mis à jour depuis Grillo Cloud ; Grillo le met à jour pour vous. Voir [Mettre à jour le firmware](/fr/dashboard/sensors/firmware-updates).
 
-N'ouvrez pas le boîtier, ne branchez pas d'USB et ne tentez pas de réinitialisation d'usine, sauf à la demande du support Grillo.
+N'ouvrez pas le capteur et ne tentez pas de réinitialisation d'usine, sauf à la demande du support Grillo.
 
 [Contacter le support →](/fr/support/contact)

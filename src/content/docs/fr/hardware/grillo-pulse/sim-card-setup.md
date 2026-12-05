@@ -6,11 +6,19 @@ Cette page concerne uniquement Pulse Cellular.
 
 Pulse Cellular se connecte en LTE Cat-1. Si votre commande comprend une carte SIM Grillo et un forfait de données, Grillo installe et configure la carte SIM avant l'expédition : le capteur se connecte donc dès qu'il est alimenté et couvert par le réseau. Il n'y a ni APN ni autre paramètre mobile à saisir.
 
-Si votre commande ne comprend pas de carte SIM Grillo, [contactez le support Grillo](/fr/support/contact) avant d'installer la vôtre.
+Si vous n'utilisez pas de carte SIM Grillo, vous installez votre propre carte SIM avant d'installer le capteur. [Contactez d'abord le support Grillo](/fr/support/contact) : indiquez votre opérateur, et l'APN si votre carte SIM en exige un, afin que le capteur soit configuré en conséquence.
 
-:::caution[Ne changez pas la carte SIM]
-Laissez en place la carte SIM fournie. Le capteur est configuré pour cette carte SIM, et l'ouverture du boîtier peut compromettre son étanchéité. Si vous devez utiliser une autre carte SIM ou un autre opérateur, [contactez d'abord le support Grillo](/fr/support/contact).
-:::
+## Installer votre propre carte SIM
+
+C'est la seule raison d'ouvrir un Pulse. Faites-le à l'intérieur, sur un établi propre et sec.
+
+1. Débranchez l'alimentation et tous les câbles.
+2. Retournez le capteur. Retirez les six petites vis sous la plaque de base en acier. Ne touchez pas aux quatre grands trous aux extrémités : ils servent à la fixation.
+3. Soulevez doucement la plaque de base pour la séparer de la coque. Le géophone est posé sur la plaque de base et reste relié à la carte électronique par son fil ; ne tirez pas dessus.
+4. Remplacez la carte SIM dans le support SIM de la carte électronique.
+5. Remettez la plaque de base en place, vérifiez qu'aucun fil n'est coincé et que le joint est propre et bien en place, puis serrez les six vis de manière uniforme.
+
+Ouvrir le capteur sans précaution peut laisser entrer l'eau. En cas de doute, demandez conseil au support Grillo avant de commencer.
 
 ## Couverture
 
@@ -18,7 +26,7 @@ Pulse Cellular prend en charge le LTE sur la bande 20 (très utilisée au Royaum
 
 1. Vérifiez qu'il y a une couverture LTE au point d'installation exact, et pas seulement à proximité.
 2. En cas de doute, testez d'abord le capteur à cet endroit.
-3. Éloignez les antennes des grandes surfaces métalliques et des obstacles.
+3. L'antenne cellulaire se trouve à l'intérieur de la coque : éloignez donc le capteur des grandes surfaces métalliques et ne l'installez pas dans un coffret métallique.
 
 Dans Grillo Cloud, la section **Current connection** de la page du capteur affiche son **Link** et son signal, l'**Operator** et l'**ICCID**. Vérifiez le signal à la position d'installation avant de quitter le site.
 
@@ -28,7 +36,7 @@ Le capteur règle son horloge à partir du réseau une fois connecté. En cellul
 
 ## S'il ne se connecte pas
 
-- Vérifiez que les antennes cellulaire et GPS sont vissées sur les bons connecteurs SMA.
+- Vérifiez que l'antenne GPS est vissée sur la prise SMA marquée `gps`, et que le capteur n'est pas dans un coffret ou une armoire métallique.
 - Vérifiez la couverture sur le site, ou essayez à un endroit où le signal est plus fort.
 - Débranchez l'alimentation 12 V CC, attendez 30 secondes et rebranchez-la.
 - Patientez 5 minutes, puis vérifiez Grillo Cloud.

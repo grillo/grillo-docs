@@ -16,14 +16,15 @@ Grillo Pulse fonctionne entre 9 et 16 V CC (12 V nominal) via son connecteur d'a
 | Accéléromètre | MEMS triaxial. Canaux `HNZ`, `HNN`, `HNE` à 125 échantillons par seconde. |
 | Connectivité | **Pulse Cellular :** LTE Cat-1. **Pulse Ethernet :** Ethernet filaire 10/100 via un connecteur M12. |
 | Alimentation | 9–16 V CC (12 V nominal), via le connecteur d'alimentation M12 à 4 broches. Pas de panneau solaire ni de batterie intégrés. |
-| Connecteurs | Alimentation M12 et antenne GPS SMA sur les deux versions. En plus, antenne cellulaire SMA sur Pulse Cellular, ou Ethernet M12 sur Pulse Ethernet. Voir [Contenu de la boîte](/fr/hardware/grillo-pulse/whats-in-the-box). |
+| Connecteurs | Alimentation M12 et antenne GPS SMA sur les deux versions, plus Ethernet M12 sur Pulse Ethernet. Pulse Cellular possède une antenne cellulaire intégrée. Voir [Contenu de la boîte](/fr/hardware/grillo-pulse/whats-in-the-box). |
 | Synchronisation | GPS, ou heure réseau (NTP) |
-| Voyants d'état | Uniquement à l'intérieur du boîtier. Utilisez Grillo Cloud pour vérifier le capteur. |
+| Boîtier | Coque en plastique IP68 sur une plaque de base en acier, 194 × 97 mm, 54,5 mm de haut. |
+| Voyant d'état | Côté connecteurs. Voir [Voyant d'état](/fr/hardware/grillo-pulse/troubleshooting#voyant-détat). |
 | Géré dans | [Grillo Cloud](/fr/dashboard) |
 
 ## Deux versions
 
-Les deux versions sont le même capteur avec une connexion différente. Consultez votre commande ou l'étiquette du boîtier pour savoir laquelle vous avez.
+Les deux versions sont le même capteur avec une connexion différente. Consultez votre commande ou l'étiquette du boîtier pour savoir laquelle vous avez. Pulse Ethernet possède trois prises côté connecteurs, marquées `gps`, `eth` et `dc 12v` ; Pulse Cellular n'a pas de prise `eth`.
 
 - **Pulse Cellular** se connecte via le réseau mobile. Utilisez-le là où il y a une couverture mobile mais pas de réseau filaire. Voir [Cellulaire et SIM](/fr/hardware/grillo-pulse/sim-card-setup).
 - **Pulse Ethernet** se connecte à un réseau filaire. Utilisez-le là où vous disposez d'un port réseau et souhaitez une connexion fixe. Voir [Connectivité](/fr/hardware/grillo-pulse/network-setup).

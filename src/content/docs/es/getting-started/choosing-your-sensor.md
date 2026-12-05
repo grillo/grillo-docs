@@ -17,6 +17,8 @@ title: Cómo elegir su sensor
 
 ## Grillo Pulse
 
+![Grillo Pulse: una carcasa de plástico naranja sobre una placa base de acero negra, con sus tomas de GPS, Ethernet y 12 V CC en un extremo](/img/products/grillo-pulse.webp)
+
 Elija Pulse para una red sísmica que deba registrar tanto sismos leves como fuertes. Use la variante móvil para sitios sin red cableada o la variante Ethernet para sitios con esa conexión.
 
 Pulse tiene una sola entrada de alimentación de 12 V CC. No tiene panel solar ni batería integrados. En un sitio sin red eléctrica, aliméntelo con un kit solar de Grillo o con un controlador de carga solar y una batería que suministren 12 V CC.

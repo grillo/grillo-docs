@@ -15,7 +15,7 @@ Prefiera una ubicación que esté:
 - Lejos de maquinaria, bombas, equipos de climatización, puertas, carreteras y zonas de paso
 - Protegida de inundaciones, agua estancada, golpes, manipulaciones y tensiones en los cables
 - Accesible para el mantenimiento
-- Adecuada para las antenas celular, Ethernet y de posicionamiento necesarias
+- Adecuada para la conexión: cobertura móvil para Pulse Cellular (su antena está dentro de la carcasa, así que no dentro de una caja metálica), o un cable de red para Pulse Ethernet, y una vista despejada del cielo para la antena GPS
 
 Anote las fuentes de ruido ambiental inevitables.
 
@@ -25,29 +25,29 @@ Anote las fuentes de ruido ambiental inevitables.
 2. Confirme que el sensor está registrado en el proyecto correcto.
 3. Anote y fotografíe las etiquetas exteriores.
 4. Confirme que la tornillería de montaje es adecuada para la superficie.
-5. Revise las instrucciones suministradas para la caja, los cables y la estanqueidad.
+5. Tenga a mano cuatro pernos o anclajes M5 adecuados para la superficie.
 6. Desconecte la alimentación antes de los trabajos de instalación.
 
 ## Montar y orientar
 
-El geófono mide el movimiento vertical, por lo que la caja debe instalarse en la orientación vertical marcada y nivelarse con las marcas de referencia suministradas.
+Atornille la placa base de acero plana sobre una superficie horizontal, con la carcasa hacia arriba. Tiene dos orificios de 5,5 mm en cada extremo, para pernos o anclajes M5.
+
+![Grillo Pulse visto desde arriba: la carcasa mide 164 mm de largo y la placa base de acero 194 × 97 mm, con dos orificios de montaje en cada extremo. La marca de norte, un triángulo y la letra n, está en la parte superior, en la esquina del extremo opuesto a los conectores.](/img/products/grillo-pulse-top.webp)
 
 - Limpie el material suelto de la superficie de montaje.
-- Fije el soporte de forma que no pueda balancearse, deslizarse ni girar.
-- Use un nivel sobre la superficie de referencia indicada en el plano de instalación.
-- No deduzca la orientación a partir de un conector o de una entrada de cable.
+- Oriente hacia el norte la marca de norte de la parte superior de la carcasa (un triángulo y la letra `n`, en la esquina alejada de los conectores). El sensor refiere sus canales horizontales a esa marca.
+- Compruebe con un nivel sobre la parte superior de la placa base que el sensor queda nivelado.
+- Apriete los cuatro pernos para que la placa no pueda balancearse, deslizarse ni girar.
 - Tienda los cables con alivio de tensión y un bucle de goteo cuando corresponda.
 - Mantenga los cables de antena dentro de sus límites de curvatura y estanqueidad.
 
 ## Alimentación y estanqueidad
 
-- Compruebe que el geófono está conectado (consulte [Inicio rápido de Pulse](/es/hardware/grillo-pulse/quick-start#3-conectar-el-geófono)) antes de cerrar la caja por última vez.
 - Alimente el sensor con 9–16 V CC (12 V nominales) a través de su conector de alimentación M12.
-- No conecte nada a los puertos USB. Solo transmiten datos, para mantenimiento, y no pueden alimentar el sensor.
-- No abra ni modifique la caja, salvo para conectar el geófono o cuando el soporte de Grillo se lo pida.
+- No abra ni modifique el sensor, salvo que el soporte de Grillo se lo pida.
 - Asegúrese de que todos los conectores M12 y SMA estén completamente apretados.
-- Inspeccione las juntas, las entradas de cables y los alivios de tensión antes de dar alimentación.
-- Asegúrese de que los cables no puedan acumular agua ni conducirla hacia la caja.
+- Coloque un tapón en cada toma que no use, y compruebe el alivio de tensión antes de dar alimentación.
+- Tienda los cables de modo que el agua escurra de ellos y no corra por ellos hacia los conectores.
 
 ## Aceptación final
 

@@ -96,6 +96,15 @@ La [page Triggers](/fr/dashboard/triggers) indique aussi si l'alerte de chaque �
 | the sensor is in a trigger storm | Le capteur s'est déclenché plus de 15 fois en une heure |
 | the project reached its daily alert limit | Le projet a eu 20 alertes aujourd'hui |
 
+## Dans le tableau de bord
+
+Chaque membre peut aussi être prévenu des alertes de déclenchement dans Grillo Cloud même, sur la cloche de la barre de menu. Ouvrez **Paramètres → Notifications** ; ce sont vos propres choix, désactivés tant que vous ne les activez pas :
+
+- **Alertes de déclenchement** : chaque alerte, résumé, avis de tempête et récapitulatif envoyé pour le projet. Rien n'arrive tant que les alertes de déclenchement du projet sont désactivées.
+- **Problèmes de capteurs** : un capteur hors ligne depuis une heure, et son retour. Les coupures plus courtes et les redémarrages ne sont pas signalés. Seulement pour les rôles qui voient les capteurs du projet.
+
+Sous **Ce navigateur**, activez **Notifications sur le bureau** pour qu'elles s'affichent lorsque Grillo Cloud est ouvert dans un onglet et que vous regardez autre chose. Chaque navigateur s'active séparément.
+
 ## Si une alerte n'est pas arrivée
 
 1. Vérifiez l'alerte du déclenchement sur la [page Triggers](/fr/dashboard/triggers), ainsi que l'**Alert log**.

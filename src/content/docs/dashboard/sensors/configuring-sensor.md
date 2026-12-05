@@ -2,18 +2,20 @@
 title: Edit a sensor
 ---
 
-Owners and admins can change a station's name, site, notes, and position. Open the sensor's page and select **Edit**, at the top of the page or in the **Station** card.
+Owners and admins can change a station's name, mounting, notes, and position, and on a Structural project the structure it is on. Open the sensor's page and select **Edit**, at the top of the page or in the **Station** card.
 
 ## Fields
 
 | Field | Purpose |
 |---|---|
 | **Name** | A name your team will recognize, up to 200 characters |
-| **Site** | Where it is: building, floor, mounting. Up to 500 characters |
+| **Mounting** | How and where it is fixed, for example `Bolted to the east core wall`. Up to 500 characters |
 | **Latitude** | Decimal degrees, -90 to 90 |
 | **Longitude** | Decimal degrees, -180 to 180 |
 | **Elevation, m** | Site elevation, -500 to 9000 m. Optional |
 | **Notes** | Access, contacts, anything for the next visit. Seen only in this project |
+| **Structure** | On a Structural project: the structure the sensor is on, a **New structure**, or **Not on a structure**. See [Structures](/dashboard/structures) |
+| **Position on the structure** | Where on the structure, such as **Roof** or **Floor 12** |
 
 Select **Save**.
 

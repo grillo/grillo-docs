@@ -38,11 +38,11 @@ La dernière température du capteur, dès que son micrologiciel envoie une vale
 
 ## Station
 
-Le code de station, **Name**, **Site**, **Position**, **Elevation**, la **Reported position** du GPS lorsque le capteur a un GPS, les dates **Installed** et **Moved**, **Channels**, si la **Detection** des séismes utilise la station, et **Notes**. Les propriétaires et administrateurs peuvent sélectionner **Edit**. Voir [Modifier un capteur](/fr/dashboard/sensors/configuring-sensor).
+Le code de station, **Name**, **Fixation**, **Position**, **Elevation**, la **Reported position** du GPS lorsque le capteur a un GPS, les dates **Installed** et **Moved**, **Channels**, si la **Detection** des séismes utilise la station, et **Notes**. Les propriétaires et administrateurs peuvent sélectionner **Edit**. Voir [Modifier un capteur](/fr/dashboard/sensors/configuring-sensor).
 
 ## Matériel
 
-Le **Type** de matériel enregistré par Grillo et le type sous lequel le capteur se déclare (**Reported as**), le **Device**, le **Firmware** (et depuis quand), **Geophone scale**, et quand et par qui le capteur a été associé (**Claimed**). Un Grillo One affiche **no geophone (accelerometer only)**.
+Le **Type** de matériel enregistré par Grillo et le type sous lequel le capteur se déclare (**Reported as**), le **Device**, le **Firmware** (et depuis quand), **Geophone scale**, et quand et par qui le capteur a été associé (**Claimed**). Un capteur sans géophone, comme un Grillo One ou un Pulse fabriqué sans géophone, affiche **Mesure : Accéléromètre seul** à la place de l'échelle du géophone.
 
 ## Flux de données et carte
 

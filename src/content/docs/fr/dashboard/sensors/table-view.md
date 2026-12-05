@@ -43,3 +43,12 @@ Votre choix est conservé dans ce navigateur.
 Sélectionnez un en-tête de colonne pour trier selon celle-ci ; sélectionnez-le à nouveau pour inverser l'ordre.
 
 Sélectionnez une ligne pour ouvrir la [page du capteur](/fr/dashboard/sensors/sensor-details).
+
+## Grouper par structure
+
+Avec le forfait Structural, ou dans un projet qui a des [structures](/fr/dashboard/structures), le tableau est groupé par structure. L'en-tête de chaque groupe donne le nom et le type de la structure, combien de ses capteurs sont en ligne, et quand elle a été secouée pour la dernière fois. Les capteurs sont listés du haut vers le bas, du toit jusqu'au champ libre, et les capteurs qui ne sont sur aucune structure viennent en dernier.
+
+- Désactivez **Grouper par structure** pour une seule liste. Une colonne **Position** indique alors la structure et la position de chaque capteur.
+- Utilisez **Toutes les structures** pour afficher une seule structure, ou **Sur aucune structure**.
+
+Votre choix de regroupement est conservé dans ce navigateur.

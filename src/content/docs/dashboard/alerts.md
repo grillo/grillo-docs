@@ -96,6 +96,15 @@ The [Triggers page](/dashboard/triggers) also marks each shaking event's alert a
 | the sensor is in a trigger storm | The sensor triggered more than 15 times in an hour |
 | the project reached its daily alert limit | The project had 20 alerts today |
 
+## In the dashboard
+
+Each member can also be told about trigger alerts in Grillo Cloud itself, on the bell in the menu bar. Open **Settings → Notifications**; these are your own choices, off until you turn them on:
+
+- **Trigger alerts**: every alert, summary, storm notice, and digest sent for the project. Nothing comes while the project's trigger alerts are off.
+- **Sensor problems**: a sensor that has been offline for an hour, and when it comes back. Shorter dropouts and restarts are not reported. Only for roles that see the project's sensors.
+
+Under **This browser**, turn on **Desktop notifications** to have them pop up while Grillo Cloud is open in a tab and you are looking at something else. Each browser is turned on by itself.
+
 ## If an alert did not arrive
 
 1. Check the trigger's alert on the [Triggers page](/dashboard/triggers), and the **Alert log**.

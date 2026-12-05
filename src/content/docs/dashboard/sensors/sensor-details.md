@@ -38,11 +38,11 @@ The sensor's latest temperature, once its firmware sends a usable value. Until t
 
 ## Station
 
-The station code, **Name**, **Site**, **Position**, **Elevation**, the GPS **Reported position** where the sensor has GPS, **Installed** and **Moved** dates, **Channels**, whether earthquake **Detection** uses the station, and **Notes**. Owners and admins can select **Edit**. See [Edit a Sensor](/dashboard/sensors/configuring-sensor).
+The station code, **Name**, **Mounting**, **Position**, **Elevation**, the GPS **Reported position** where the sensor has GPS, **Installed** and **Moved** dates, **Channels**, whether earthquake **Detection** uses the station, and **Notes**. Owners and admins can select **Edit**. See [Edit a Sensor](/dashboard/sensors/configuring-sensor).
 
 ## Hardware
 
-The hardware **Type** recorded by Grillo and the type the sensor **Reported as**, the **Device**, the **Firmware** (and since when), **Geophone scale**, and when and by whom the sensor was **Claimed**. A Grillo One reads **no geophone (accelerometer only)**.
+The hardware **Type** recorded by Grillo and the type the sensor **Reported as**, the **Device**, the **Firmware** (and since when), **Geophone scale**, and when and by whom the sensor was **Claimed**. A sensor without a geophone, such as a Grillo One or a Pulse built without one, shows **Measures: Accelerometer only** instead of the geophone scale.
 
 ## Data flow and map
 

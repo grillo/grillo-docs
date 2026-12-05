@@ -47,7 +47,8 @@ Select a row to open the shaking event.
 
 - **mg** is thousandths of the acceleration of gravity: 1000 mg = 1 g = 9.81 m/s².
 - **PGA** is the horizontal resultant, √(HNE² + HNN²), after filtering to 0.5–25 Hz, which removes the sensor's offset and slow drift.
-- **PGV** is the vertical velocity from the geophone, for a sensor whose geophone scale is confirmed.
+- **PGV** is the vertical velocity from the geophone, for a sensor whose geophone scale is confirmed. A sensor without a geophone measures acceleration only.
+- **Sa** is spectral acceleration. See [Spectral acceleration](#spectral-acceleration).
 
 ## A shaking event
 
@@ -74,6 +75,19 @@ The tiles at the top give the event's **peak PGA**, **peak PGV**, **duration**, 
 Below the table, a line says how many of the project's other sensors did not trigger.
 
 While the event is still open, the page updates as the sensors' data arrives.
+
+### Spectral acceleration
+
+**Spectral acceleration** (Sa) shows how strongly the shaking would move structures of different natural periods. A structure is loaded most by shaking near its own natural period: roughly 0.1 s per storey for a building, so about 0.3 s for a three-storey building and 1.0 s for a ten-storey one.
+
+For each sensor, the table gives Sa at **0.3 s**, **0.6 s**, and **1.0 s**, in mg. Each value is the peak response of an oscillator with 5% damping, on the larger of the two horizontal axes. Hover over a value to see HNE and HNN separately. The chart beside it, a response spectrum, draws the three strongest sensors; the table lists them all.
+
+A **≥** before a value means it is a lower bound, the real value being at least this:
+
+- The sensor reached its full scale, so the peak was cut off.
+- Part of the trigger fell in the first 15 seconds after the sensor's data started or resumed, after a gap or with a short pre-event window. The calculation leaves those 15 seconds out.
+
+**not computed** means the whole trigger fell in those first 15 seconds. Triggers recorded before Grillo added spectral acceleration show **Not computed for these triggers**.
 
 ### Waveforms
 

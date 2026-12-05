@@ -96,6 +96,15 @@ La [página Triggers](/es/dashboard/triggers) también marca la alerta de cada e
 | the sensor is in a trigger storm | El sensor se disparó más de 15 veces en una hora |
 | the project reached its daily alert limit | El proyecto tuvo 20 alertas hoy |
 
+## En el panel
+
+Cada miembro también puede recibir avisos de las alertas de disparo en el propio Grillo Cloud, en la campana de la barra de menús. Abra **Configuración → Notificaciones**. Son sus propias elecciones, desactivadas hasta que las active:
+
+- **Alertas de disparo**: cada alerta, resumen, aviso de tormenta y resumen agrupado que se envía para el proyecto. No llega nada mientras las alertas de disparo del proyecto estén desactivadas.
+- **Problemas de sensores**: un sensor que lleva una hora desconectado, y cuándo vuelve. Los cortes más breves y los reinicios no se avisan. Solo para los roles que ven los sensores del proyecto.
+
+En **Este navegador**, active **Notificaciones de escritorio** para que aparezcan mientras Grillo Cloud está abierto en una pestaña y usted mira otra cosa. Cada navegador se activa por separado.
+
 ## Si una alerta no llegó
 
 1. Revise la alerta del disparo en la [página Triggers](/es/dashboard/triggers) y el **Alert log**.

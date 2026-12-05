@@ -43,3 +43,12 @@ Your choice is kept in this browser.
 Select a column heading to sort by it; select it again to reverse the order.
 
 Select a row to open the [sensor's page](/dashboard/sensors/sensor-details).
+
+## Group by structure
+
+On the Structural plan, or in a project with [structures](/dashboard/structures), the table is grouped by structure. Each group's heading gives the structure's name and kind, how many of its sensors are online, and when it last shook. Sensors are listed top first, from the roof down to the free field, and sensors on no structure come last.
+
+- Turn off **Group by structure** for one list. A **Position** column then names each sensor's structure and position.
+- Use **All structures** to show one structure, or **Not on a structure**.
+
+Your grouping choice is kept in this browser.

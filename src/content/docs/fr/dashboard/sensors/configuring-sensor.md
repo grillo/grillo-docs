@@ -2,18 +2,20 @@
 title: Modifier un capteur
 ---
 
-Les propriétaires et les administrateurs peuvent modifier le nom, le site, les notes et la position d'une station. Ouvrez la page du capteur et sélectionnez **Edit**, en haut de la page ou dans la carte **Station**.
+Les propriétaires et les administrateurs peuvent modifier le nom, la fixation, les notes et la position d'une station, et, dans un projet Structural, la structure sur laquelle elle se trouve. Ouvrez la page du capteur et sélectionnez **Edit**, en haut de la page ou dans la carte **Station**.
 
 ## Champs
 
 | Champ | Rôle |
 |---|---|
 | **Name** | Un nom que votre équipe reconnaîtra, jusqu'à 200 caractères |
-| **Site** | Où il se trouve : bâtiment, étage, fixation. Jusqu'à 500 caractères |
+| **Fixation** | Comment et où il est fixé, par exemple `Boulonné au voile est du noyau`. Jusqu'à 500 caractères |
 | **Latitude** | Degrés décimaux, de -90 à 90 |
 | **Longitude** | Degrés décimaux, de -180 à 180 |
 | **Elevation, m** | Altitude du site, de -500 à 9000 m. Facultatif |
 | **Notes** | Accès, contacts, tout ce qui sera utile à la prochaine visite. Visible uniquement dans ce projet |
+| **Structure** | Dans un projet Structural : la structure sur laquelle se trouve le capteur, une **Nouvelle structure**, ou **Sur aucune structure**. Voir [Structures](/fr/dashboard/structures) |
+| **Position sur la structure** | L'endroit de la structure, par exemple **Toit** ou **Étage 12** |
 
 Sélectionnez **Save**.
 

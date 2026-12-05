@@ -26,7 +26,7 @@ You need the sensor's 12-character Device ID, for example `A0B1C2D3E4F5`. It is 
 1. Select the right project in the project selector.
 2. Open **Sensors** and select **Add sensor**. (**Project settings → Sensors** has the same **Add sensor** button.)
 3. **Claim**: type the full Device ID and select **Claim**.
-4. **Place it**: enter the station's **Name**, **Site**, **Latitude**, **Longitude**, and **Elevation**, then select **Save and enable**. At the sensor, **Use my location** fills in the position from your phone or browser. If you are not at the site yet, select **Place later**.
+4. **Place it**: on a Structural project, first choose **Which structure is it on?** and the sensor's **Position on the structure** (see [Structures](/dashboard/structures)), then select **Next**. Enter the station's **Name**, **Mounting**, **Latitude**, **Longitude**, and **Elevation**, then select **Save and enable**. At the sensor, **Use my location** fills in the position from your phone or browser. If you are not at the site yet, select **Place later**.
 5. **First report**: the dialog waits for the sensor's first health report. A sensor reports within a minute or two of being powered with a network connection. You can close the dialog; the sensor shows up in the list when its report arrives.
 
 Select **Add another** to claim the next sensor.

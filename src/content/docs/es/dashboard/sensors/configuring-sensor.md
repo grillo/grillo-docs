@@ -2,18 +2,20 @@
 title: Editar un sensor
 ---
 
-Los propietarios y administradores pueden cambiar el nombre, el sitio, las notas y la posición de una estación. Abra la página del sensor y seleccione **Edit**, en la parte superior de la página o en la tarjeta **Station**.
+Los propietarios y administradores pueden cambiar el nombre, el montaje, las notas y la posición de una estación y, en un proyecto Structural, la estructura en la que está. Abra la página del sensor y seleccione **Edit**, en la parte superior de la página o en la tarjeta **Station**.
 
 ## Campos
 
 | Campo | Para qué sirve |
 |---|---|
-| **Name** | Un nombre que su equipo reconozca, hasta 200 caracteres |
-| **Site** | Dónde está: edificio, planta, montaje. Hasta 500 caracteres |
-| **Latitude** | Grados decimales, de -90 a 90 |
-| **Longitude** | Grados decimales, de -180 a 180 |
-| **Elevation, m** | Altitud del sitio, de -500 a 9000 m. Opcional |
-| **Notes** | Acceso, contactos, cualquier cosa útil para la próxima visita. Solo se ve en este proyecto |
+| **Nombre** | Un nombre que su equipo reconozca, hasta 200 caracteres |
+| **Montaje** | Cómo y dónde está fijado, por ejemplo `Atornillado al muro este del núcleo`. Hasta 500 caracteres |
+| **Latitud** | Grados decimales, de -90 a 90 |
+| **Longitud** | Grados decimales, de -180 a 180 |
+| **Altitud, m** | Altitud del sitio, de -500 a 9000 m. Opcional |
+| **Notas** | Acceso, contactos, cualquier cosa útil para la próxima visita. Solo se ve en este proyecto |
+| **Estructura** | En un proyecto Structural: la estructura en la que está el sensor, una **Nueva estructura** o **En ninguna estructura**. Consulte [Estructuras](/es/dashboard/structures) |
+| **Posición en la estructura** | Dónde está en la estructura, por ejemplo **Techo** o **Piso 12** |
 
 Seleccione **Save**.
 

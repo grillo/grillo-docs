@@ -137,7 +137,7 @@ export default defineConfig({
           label: 'Structural monitoring',
           translations: {fr: 'Surveillance des structures', es: 'Monitoreo estructural'},
           collapsed: true,
-          items: [overview('modules/structural-health-monitoring'), 'dashboard/triggers', 'dashboard/alerts'],
+          items: [overview('modules/structural-health-monitoring'), 'dashboard/structures', 'dashboard/triggers', 'dashboard/alerts'],
         },
         {
           label: 'Earthquake detection',

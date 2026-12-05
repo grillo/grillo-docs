@@ -47,7 +47,8 @@ Seleccione una fila para abrir el evento de movimiento.
 
 - **mg** son milésimas de la aceleración de la gravedad: 1000 mg = 1 g = 9,81 m/s².
 - **PGA** es la resultante horizontal, √(HNE² + HNN²), tras filtrar entre 0,5 y 25 Hz, lo que elimina el desplazamiento y la deriva lenta del sensor.
-- **PGV** es la velocidad vertical del geófono, para un sensor cuya escala de geófono está confirmada.
+- **PGV** es la velocidad vertical del geófono, para un sensor cuya escala de geófono está confirmada. Un sensor sin geófono solo mide la aceleración.
+- **Sa** es la aceleración espectral. Consulte [Aceleración espectral](#aceleración-espectral).
 
 ## Un evento de movimiento
 
@@ -74,6 +75,19 @@ Los mosaicos de arriba dan la **PGA máxima**, la **PGV máxima**, la **duració
 Debajo de la tabla, una línea indica cuántos de los demás sensores del proyecto no se dispararon.
 
 Mientras el evento sigue abierto, la página se actualiza a medida que llegan los datos de los sensores.
+
+### Aceleración espectral
+
+La **Aceleración espectral** (Sa) muestra con qué fuerza movería el movimiento a estructuras de distintos periodos propios. Una estructura recibe más carga cuando el movimiento está cerca de su propio periodo: aproximadamente 0,1 s por piso en un edificio, es decir, unos 0,3 s para un edificio de tres pisos y 1,0 s para uno de diez.
+
+Para cada sensor, la tabla da la Sa a **0,3 s**, **0,6 s** y **1,0 s**, en mg. Cada valor es la respuesta máxima de un oscilador amortiguado al 5 %, en el mayor de los dos ejes horizontales. Pase el cursor sobre un valor para ver HNE y HNN por separado. El gráfico de al lado, un espectro de respuesta, dibuja los tres sensores más fuertes; la tabla los enumera todos.
+
+Un **≥** delante de un valor significa que es un mínimo: el valor real es al menos ese.
+
+- El sensor llegó a su fondo de escala, así que el pico quedó recortado.
+- Parte del disparo cayó en los primeros 15 segundos después de que los datos del sensor empezaran o se reanudaran, tras un corte o con una ventana previa corta. El cálculo descarta esos 15 segundos.
+
+**no calculada** significa que todo el disparo cayó en esos primeros 15 segundos. Los disparos registrados antes de que Grillo añadiera la aceleración espectral muestran **No calculada para estos disparos**.
 
 ### Formas de onda
 

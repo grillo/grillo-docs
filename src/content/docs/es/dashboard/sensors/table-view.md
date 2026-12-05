@@ -43,3 +43,12 @@ Su elección se guarda en este navegador.
 Seleccione el encabezado de una columna para ordenar por ella; vuelva a seleccionarlo para invertir el orden.
 
 Seleccione una fila para abrir la [página del sensor](/es/dashboard/sensors/sensor-details).
+
+## Agrupar por estructura
+
+En el plan Structural, o en un proyecto con [estructuras](/es/dashboard/structures), la tabla se agrupa por estructura. El encabezado de cada grupo da el nombre y el tipo de la estructura, cuántos de sus sensores están en línea y cuándo tuvo su última sacudida. Los sensores se enumeran de arriba abajo, desde el techo hasta el campo libre, y los sensores que no están en ninguna estructura van al final.
+
+- Desactive **Agrupar por estructura** para ver una sola lista. Una columna **Posición** indica entonces la estructura y la posición de cada sensor.
+- Use **Todas las estructuras** para mostrar una sola estructura, o **En ninguna estructura**.
+
+Su elección de agrupación se guarda en este navegador.

@@ -38,11 +38,11 @@ La última temperatura del sensor, en cuanto su firmware envía un valor utiliza
 
 ## Estación
 
-El código de estación, **Name**, **Site**, **Position**, **Elevation**, la **Reported position** del GPS cuando el sensor tiene GPS, las fechas **Installed** y **Moved**, **Channels**, si la **Detection** de sismos usa la estación, y **Notes**. Los propietarios y administradores pueden seleccionar **Edit**. Consulte [Editar un sensor](/es/dashboard/sensors/configuring-sensor).
+El código de estación, **Name**, **Montaje**, **Position**, **Elevation**, la **Reported position** del GPS cuando el sensor tiene GPS, las fechas **Installed** y **Moved**, **Channels**, si la **Detection** de sismos usa la estación, y **Notes**. Los propietarios y administradores pueden seleccionar **Edit**. Consulte [Editar un sensor](/es/dashboard/sensors/configuring-sensor).
 
 ## Hardware
 
-El **Type** de hardware registrado por Grillo y el tipo con el que se reporta el sensor (**Reported as**), el **Device**, el **Firmware** (y desde cuándo), **Geophone scale**, y cuándo y quién vinculó el sensor (**Claimed**). Un Grillo One muestra **no geophone (accelerometer only)**.
+El **Type** de hardware registrado por Grillo y el tipo con el que se reporta el sensor (**Reported as**), el **Device**, el **Firmware** (y desde cuándo), **Geophone scale**, y cuándo y quién vinculó el sensor (**Claimed**). Un sensor sin geófono, como un Grillo One o un Pulse fabricado sin él, muestra **Mide: Solo acelerómetro** en lugar de la escala del geófono.
 
 ## Flujo de datos y mapa
 

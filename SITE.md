@@ -76,6 +76,7 @@ The sidebar is defined in `astro.config.mjs` and has two levels: a section, then
 ### Structural monitoring
 
 - Overview
+- Structures
 - Triggers
 - Trigger alerts
 

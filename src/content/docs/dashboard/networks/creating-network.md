@@ -14,7 +14,7 @@ Tell Grillo which code you want when you order. Use a code assigned to you by th
 
 When you [claim a sensor](/dashboard/sensors/adding-sensor), Grillo Cloud creates its station and names it with the last four characters of the Device ID. A sensor with Device ID `A0B1C2D3E4F5` in a project with network code `HT` becomes station `HT.E4F5`.
 
-You give the station a readable **Name** and **Site** in [Edit a Sensor](/dashboard/sensors/configuring-sensor). The station code itself cannot be changed in Grillo Cloud; to use a different code, [contact Grillo Support](/support/contact).
+You give the station a readable **Name** and **Mounting** in [Edit a Sensor](/dashboard/sensors/configuring-sensor). The station code itself cannot be changed in Grillo Cloud; to use a different code, [contact Grillo Support](/support/contact).
 
 ## Channels
 

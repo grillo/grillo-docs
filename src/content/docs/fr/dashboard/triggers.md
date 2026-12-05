@@ -47,7 +47,8 @@ Sélectionnez une ligne pour ouvrir l'événement de secousse.
 
 - **mg** correspond à des millièmes de l'accélération de la pesanteur : 1000 mg = 1 g = 9,81 m/s².
 - **PGA** est la résultante horizontale, √(HNE² + HNN²), après un filtrage de 0,5 à 25 Hz qui supprime le décalage et la dérive lente du capteur.
-- **PGV** est la vitesse verticale issue du géophone, pour un capteur dont l'échelle du géophone est confirmée.
+- **PGV** est la vitesse verticale issue du géophone, pour un capteur dont l'échelle du géophone est confirmée. Un capteur sans géophone ne mesure que l'accélération.
+- **Sa** est l'accélération spectrale. Voir [Accélération spectrale](#accélération-spectrale).
 
 ## Un événement de secousse
 
@@ -74,6 +75,19 @@ Les tuiles du haut donnent la **PGA maximale**, la **PGV maximale**, la **durée
 Sous le tableau, une ligne indique combien des autres capteurs du projet ne se sont pas déclenchés.
 
 Tant que l'événement est ouvert, la page se met à jour à mesure que les données des capteurs arrivent.
+
+### Accélération spectrale
+
+L'**Accélération spectrale** (Sa) montre avec quelle force la secousse ferait bouger des structures de différentes périodes propres. Une structure est surtout sollicitée par une secousse proche de sa propre période propre : environ 0,1 s par niveau pour un bâtiment, donc environ 0,3 s pour un bâtiment de trois niveaux et 1,0 s pour un bâtiment de dix niveaux.
+
+Pour chaque capteur, le tableau donne Sa à **0,3 s**, **0,6 s** et **1,0 s**, en mg. Chaque valeur est la réponse maximale d'un oscillateur amorti à 5 %, sur le plus fort des deux axes horizontaux. Survolez une valeur pour voir HNE et HNN séparément. Le graphique à côté, un spectre de réponse, trace les trois capteurs les plus forts ; le tableau les liste tous.
+
+Un **≥** devant une valeur signifie que c'est un minimum : la valeur réelle est au moins celle-ci.
+
+- Le capteur a atteint sa pleine échelle, le pic a donc été écrêté.
+- Une partie du déclenchement est tombée dans les 15 premières secondes après le début ou la reprise des données du capteur, après une coupure ou avec une fenêtre pré-événement courte. Le calcul écarte ces 15 secondes.
+
+**non calculée** signifie que tout le déclenchement est tombé dans ces 15 premières secondes. Les déclenchements enregistrés avant l'ajout de l'accélération spectrale affichent **Non calculée pour ces déclenchements**.
 
 ### Formes d'onde
 

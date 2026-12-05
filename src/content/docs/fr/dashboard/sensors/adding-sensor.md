@@ -26,7 +26,7 @@ Vous avez besoin du Device ID du capteur, à 12 caractères, par exemple `A0B1C2
 1. Choisissez le bon projet dans le sélecteur de projet.
 2. Ouvrez **Sensors** et sélectionnez **Add sensor**. (**Project settings → Sensors** comporte le même bouton **Add sensor**.)
 3. **Claim** : saisissez le Device ID complet et sélectionnez **Claim**.
-4. **Place it** : saisissez le **Name**, le **Site**, la **Latitude**, la **Longitude** et l'**Elevation** de la station, puis sélectionnez **Save and enable**. Sur place, **Use my location** renseigne la position depuis votre téléphone ou votre navigateur. Si vous n'êtes pas encore sur le site, sélectionnez **Place later**.
+4. **Place it** : dans un projet Structural, choisissez d'abord **Sur quelle structure est-il ?** et la **Position sur la structure** du capteur (voir [Structures](/fr/dashboard/structures)), puis sélectionnez **Suivant**. Saisissez le **Name**, la **Fixation**, la **Latitude**, la **Longitude** et l'**Elevation** de la station, puis sélectionnez **Save and enable**. Sur place, **Use my location** renseigne la position depuis votre téléphone ou votre navigateur. Si vous n'êtes pas encore sur le site, sélectionnez **Place later**.
 5. **First report** : la boîte de dialogue attend le premier rapport d'état du capteur. Un capteur envoie un rapport une à deux minutes après avoir été alimenté avec une connexion réseau. Vous pouvez fermer la boîte de dialogue ; le capteur apparaît dans la liste à l'arrivée de son rapport.
 
 Sélectionnez **Add another** pour associer le capteur suivant.

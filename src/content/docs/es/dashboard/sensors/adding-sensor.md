@@ -26,7 +26,7 @@ Necesita el Device ID del sensor, de 12 caracteres, por ejemplo `A0B1C2D3E4F5`. 
 1. Seleccione el proyecto correcto en el selector de proyecto.
 2. Abra **Sensors** y seleccione **Add sensor**. (**Project settings → Sensors** tiene el mismo botón **Add sensor**.)
 3. **Claim**: escriba el Device ID completo y seleccione **Claim**.
-4. **Place it**: introduzca el **Name**, el **Site**, la **Latitude**, la **Longitude** y la **Elevation** de la estación, y seleccione **Save and enable**. Junto al sensor, **Use my location** rellena la posición desde su teléfono o navegador. Si aún no está en el sitio, seleccione **Place later**.
+4. **Place it**: en un proyecto Structural, elija primero **¿En qué estructura está?** y la **Posición en la estructura** del sensor (consulte [Estructuras](/es/dashboard/structures)), y seleccione **Siguiente**. Introduzca el **Nombre**, el **Montaje**, la **Latitud**, la **Longitud** y la **Altitud** de la estación, y seleccione **Guardar y activar**. Junto al sensor, **Usar mi ubicación** rellena la posición desde su teléfono o navegador. Si aún no está en el sitio, seleccione **Ubicar más tarde**.
 5. **First report**: el cuadro de diálogo espera el primer reporte de estado del sensor. Un sensor envía un reporte uno o dos minutos después de recibir alimentación con conexión de red. Puede cerrar el cuadro de diálogo; el sensor aparece en la lista cuando llega su reporte.
 
 Seleccione **Add another** para vincular el siguiente sensor.

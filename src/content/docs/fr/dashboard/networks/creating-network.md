@@ -14,7 +14,7 @@ Indiquez à Grillo le code souhaité lors de votre commande. Pour des données o
 
 Lorsque vous [associez un capteur](/fr/dashboard/sensors/adding-sensor), Grillo Cloud crée sa station et la nomme avec les quatre derniers caractères du Device ID. Un capteur dont le Device ID est `A0B1C2D3E4F5`, dans un projet au code de réseau `HT`, devient la station `HT.E4F5`.
 
-Vous donnez à la station un **Name** et un **Site** lisibles dans [Modifier un capteur](/fr/dashboard/sensors/configuring-sensor). Le code de station lui-même ne peut pas être modifié dans Grillo Cloud ; pour utiliser un autre code, [contactez le support Grillo](/fr/support/contact).
+Vous donnez à la station un **Name** lisible et une **Fixation** dans [Modifier un capteur](/fr/dashboard/sensors/configuring-sensor). Le code de station lui-même ne peut pas être modifié dans Grillo Cloud ; pour utiliser un autre code, [contactez le support Grillo](/fr/support/contact).
 
 ## Canaux
 

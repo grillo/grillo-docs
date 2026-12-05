@@ -23,6 +23,8 @@ Todo lo que aparece en la página es una estimación automática. Puede diferir 
 
 El epicentro y sus estaciones, con una línea desde el epicentro hasta cada estación que detectó el evento. Seleccione una estación para abrir su [página del sensor](/es/dashboard/sensors/sensor-details).
 
+Cuando el evento tiene un [mapa de sacudida](/es/events/shaking-maps), el mapa se colorea según la intensidad, con sus curvas y las estaciones que usó, y debajo se indica la sacudida más fuerte. Seleccione **Shaking map** para mostrarlo u ocultarlo.
+
 ## Origen
 
 - **Time**: la hora de origen del sismo, en UTC

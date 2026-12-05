@@ -27,6 +27,7 @@ El encabezado muestra cuántos eventos hay en la lista. Seleccione **Load more**
 | **Stations** | Número de estaciones que lo detectaron |
 | **Status** | Qué tan consolidada está la estimación |
 | **Rev** | Cuántas veces se ha revisado la estimación |
+| **Max intensity** | La sacudida más fuerte del [mapa de sacudida](/es/events/shaking-maps) del evento, en la escala de Mercalli modificada. Vacía si el evento no tiene mapa |
 
 Seleccione el encabezado de una columna para ordenar por ella. Seleccione una fila para abrir los [detalles del evento](/es/events/event-details). Seleccione **▶ Replay** para reproducir el evento en el [Mapa en vivo](/es/events/live-map#reproducir-un-evento-pasado); en un teléfono, abra el evento y reprodúzcalo desde ahí.
 

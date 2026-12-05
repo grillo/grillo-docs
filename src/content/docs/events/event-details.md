@@ -23,6 +23,8 @@ Everything on the page is an automatic estimate. It can differ from a catalog re
 
 The epicenter and your stations, with a line from the epicenter to each station that detected the event. Select a station to open its [sensor page](/dashboard/sensors/sensor-details).
 
+When the event has a [shaking map](/events/shaking-maps), the map is shaded by intensity, with its contours and the stations it used, and the strongest shaking is given below it. Select **Shaking map** to show or hide it.
+
 ## Origin
 
 - **Time** of the earthquake's origin, in UTC

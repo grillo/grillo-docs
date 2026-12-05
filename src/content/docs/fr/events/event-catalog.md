@@ -27,6 +27,7 @@ L'en-tête indique le nombre d'événements listés. Sélectionnez **Load more**
 | **Stations** | Nombre de stations qui l'ont détecté |
 | **Status** | Degré de stabilité de l'estimation |
 | **Rev** | Nombre de révisions de l'estimation |
+| **Max intensity** | Les secousses les plus fortes de la [carte des secousses](/fr/events/shaking-maps) de l'événement, sur l'échelle de Mercalli modifiée. Vide si l'événement n'a pas de carte |
 
 Sélectionnez un en-tête de colonne pour trier selon celle-ci. Sélectionnez une ligne pour ouvrir les [détails de l'événement](/fr/events/event-details). Sélectionnez **▶ Replay** pour rejouer l'événement sur la [Carte en direct](/fr/events/live-map#rejouer-un-événement-passé) ; sur un téléphone, ouvrez l'événement et rejouez-le depuis sa page.
 

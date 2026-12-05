@@ -23,6 +23,8 @@ Tout ce qui figure sur la page est une estimation automatique. Elle peut différ
 
 L'épicentre et vos stations, avec une ligne de l'épicentre vers chaque station qui a détecté l'événement. Sélectionnez une station pour ouvrir sa [page de capteur](/fr/dashboard/sensors/sensor-details).
 
+Quand l'événement a une [carte des secousses](/fr/events/shaking-maps), la carte est colorée selon l'intensité, avec ses isolignes et les stations utilisées, et les secousses les plus fortes sont indiquées en dessous. Sélectionnez **Shaking map** pour l'afficher ou la masquer.
+
 ## Origine
 
 - **Time** : l'heure d'origine du séisme, en UTC

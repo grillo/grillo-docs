@@ -9,6 +9,7 @@ You get:
 - **A live map.** Watch detections as they happen, with the stations that picked the waves, the expanding wave fronts, and a countdown to the shaking at nearby places. Replay any past event. See [Live Map](/events/live-map).
 - **An automatic event catalog.** Each detected earthquake is recorded with its time, location, depth, and magnitude. See [Event Catalog](/events/event-catalog).
 - **Earthquake alerts.** Email, SMS, and webhooks to your own systems, Slack, or Microsoft Teams, from a magnitude you choose. See [Earthquake Alerts](/events/earthquake-alerts).
+- **Shaking maps.** How strongly the ground shook across your area after each earthquake, on the Modified Mercalli intensity scale. See [Shaking Maps](/events/shaking-maps).
 
 **Live**, **Events**, and **Alerts** are in the menu bar at the top of every page.
 
@@ -23,6 +24,7 @@ You get:
 - [Live Map](/events/live-map)
 - [Event Catalog](/events/event-catalog)
 - [Event Details](/events/event-details)
+- [Shaking Maps](/events/shaking-maps)
 - [Earthquake Alerts](/events/earthquake-alerts)
 - [How Detection Works](/events/how-detection-works)
 

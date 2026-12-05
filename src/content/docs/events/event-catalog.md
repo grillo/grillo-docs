@@ -27,6 +27,7 @@ The heading shows how many events are listed. Select **Load more** to see older 
 | **Stations** | Number of stations that detected it |
 | **Status** | How settled the estimate is |
 | **Rev** | How many times the estimate has been revised |
+| **Max intensity** | The strongest shaking on the event's [shaking map](/events/shaking-maps), on the Modified Mercalli scale. Empty if the event has no map |
 
 Select a column heading to sort by it. Select a row to open the [event details](/events/event-details). Select **▶ Replay** to play the event back on the [Live map](/events/live-map#replay-a-past-event); on a phone, open the event and replay it from there.
 

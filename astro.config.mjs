@@ -147,6 +147,7 @@ export default defineConfig({
             overview('events'),
             'events/event-catalog',
             'events/event-details',
+            'events/shaking-maps',
             'events/live-map',
             'events/earthquake-alerts',
             'events/how-detection-works',

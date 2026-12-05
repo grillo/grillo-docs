@@ -17,6 +17,8 @@ title: Choosing your sensor
 
 ## Grillo Pulse
 
+![Grillo Pulse: an orange plastic shell on a black steel base plate, with its GPS, Ethernet and 12 V DC sockets on one end](/img/products/grillo-pulse.webp)
+
 Choose Pulse for a seismic network that needs to record small earthquakes as well as strong ones. Pick the cellular variant for sites without a wired network, or the Ethernet variant where you have one.
 
 Pulse has a single 12 V DC input. It has no built-in solar or battery: at an off-grid site, power it from a Grillo solar kit, or from your own solar charge controller and battery that supply 12 V DC.

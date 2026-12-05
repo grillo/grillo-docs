@@ -58,9 +58,9 @@ Un sensor está en línea cuando Grillo Cloud ha recibido de él un reporte de e
 
 Un Grillo One solo envía datos sísmicos después de ser vinculado y de recibir su código de estación. Compruebe que esté [vinculado](/es/dashboard/sensors/adding-sensor) en el proyecto correcto y espere un minuto.
 
-### ¿Puedo ver las luces de estado del Pulse?
+### ¿Dónde está la luz de estado del Pulse?
 
-No con la caja cerrada. Use Grillo Cloud para revisar un Pulse. Consulte [Solución de problemas](/es/hardware/grillo-pulse/troubleshooting).
+En el extremo de los conectores, junto a la toma GPS. Consulte [Luz de estado](/es/hardware/grillo-pulse/troubleshooting#luz-de-estado) para saber qué significan sus colores, y use Grillo Cloud para ver los detalles.
 
 ### Tengo un Grillo One antiguo que no se conecta
 

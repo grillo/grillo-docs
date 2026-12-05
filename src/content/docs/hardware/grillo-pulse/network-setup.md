@@ -10,7 +10,7 @@ Each Pulse uses one connection, set by its variant. Check your order or the encl
 
 Pulse Cellular connects over LTE. If your order includes a Grillo SIM, Grillo fits and sets it up, and you do not need to enter an APN or any other setting.
 
-1. Screw the cellular antenna onto the SMA cellular connector, and the GPS puck antenna onto the SMA GPS connector.
+1. Screw the GPS puck antenna onto the SMA socket marked `gps`. The cellular antenna is built in, so there is nothing else to fit.
 2. Check there is mobile coverage at the installation point.
 3. Connect 12 V DC to the M12 power connector, using the M12-to-DC power cable.
 

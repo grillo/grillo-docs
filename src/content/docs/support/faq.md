@@ -58,9 +58,9 @@ A sensor is online when Grillo Cloud has had a health report from it in the last
 
 A Grillo One only sends seismic data after it is claimed and has received its station code. Check it is [claimed](/dashboard/sensors/adding-sensor) in the right project, then wait a minute.
 
-### Can I see the Pulse status lights?
+### Where is the Pulse status light?
 
-Not with the enclosure closed. Use Grillo Cloud to check a Pulse. See [Troubleshooting](/hardware/grillo-pulse/troubleshooting).
+On the connector end, next to the GPS socket. See [Status light](/hardware/grillo-pulse/troubleshooting#status-light) for what its colours mean, and use Grillo Cloud for the details.
 
 ### I have an old Grillo One that will not connect
 

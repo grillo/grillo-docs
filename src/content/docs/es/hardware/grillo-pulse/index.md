@@ -16,14 +16,15 @@ Grillo Pulse funciona con 9–16 V CC (12 V nominales) a través de su conector 
 | Acelerómetro | MEMS triaxial. Canales `HNZ`, `HNN`, `HNE` a 125 muestras por segundo. |
 | Conectividad | **Pulse Cellular:** LTE Cat-1. **Pulse Ethernet:** Ethernet cableado 10/100 mediante un conector M12. |
 | Alimentación | 9–16 V CC (12 V nominales), a través del conector de alimentación M12 de 4 pines. Sin panel solar ni batería integrados. |
-| Conectores | Alimentación M12 y antena GPS SMA en ambas versiones. Además, antena celular SMA en Pulse Cellular, o Ethernet M12 en Pulse Ethernet. Consulte [Contenido de la caja](/es/hardware/grillo-pulse/whats-in-the-box). |
+| Conectores | Alimentación M12 y antena GPS SMA en ambas versiones, y además Ethernet M12 en Pulse Ethernet. Pulse Cellular tiene una antena celular integrada. Consulte [Contenido de la caja](/es/hardware/grillo-pulse/whats-in-the-box). |
 | Sincronización | GPS, u hora de red (NTP) |
-| Luces de estado | Solo dentro de la caja. Use Grillo Cloud para comprobar el sensor. |
+| Caja | Carcasa de plástico IP68 sobre una placa base de acero, de 194 × 97 mm y 54,5 mm de alto. |
+| Luz de estado | En el extremo de los conectores. Consulte [Luz de estado](/es/hardware/grillo-pulse/troubleshooting#luz-de-estado). |
 | Se gestiona en | [Grillo Cloud](/es/dashboard) |
 
 ## Dos versiones
 
-Las dos versiones son el mismo sensor con una conexión diferente. Consulte su pedido o la etiqueta de la caja para saber cuál tiene.
+Las dos versiones son el mismo sensor con una conexión diferente. Consulte su pedido o la etiqueta de la caja para saber cuál tiene. Pulse Ethernet tiene tres tomas en el extremo de los conectores, marcadas `gps`, `eth` y `dc 12v`; Pulse Cellular no tiene la toma `eth`.
 
 - **Pulse Cellular** se conecta por la red móvil. Úselo donde haya cobertura móvil y no haya red cableada. Consulte [Celular y SIM](/es/hardware/grillo-pulse/sim-card-setup).
 - **Pulse Ethernet** se conecta a una red cableada. Úselo donde tenga un puerto de red y quiera una conexión fija. Consulte [Conectividad](/es/hardware/grillo-pulse/network-setup).

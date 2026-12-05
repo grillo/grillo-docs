@@ -15,7 +15,7 @@ Prefer a location that is:
 - Away from machinery, pumps, HVAC equipment, doors, roads, and foot traffic
 - Protected from flooding, standing water, impact, tampering, and cable strain
 - Accessible for maintenance
-- Suitable for the required cellular, Ethernet, and positioning antennas
+- Suitable for the connection: mobile coverage for Pulse Cellular (its antenna is inside the shell, so not inside a metal box), or a network cable for Pulse Ethernet, and a clear view of the sky for the GPS antenna
 
 Record unavoidable sources of environmental noise.
 
@@ -25,29 +25,29 @@ Record unavoidable sources of environmental noise.
 2. Confirm the sensor is claimed in the correct project.
 3. Record and photograph external labels.
 4. Confirm mounting hardware is suitable for the surface.
-5. Review the supplied enclosure, cable, and weatherproofing instructions.
+5. Have four M5 bolts or anchors suitable for the surface.
 6. Disconnect power before installation work.
 
 ## Mount and orient
 
-The geophone measures vertical motion, so the enclosure must be installed in the marked upright orientation and levelled using the supplied reference marks.
+Bolt the steel base plate flat to a horizontal surface, shell up. It has two 5.5 mm holes at each end, for M5 bolts or anchors.
+
+![Grillo Pulse from above: the shell is 164 mm long, the steel base plate 194 × 97 mm with two mounting holes at each end. The north mark, a triangle and the letter n, is on the top in the corner at the far end from the connectors.](/img/products/grillo-pulse-top.webp)
 
 - Clean loose material from the mounting surface.
-- Fasten the mount so it cannot rock, slide, or rotate.
-- Use a level on the reference surface shown in the installation drawing.
-- Do not infer orientation from a connector or cable entry.
+- Point the north mark on the top of the shell (a triangle and the letter `n`, in the corner away from the connectors) to north. The sensor reports its horizontal channels against that mark.
+- Check with a level on the top of the base plate that the sensor sits level.
+- Tighten all four bolts so the plate cannot rock, slide, or rotate.
 - Route cables with strain relief and a drip loop where appropriate.
 - Keep antenna cables within their bend and weatherproofing limits.
 
 ## Power and weatherproofing
 
-- Check the geophone is plugged in (see [Pulse Quick Start](/hardware/grillo-pulse/quick-start#3-plug-in-the-geophone)) before you close the enclosure for the last time.
 - Power the sensor with 9–16 V DC (12 V nominal) through its M12 power connector.
-- Leave the USB ports unconnected. They carry data only, for service, and cannot power the sensor.
-- Do not open or modify the enclosure except to plug in the geophone, or when Grillo Support asks you to.
+- Do not open or modify the sensor unless Grillo Support asks you to.
 - Make sure every M12 and SMA connector is fully tightened.
-- Inspect seals, cable entries, and strain relief before applying power.
-- Ensure cables cannot collect or direct water into the enclosure.
+- Fit a cap on any socket you do not use, and check the strain relief before applying power.
+- Route cables so water runs off them, not along them into the connectors.
 
 ## Final acceptance
 

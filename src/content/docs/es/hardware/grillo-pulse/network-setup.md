@@ -10,7 +10,7 @@ Cada Pulse usa una sola conexión, determinada por su versión. Consulte su pedi
 
 Pulse Cellular se conecta por LTE. Si su pedido incluye una SIM de Grillo, Grillo la instala y la configura, y usted no necesita introducir ningún APN ni ningún otro ajuste.
 
-1. Enrosque la antena celular en el conector celular SMA, y la antena GPS tipo disco en el conector GPS SMA.
+1. Enrosque la antena GPS tipo disco en la toma SMA marcada `gps`. La antena celular está integrada, así que no hay nada más que montar.
 2. Compruebe que hay cobertura móvil en el punto de instalación.
 3. Conecte 12 V CC al conector de alimentación M12, con el cable de alimentación M12 a CC.
 

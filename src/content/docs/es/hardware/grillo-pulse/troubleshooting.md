@@ -4,11 +4,11 @@ sidebar:
   label: Solución de problemas
 ---
 
-Empiece por Grillo Cloud: es la única forma de comprobar un Pulse desde fuera, porque las luces de estado están dentro de la caja. No abra, restablezca ni recablee el sensor, salvo que el soporte de Grillo se lo pida.
+Empiece por la luz de estado del extremo de los conectores y luego por Grillo Cloud. No abra, restablezca ni recablee el sensor, salvo que el soporte de Grillo se lo pida.
 
-## Luces de estado
+## Luz de estado
 
-Grillo Pulse tiene tres luces de estado en su placa de circuito. No se ven con la caja cerrada, así que solo son útiles si el soporte de Grillo le pide que la abra.
+Grillo Pulse tiene una luz de estado en el extremo de los conectores, junto a la toma GPS. Muestra el estado del sensor por colores:
 
 | Luz | Significado |
 |---|---|
@@ -43,7 +43,7 @@ Antes de contactar con el soporte, anote:
 1. Revise **Last SOH** y el [historial de conectividad](/es/dashboard/sensors/sensor-details#conectividad) del sensor para ver cuándo dejó de enviar informes y si ha sufrido cortes.
 2. Compruebe que el cable de alimentación M12 está conectado y apretado, y que la fuente de 12 V CC o el kit solar tiene energía.
 3. Compruebe la conexión:
-   - Pulse Cellular: compruebe que la antena celular está en el conector celular SMA, y la cobertura móvil en el sitio.
+   - Pulse Cellular: compruebe la cobertura móvil en el sitio, y que el sensor no está dentro de una caja o un armario metálico. Su antena celular está integrada.
    - Pulse Ethernet: compruebe que el cable está bien encajado a través de la entrada estanca, que el puerto está activo y que la red asigna direcciones por DHCP.
 4. Pulse Ethernet en una red gestionada: compruebe que está permitido el UDP saliente en los puertos 5683 y 5684. Consulte al administrador de red.
 5. Reinicie el sensor: desconecte el cable de alimentación M12, espere 30 segundos y vuelva a conectarlo.
@@ -56,9 +56,9 @@ Abra el sensor en Grillo Cloud, seleccione **Edit**, corrija el nombre, el sitio
 
 ## Datos ruidosos o inverosímiles
 
-- Si el canal del geófono (`EHZ`) está plano o falta mientras los canales del acelerómetro parecen normales, compruebe que el geófono está conectado a su conector de la placa de circuito. Consulte [Inicio rápido de Pulse](/es/hardware/grillo-pulse/quick-start#3-conectar-el-geófono).
+- Si el canal del geófono (`EHZ`) está plano o falta mientras los canales del acelerómetro parecen normales, contacte con el soporte. No abra el sensor para comprobarlo.
 
-- Compruebe que la caja está montada de forma rígida, vertical y nivelada.
+- Compruebe que la placa base está bien atornillada, nivelada y con la marca de norte apuntando al norte.
 - Busque fijaciones sueltas, o cables que toquen o tiren de la caja.
 - Anote la maquinaria, el tráfico, el viento y las personas cercanas.
 - Revise el exterior de la caja en busca de daños o señales de entrada de agua.
@@ -68,6 +68,6 @@ Abra el sensor en Grillo Cloud, seleccione **Edit**, corrija el nombre, el sitio
 
 El Grillo Pulse actual todavía no se puede actualizar desde Grillo Cloud; Grillo lo actualiza por usted. Consulte [Actualizar el firmware](/es/dashboard/sensors/firmware-updates).
 
-No abra la caja, no conecte USB ni intente un restablecimiento de fábrica, salvo que el soporte de Grillo se lo pida.
+No abra el sensor ni intente un restablecimiento de fábrica, salvo que el soporte de Grillo se lo pida.
 
 [Contactar con el soporte →](/es/support/contact)

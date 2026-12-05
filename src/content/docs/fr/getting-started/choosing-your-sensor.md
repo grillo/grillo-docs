@@ -17,6 +17,8 @@ title: Choisir votre capteur
 
 ## Grillo Pulse
 
+![Grillo Pulse : une coque en plastique orange sur une plaque de base en acier noir, avec ses prises GPS, Ethernet et 12 V CC à une extrémité](/img/products/grillo-pulse.webp)
+
 Choisissez Pulse pour un réseau sismique qui doit enregistrer les séismes faibles comme les plus forts. Installez la version mobile sur les sites sans réseau filaire ou la version Ethernet sur les sites qui en disposent.
 
 Pulse possède une seule entrée d’alimentation, en 12 V CC. Il ne comporte ni panneau solaire ni batterie intégrés. Sur un site hors réseau, alimentez-le avec un kit solaire Grillo ou avec votre propre régulateur de charge solaire et une batterie qui fournissent du 12 V CC.

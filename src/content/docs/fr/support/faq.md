@@ -58,9 +58,9 @@ Un capteur est en ligne lorsque Grillo Cloud a reçu de lui un rapport d'état a
 
 Un Grillo One n'envoie de données sismiques qu'une fois associé et après avoir reçu son code de station. Vérifiez qu'il est [associé](/fr/dashboard/sensors/adding-sensor) dans le bon projet, puis patientez une minute.
 
-### Puis-je voir les voyants d'état du Pulse ?
+### Où se trouve le voyant d'état du Pulse ?
 
-Pas avec le boîtier fermé. Utilisez Grillo Cloud pour vérifier un Pulse. Voir [Dépannage](/fr/hardware/grillo-pulse/troubleshooting).
+Côté connecteurs, à côté de la prise GPS. Voir [Voyant d'état](/fr/hardware/grillo-pulse/troubleshooting#voyant-détat) pour la signification de ses couleurs, et utilisez Grillo Cloud pour les détails.
 
 ### J'ai un ancien Grillo One qui ne se connecte pas
 

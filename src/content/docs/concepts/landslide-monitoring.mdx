@@ -26,7 +26,7 @@ Every rover's movement is the change in its position relative to the base. That 
 - The base first **surveys** its own position by averaging GNSS for several minutes. See [Survey the base](/hardware/grillo-slide/installation#survey-the-base).
 - Each rover's first valid reading is its **baseline**, its zero. Later readings are reported as movement east, north, and up from that baseline, in millimetres.
 
-If a device is moved on purpose, reset its baseline so the move is not counted as ground movement. See [Reset the movement baseline](/slide-cloud/sites-and-devices#reset-the-movement-baseline).
+If a device is moved on purpose, reset its baseline so the move is not counted as ground movement. See [Reset a rover's baseline](/dashboard/landslide/sensors#reset-a-rovers-baseline).
 
 ## Reading the results
 
@@ -51,11 +51,12 @@ Grillo Slide takes a reading every 6 hours. That suits slow-moving slopes, where
 
 ## Using the data responsibly
 
-Movement data supports decisions; it does not make them. Interpret it with a geotechnical engineer or geologist who knows the site, and set any response thresholds with them. Grillo Slide does not currently send movement alerts.
+Movement data supports decisions; it does not make them. Interpret it with a geotechnical engineer or geologist who knows the site, and set any response thresholds with them. Grillo Cloud can [email an alert](/dashboard/landslide/alerts) when a rover moves faster than a threshold you set; it is a monitoring aid, not a warning system for life safety.
 
 ## Related guides
 
 - [Grillo Slide](/hardware/grillo-slide)
 - [Install Grillo Slide on site](/hardware/grillo-slide/installation)
-- [Sites and Devices](/slide-cloud/sites-and-devices)
-- [Export Data](/slide-cloud/exports), including raw GNSS files for your own processing
+- [Landslide Plan](/dashboard/landslide)
+- [Movement](/dashboard/landslide/movement)
+- [Raw Data](/dashboard/landslide/raw-data), raw GNSS files for your own processing

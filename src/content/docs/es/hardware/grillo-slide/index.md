@@ -14,7 +14,7 @@ Grillo Slide mide el movimiento lento del terreno en laderas. Un kit consta de u
 
 ```mermaid
 flowchart TB
-  C[Grillo Cloud para Slide]
+  C[Grillo Cloud]
   B[Base en terreno estable]:::accent
   subgraph slope [Rovers en el terreno en movimiento]
     direction LR
@@ -26,7 +26,7 @@ flowchart TB
   classDef accent stroke-width:2px
 ```
 
-Los resultados se consultan en [Grillo Cloud para Slide](/es/slide-cloud), en [slide.grillo.io](https://slide.grillo.io).
+Los resultados se consultan en Grillo Cloud, en [cloud.grillo.io](https://cloud.grillo.io), con el [plan Landslide](/es/dashboard/landslide).
 
 ## Qué incluye la primera versión
 
@@ -34,13 +34,13 @@ Los resultados se consultan en [Grillo Cloud para Slide](/es/slide-cloud), en [s
 |---|---|
 | Tamaño del kit | Una base y hasta 8 rovers |
 | Intervalo de lectura | Cada 6 horas |
-| Panel | Desplazamiento en mm (este, norte, vertical), batería, señal, número de saltos y rovers que faltan |
+| Panel | Desplazamiento en mm (este, norte, vertical), batería, señal, número de saltos y rovers que faltan, con alertas por correo electrónico |
 | Datos brutos | Observaciones GNSS brutas bajo petición, como archivos para descargar |
-| Firmware | [Actualizado de forma remota](/es/slide-cloud/firmware-and-api#actualizaciones-de-firmware): la base por LTE y los rovers a través de la base |
+| Firmware | [Actualizado de forma remota](/es/dashboard/landslide#actualizaciones-de-firmware): la base por LTE y los rovers a través de la base |
 
-Grillo configura cada kit antes de enviarlo: los dispositivos ya están vinculados a su cuenta, su sitio y su grupo de sensores. Usted monta las antenas y la SIM, configura el APN de la SIM e instala los dispositivos.
+Grillo configura cada kit antes de enviarlo: los dispositivos ya están vinculados a su proyecto y su red. Usted monta las antenas y la SIM, configura el APN de la SIM e instala los dispositivos.
 
-Aún no disponible: alertas de movimiento, añadir un rover a un kit que ya está en funcionamiento y configurar un kit usted mismo desde cero.
+Aún no disponible: añadir un rover a un kit que ya está en funcionamiento y configurar un kit usted mismo desde cero.
 
 ## Qué necesita
 
@@ -49,12 +49,12 @@ Aún no disponible: alertas de movimiento, añadir un rover a un kit que ya est�
 - Una nano-SIM activada con un plan de datos, para la base
 - El APN de su proveedor de SIM
 - Un teléfono Android con la aplicación **Grillo Field**. La versión para iPhone llegará pronto.
-- Sus credenciales de Grillo, que Grillo le envía
+- Su cuenta de Grillo Cloud, con el rol de propietario o administrador del proyecto
 
 ## Pasos de configuración
 
 1. [Instale la SIM y configure el APN](/es/hardware/grillo-slide/sim-and-apn) en la base.
 2. [Instale los dispositivos en el sitio](/es/hardware/grillo-slide/installation) y [haga el levantamiento de la base](/es/hardware/grillo-slide/installation#hacer-el-levantamiento-de-la-base).
-3. [Compruebe las primeras lecturas](/es/slide-cloud/sites-and-devices) en el panel.
+3. [Compruebe las primeras lecturas](/es/dashboard/landslide/sensors) en Grillo Cloud.
 
 Si algo no funciona, consulte [Solución de problemas](/es/hardware/grillo-slide/troubleshooting).

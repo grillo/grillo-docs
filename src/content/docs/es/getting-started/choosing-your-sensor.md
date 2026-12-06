@@ -13,7 +13,7 @@ title: Cómo elegir su sensor
 | Datos en el panel | Estado, formas de onda y disparos o detección de sismos, según el [plan](/es/dashboard/plans) | Estado, formas de onda y detección de sismos, según el [plan](/es/dashboard/plans) | Desplazamiento en mm, estado, exportaciones y archivos GNSS sin procesar |
 | Actualizaciones de firmware | A cargo de Grillo por ahora | De forma remota desde Grillo Cloud | De forma remota |
 | Sitio típico | Estaciones de campo y sitios remotos | Edificios y sitios con conexión eléctrica y de red | Laderas y terraplenes |
-| Panel | [Grillo Cloud](/es/dashboard) | [Grillo Cloud](/es/dashboard) | [Grillo Cloud para Slide](/es/slide-cloud) |
+| Panel | [Grillo Cloud](/es/dashboard) | [Grillo Cloud](/es/dashboard) | [Grillo Cloud](/es/dashboard/landslide), plan Landslide |
 
 ## Grillo Pulse
 

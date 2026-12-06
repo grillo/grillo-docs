@@ -12,7 +12,7 @@ Grillo conçoit des capteurs connectés et des logiciels cloud pour surveiller l
 
 ## Grillo Cloud
 
-[Grillo Cloud](/fr/dashboard), accessible sur [cloud.grillo.io](https://cloud.grillo.io), est l’application web de Pulse et One. Elle vous permet de :
+[Grillo Cloud](/fr/dashboard), accessible sur [cloud.grillo.io](https://cloud.grillo.io), est l’application web de tous les capteurs Grillo. Pour Pulse et One, elle vous permet de :
 
 - Associer les capteurs à l’aide de leur identifiant (Device ID) et les placer sur la carte
 - Consulter l’état, la connectivité, le signal et le micrologiciel de chaque capteur dans un même tableau
@@ -29,13 +29,13 @@ Les autres fonctions de Grillo Cloud dépendent du [forfait](/fr/dashboard/plans
 
 Le forfait Enterprise ajoute une [API de données](/fr/dashboard/data/api) en lecture seule.
 
-## Grillo Cloud pour Slide
+### Forfait Landslide
 
-[Grillo Cloud pour Slide](/fr/slide-cloud), accessible sur [slide.grillo.io](https://slide.grillo.io), affiche le déplacement, l’état et le niveau de batterie de chaque mobile. Vous pouvez exporter les données et les fichiers GNSS bruts. Le micrologiciel de Slide se met à jour à distance.
+Les kits Grillo Slide relèvent du [forfait Landslide](/fr/dashboard/landslide), dans le même Grillo Cloud. Il affiche le déplacement, l’état et le niveau de batterie de chaque rover, envoie par e-mail des alertes de mouvement et d’appareil, et enregistre sur demande des fichiers GNSS bruts. Le micrologiciel de Slide se met à jour à distance.
 
 ## Application Grillo Field
 
-**Grillo Field** est l’application mobile qui permet de configurer Grillo Slide par Bluetooth, notamment l’APN de la base. Elle est disponible sur Android. La version pour iPhone est à venir.
+**Grillo Field** est l’application mobile qui permet de configurer Grillo Slide par Bluetooth, notamment l’APN de la base. Vous vous y connectez avec votre compte Grillo Cloud. Elle est disponible sur Android. La version pour iPhone est à venir.
 
 ## Votre propre système sismique
 

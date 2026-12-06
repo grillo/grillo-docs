@@ -34,7 +34,7 @@ Si se agotan los 2 minutos, apague y encienda la base y vuelva a mantener pulsad
 
 ## Comprobar la conexión
 
-La base usa el nuevo APN en su siguiente subida. Déjela encendida durante un ciclo y confirme que aparece un informe nuevo en el [panel](/es/slide-cloud/sites-and-devices).
+La base usa el nuevo APN en su siguiente subida. Déjela encendida durante un ciclo y confirme que aparece un informe nuevo en el [página Sensors](/es/dashboard/landslide/sensors) de Grillo Cloud.
 
 Vuelva a colocar la tapa cuando termine, comprobando que la junta está bien asentada y que no queda ningún cable atrapado.
 

@@ -34,7 +34,7 @@ If the 2 minutes run out, power the base off and on and hold **SETUP** again.
 
 ## Check the connection
 
-The base uses the new APN at its next upload. Leave it powered through one cycle and confirm that a fresh report appears on the [dashboard](/slide-cloud/sites-and-devices).
+The base uses the new APN at its next upload. Leave it powered through one cycle and confirm that a fresh report appears on the [Sensors page](/dashboard/landslide/sensors) in Grillo Cloud.
 
 Refit the cover when you are done, checking that the seal is seated and no cable is trapped.
 

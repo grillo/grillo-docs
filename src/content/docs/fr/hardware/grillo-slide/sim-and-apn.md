@@ -34,7 +34,7 @@ Si les 2 minutes s'écoulent, éteignez puis rallumez la base et maintenez à no
 
 ## Vérifier la connexion
 
-La base utilise le nouvel APN lors de son prochain envoi. Laissez-la sous tension pendant un cycle et vérifiez qu'un nouveau rapport apparaît sur le [tableau de bord](/fr/slide-cloud/sites-and-devices).
+La base utilise le nouvel APN lors de son prochain envoi. Laissez-la sous tension pendant un cycle et vérifiez qu'un nouveau rapport apparaît sur le [la page Sensors](/fr/dashboard/landslide/sensors) de Grillo Cloud.
 
 Remettez le capot une fois terminé, en vérifiant que le joint est bien en place et qu'aucun câble n'est coincé.
 

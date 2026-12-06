@@ -9,9 +9,8 @@ The documentation is available in English at the root, in French at `/fr`, and i
 │   ├── grillo-pulse/       # Pulse installation
 │   ├── grillo-one/         # One connection and installation
 │   └── grillo-slide/       # Slide SIM/APN setup (Grillo Field app) and installation
-├── dashboard/              # Grillo Cloud for Pulse and One
+├── dashboard/              # Grillo Cloud; landslide/ is the Landslide plan (Grillo Slide)
 ├── events/                 # Earthquake detection (Seismic and Enterprise plans)
-├── slide-cloud/            # Grillo Cloud for Slide
 ├── modules/                # Structural monitoring
 ├── concepts/               # Seismic and EEW background
 └── support/                # FAQ and contact information
@@ -96,12 +95,14 @@ The sidebar is defined in `astro.config.mjs` and has two levels: a section, then
 - Send data to your own server
 - Data API
 
-### Grillo Cloud for Slide
+### Landslide plan
 
 - Overview
-- Sites and devices
-- Export data
-- Firmware and API access
+- Live
+- Sensors
+- Movement
+- Alerts
+- Raw data
 
 ### Concepts
 
@@ -120,4 +121,4 @@ The sidebar is defined in `astro.config.mjs` and has two levels: a section, then
 ## Deferred content
 
 - On-premises Grillo Cloud (the appliance) will be documented when it is released.
-- Self-setup of a new Slide kit, Slide alerts, and the iOS app will be documented when they ship.
+- Self-setup of a new Slide kit and the iOS app will be documented when they ship.

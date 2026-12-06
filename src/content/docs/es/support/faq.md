@@ -6,14 +6,11 @@ title: Preguntas frecuentes
 
 ### ¿Dónde inicio sesión?
 
-- Grillo Pulse y Grillo One: [cloud.grillo.io](https://cloud.grillo.io)
-- Grillo Slide: [slide.grillo.io](https://slide.grillo.io)
-
-Los dos usan cuentas separadas.
+En [cloud.grillo.io](https://cloud.grillo.io), para todos los sensores Grillo. Los kits Grillo Slide están en un proyecto con el [plan Landslide](/es/dashboard/landslide).
 
 ### ¿Cómo obtengo una cuenta?
 
-Por invitación. Grillo crea su proyecto y le invita por correo electrónico; regístrese con la dirección a la que se envió la invitación. Consulte [Crear una cuenta](/es/dashboard/account/creating-account). Para Slide, Grillo crea su acceso.
+Por invitación. Grillo crea su proyecto y le invita por correo electrónico; regístrese con la dirección a la que se envió la invitación. Consulte [Crear una cuenta](/es/dashboard/account/creating-account).
 
 ### ¿Cómo agrego a un colega o cambio el rol de alguien?
 
@@ -76,17 +73,17 @@ Quite la tapa de la base y presione **RESET**. La base también levanta su posic
 
 En los planes Structural, Seismic y Enterprise, sí: abra **Waveforms**, elija la estación, los canales y la ventana, y seleccione **Download** para obtener miniSEED o CSV. Consulte [Ver y descargar formas de onda](/es/dashboard/data/waveforms). En el plan Network, sus sensores [envían sus datos a su propio servidor](/es/dashboard/data/data-server), donde la herramienta de código abierto [coap2seis](https://github.com/grillo/coap2seis) de Grillo puede pasarlos a Earthworm o escribirlos en miniSEED.
 
-Para Slide, use [Exportaciones](/es/slide-cloud/exports).
+Para Slide, descargue la tabla de movimiento en CSV desde [Movimiento](/es/dashboard/landslide/movement), y los archivos GNSS brutos desde [Datos brutos](/es/dashboard/landslide/raw-data).
 
 ### ¿Puedo actualizar el firmware a distancia?
 
 - **Grillo One** y las unidades **Pulse** anteriores con firmware 1.x: sí, desde [Grillo Cloud](/es/dashboard/sensors/firmware-updates).
 - **Grillo Pulse actual:** todavía no; Grillo lo actualiza por usted.
-- **Grillo Slide:** sí, por aire: la base por LTE y los rovers a través de la base. Consulte [Actualizaciones de firmware](/es/slide-cloud/firmware-and-api#actualizaciones-de-firmware).
+- **Grillo Slide:** sí, por aire: la base por LTE y los rovers a través de la base. Grillo gestiona las actualizaciones. Consulte [Actualizaciones de firmware](/es/dashboard/landslide#actualizaciones-de-firmware).
 
 ### ¿Hay una API pública?
 
-En el plan Enterprise, sí. Grillo Cloud tiene una [Data API](/es/dashboard/data/api) de solo lectura para sensores, reportes de estado, eventos y disparos, con claves emitidas por el soporte de Grillo. Grillo Cloud for Slide tiene sus propios [tokens de API](/es/slide-cloud/firmware-and-api#tokens-de-api) de solo lectura.
+En el plan Enterprise, sí. Grillo Cloud tiene una [Data API](/es/dashboard/data/api) de solo lectura para sensores, reportes de estado, eventos y disparos, con claves emitidas por el soporte de Grillo.
 
 ### ¿El mapa en vivo es una alerta sísmica oficial?
 

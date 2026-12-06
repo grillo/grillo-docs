@@ -6,14 +6,11 @@ title: Frequently asked questions
 
 ### Where do I sign in?
 
-- Grillo Pulse and Grillo One: [cloud.grillo.io](https://cloud.grillo.io)
-- Grillo Slide: [slide.grillo.io](https://slide.grillo.io)
-
-The two use separate accounts.
+At [cloud.grillo.io](https://cloud.grillo.io), for every Grillo sensor. Grillo Slide kits are in a project on the [Landslide plan](/dashboard/landslide).
 
 ### How do I get an account?
 
-By invitation. Grillo creates your project and invites you by email; sign up with the address the invitation was sent to. See [Create an Account](/dashboard/account/creating-account). For Slide, Grillo creates your sign-in.
+By invitation. Grillo creates your project and invites you by email; sign up with the address the invitation was sent to. See [Create an Account](/dashboard/account/creating-account).
 
 ### How do I add a colleague or change someone's role?
 
@@ -76,17 +73,17 @@ Remove the base's cover and press **RESET**. The base also surveys every time it
 
 On the Structural, Seismic, and Enterprise plans, yes: open **Waveforms**, choose the station, channels, and window, and select **Download** for miniSEED or CSV. See [View and Download Waveforms](/dashboard/data/waveforms). On the Network plan your sensors [send their data to your own server](/dashboard/data/data-server), where Grillo's open-source [coap2seis](https://github.com/grillo/coap2seis) can pass it to Earthworm or write miniSEED.
 
-For Slide, use [Exports](/slide-cloud/exports).
+For Slide, download the movement table as CSV from [Movement](/dashboard/landslide/movement), and raw GNSS files from [Raw Data](/dashboard/landslide/raw-data).
 
 ### Can I update firmware remotely?
 
 - **Grillo One** and earlier **Pulse** units on firmware 1.x: yes, from [Grillo Cloud](/dashboard/sensors/firmware-updates).
 - **Current Grillo Pulse:** not yet; Grillo updates it for you.
-- **Grillo Slide:** yes, over the air: the base over LTE and the rovers through the base. See [Firmware updates](/slide-cloud/firmware-and-api#firmware-updates).
+- **Grillo Slide:** yes, over the air: the base over LTE and the rovers through the base. Grillo manages the updates. See [Firmware updates](/dashboard/landslide#firmware-updates).
 
 ### Is there a public API?
 
-On the Enterprise plan, yes. Grillo Cloud has a read-only [Data API](/dashboard/data/api) for sensors, health reports, events, and triggers, with keys issued by Grillo Support. Grillo Cloud for Slide has its own read-only [API tokens](/slide-cloud/firmware-and-api#api-tokens).
+On the Enterprise plan, yes. Grillo Cloud has a read-only [Data API](/dashboard/data/api) for sensors, health reports, events, and triggers, with keys issued by Grillo Support.
 
 ### Is the Live map an official earthquake warning?
 

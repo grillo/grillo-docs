@@ -26,7 +26,7 @@ Le mouvement de chaque rover est la variation de sa position par rapport à la b
 - La base commence par **relever** sa propre position en moyennant le GNSS pendant plusieurs minutes. Voir [Relever la position de la base](/fr/hardware/grillo-slide/installation#effectuer-le-levé-de-la-base).
 - La première mesure valide de chaque rover est sa **référence**, son zéro. Les mesures suivantes sont exprimées en mouvement vers l'est, vers le nord et vers le haut par rapport à cette référence, en millimètres.
 
-Si un appareil est déplacé volontairement, réinitialisez sa référence pour que le déplacement ne soit pas compté comme un mouvement du terrain. Voir [Réinitialiser la référence de mouvement](/fr/slide-cloud/sites-and-devices#réinitialiser-la-référence-de-déplacement).
+Si un appareil est déplacé volontairement, réinitialisez sa référence pour que le déplacement ne soit pas compté comme un mouvement du terrain. Voir [Réinitialiser la référence d'un rover](/fr/dashboard/landslide/sensors#réinitialiser-la-référence-dun-rover).
 
 ## Lire les résultats
 
@@ -51,11 +51,12 @@ Grillo Slide effectue une mesure toutes les 6 heures. Cela convient aux pentes �
 
 ## Utiliser les données de façon responsable
 
-Les données de mouvement éclairent les décisions ; elles ne les prennent pas. Interprétez-les avec un ingénieur géotechnicien ou un géologue qui connaît le site, et fixez avec lui les éventuels seuils d'intervention. Grillo Slide n'envoie pas actuellement d'alertes de mouvement.
+Les données de mouvement éclairent les décisions ; elles ne les prennent pas. Interprétez-les avec un ingénieur géotechnicien ou un géologue qui connaît le site, et fixez avec lui les éventuels seuils d'intervention. Grillo Cloud peut [envoyer une alerte par e-mail](/fr/dashboard/landslide/alerts) lorsqu'un rover se déplace plus vite qu'un seuil que vous fixez ; c'est une aide à la surveillance, pas un système d'alerte pour la sécurité des personnes.
 
 ## Guides associés
 
 - [Grillo Slide](/fr/hardware/grillo-slide)
 - [Installer Grillo Slide sur site](/fr/hardware/grillo-slide/installation)
-- [Sites et appareils](/fr/slide-cloud/sites-and-devices)
-- [Exporter les données](/fr/slide-cloud/exports), y compris les fichiers GNSS bruts pour votre propre traitement
+- [Forfait Landslide](/fr/dashboard/landslide)
+- [Mouvement](/fr/dashboard/landslide/movement)
+- [Données brutes](/fr/dashboard/landslide/raw-data), les fichiers GNSS bruts pour votre propre traitement

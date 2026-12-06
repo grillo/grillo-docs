@@ -24,7 +24,6 @@ These are done by Grillo, not in the dashboard. Include your project name:
 - Send your seismic data to your own server, or back to Grillo
 - Change your [plan](/dashboard/plans) or contract
 - Issue or revoke a [Data API](/dashboard/data/api) key
-- For Slide: create a sign-in, or change what an account can do
 
 ## Include with a sensor problem
 
@@ -51,7 +50,7 @@ These are done by Grillo, not in the dashboard. Include your project name:
 
 **Grillo Slide**
 
-- Site and sensor group name
+- Project and network name
 - Whether the problem is the base or a rover
 - For the base: your SIM provider and the APN you set
 - The time of the last report on the dashboard

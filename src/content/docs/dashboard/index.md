@@ -2,9 +2,9 @@
 title: Grillo Cloud
 ---
 
-Grillo Cloud at [cloud.grillo.io](https://cloud.grillo.io) is where you watch your Grillo Pulse and Grillo One sensors and work with their data: see earthquakes as they are detected, check every sensor's health and connectivity, browse events or triggers, and view and download recorded waveforms.
+Grillo Cloud at [cloud.grillo.io](https://cloud.grillo.io) is where you watch your Grillo sensors and work with their data: see earthquakes as they are detected, check every sensor's health and connectivity, browse events or triggers, view and download recorded waveforms, and follow ground movement on a slope.
 
-Grillo Slide uses a separate dashboard. See [Grillo Cloud for Slide](/slide-cloud).
+Grillo Slide kits are on the [Landslide plan](/dashboard/landslide), which has pages of its own.
 
 <video controls preload="metadata" poster="/videos/dashboard/first-look.en.jpg" width="1280" height="720" style="width:100%;height:auto">
   <source src="/videos/dashboard/first-look.en.mp4" type="video/mp4" />
@@ -17,7 +17,7 @@ Grillo Slide uses a separate dashboard. See [Grillo Cloud for Slide](/slide-clou
 
 ## What you can do
 
-On every plan:
+For Grillo Pulse and Grillo One sensors, on every plan:
 
 - See every sensor in one list, with its state, connection, firmware, and last report
 - Check each sensor's connectivity over the last 24 hours to 90 days, its signal, outages and restarts, and its location
@@ -28,6 +28,7 @@ Then, depending on your project's [plan](/dashboard/plans):
 - **Structural:** Grillo Cloud records [triggers](/dashboard/triggers) when shaking at your sensors crosses the project's threshold, and sends [trigger alerts](/dashboard/alerts) by email, webhook, or SMS
 - **Network:** your sensors send their seismic data to [your own server](/dashboard/data/data-server); Grillo Cloud keeps their health and connectivity
 - **Seismic and Enterprise:** [automatic earthquake detection](/events), a [live map](/events/live-map), an [event catalog](/events/event-catalog), [earthquake alerts](/events/earthquake-alerts), and [waveforms](/dashboard/data/waveforms)
+- **Landslide:** your Grillo Slide networks on a map, each rover's [movement](/dashboard/landslide/movement), [landslide alerts](/dashboard/landslide/alerts) by email, and [raw GNSS data](/dashboard/landslide/raw-data) on request
 
 ## Navigation
 
@@ -38,6 +39,7 @@ The tabs along the top of every page depend on the project's plan:
 | **Seismic**, **Enterprise** | Live, Sensors, Events, Alerts, Waveforms |
 | **Structural** | Live, Sensors, Triggers, Waveforms |
 | **Network** | Sensors |
+| **Landslide** | Live, Sensors, Movement, Alerts, Raw data |
 
 | Tab | Use it to |
 |---|---|
@@ -48,7 +50,9 @@ The tabs along the top of every page depend on the project's plan:
 | **Triggers** | Browse the shaking your sensors recorded. See [Triggers](/dashboard/triggers). |
 | **Waveforms** | View recorded waveforms as charts, and download them. See [Waveforms](/dashboard/data/waveforms). |
 
-Viewers see fewer tabs; see [Roles](/dashboard/organizations#roles).
+On the Landslide plan, **Live**, **Sensors**, and **Alerts** are pages of their own, beside **Movement** and **Raw data**. See [Landslide Plan](/dashboard/landslide#tabs).
+
+Viewers see fewer tabs, except on the Landslide plan; see [Roles](/dashboard/organizations#roles).
 
 To the right of the tabs:
 

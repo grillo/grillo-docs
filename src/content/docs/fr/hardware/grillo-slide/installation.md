@@ -77,19 +77,19 @@ Sur un rover, le voyant doit clignoter, devenir fixe, puis s'éteindre. Un voyan
 
 ## Vérifier avant de partir
 
-Ouvrez [slide.grillo.io](https://slide.grillo.io) sur votre téléphone et vérifiez le site :
+Ouvrez [cloud.grillo.io](https://cloud.grillo.io) sur votre téléphone et vérifiez la page **Sensors** du réseau :
 
-- La base et chaque rover apparaissent et affichent **Reporting**.
-- L'heure du dernier échantillon de chaque rover correspond au cycle qui vient de s'exécuter.
+- La base et chaque rover apparaissent. La base affiche **uploaded** et chaque rover **RTK fixed**.
+- Le **Last report** de chaque appareil correspond au cycle qui vient de s'exécuter.
 - Les valeurs de batterie et de signal sont présentes.
 
-Voir [Sites et appareils](/fr/slide-cloud/sites-and-devices) pour la signification de chaque valeur.
+Voir [Capteurs et pages des appareils](/fr/dashboard/landslide/sensors) pour la signification de chaque valeur.
 
 La première mesure valide de chaque rover devient son zéro. Les déplacements sont mesurés à partir de ce point.
 
 ## Si vous déplacez quelque chose plus tard
 
-- **La base ou son antenne bouge :** le déplacement de chaque rover est décalé de la même valeur. [Réinitialisez ensuite la référence de déplacement](/fr/slide-cloud/sites-and-devices#réinitialiser-la-référence-de-déplacement) du groupe de capteurs.
+- **La base ou son antenne bouge :** le déplacement de chaque rover est décalé de la même valeur. [Réinitialisez ensuite la référence](/fr/dashboard/landslide/sensors#réinitialiser-la-référence-dun-rover) de chaque rover.
 - **Vous déplacez ou refixez un rover :** réinitialisez la référence de ce rover.
 - **Vous coupez puis rétablissez l'alimentation de la base, ou appuyez sur RESET :** elle effectue un nouveau levé. Au même endroit, cela ne modifie pas les mesures.
-- **Vous déplacez la base à un nouvel endroit :** appuyez sur **RESET** pour effectuer le levé de la nouvelle position, puis réinitialisez la référence du groupe de capteurs.
+- **Vous déplacez la base à un nouvel endroit :** appuyez sur **RESET** pour effectuer le levé de la nouvelle position, puis réinitialisez la référence de chaque rover.

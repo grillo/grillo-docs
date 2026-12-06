@@ -2,7 +2,7 @@
 title: Planes
 ---
 
-Cada proyecto de Grillo Cloud tiene un plan. El plan decide a dónde van los datos sísmicos de sus sensores y qué páginas y herramientas tiene. Los precios y la comparación completa de funciones están en la [página de precios de Grillo](https://grillo.io/pricing).
+Cada proyecto de Grillo Cloud tiene un plan. El plan decide qué páginas y herramientas tiene y, para los sensores sísmicos, a dónde van sus datos. Los precios y la comparación completa de funciones están en la [página de precios de Grillo](https://grillo.io/pricing).
 
 | Plan | Ideal para | Pestañas en Grillo Cloud | Herramientas principales |
 |---|---|---|---|
@@ -10,11 +10,12 @@ Cada proyecto de Grillo Cloud tiene un plan. El plan decide a dónde van los dat
 | **Network** | Redes sísmicas que hacen su propio procesamiento | Sensors | [Destino de los datos](/es/dashboard/data/data-server) |
 | **Seismic** | Redes que quieren catálogos de sismos automáticos | Live, Sensors, Events, Alerts, Waveforms | [Eventos](/es/events/event-catalog), [mapa en vivo](/es/events/live-map), [alertas sísmicas](/es/events/earthquake-alerts), [formas de onda](/es/dashboard/data/waveforms) |
 | **Enterprise** | Sistemas nacionales y alerta sísmica temprana | Live, Sensors, Events, Alerts, Waveforms | Como Seismic, más la [Data API](/es/dashboard/data/api) |
+| **Landslide** | Laderas monitoreadas con Grillo Slide | Live, Sensors, Movement, Alerts, Raw data | [Movimiento](/es/dashboard/landslide/movement), [alertas de deslizamiento](/es/dashboard/landslide/alerts), [datos brutos](/es/dashboard/landslide/raw-data) |
 
 ## Incluido en todos los planes
 
 - Estado, historial de conectividad y salud de los sensores
-- Vincular sensores y editar usted mismo los datos de su estación
+- Vincular usted mismo sus sensores: Grillo Pulse y Grillo One en Grillo Cloud, Grillo Slide con la aplicación Grillo Field
 - Usuarios ilimitados en el proyecto
 - 12 meses de conservación de datos, salvo que su contrato diga otra cosa
 
@@ -36,6 +37,12 @@ Grillo detecta y localiza sismos a partir de los datos continuos de sus sensores
 
 Todo lo de Seismic, adaptado a su sistema, más la [Data API](/es/dashboard/data/api) de solo lectura para su propio software. Enterprise puede incluir alerta sísmica temprana, más conservación de datos y destinos de exportación, alojamiento en nube privada o en sus instalaciones, y consultoría. [Contacte con Grillo](/es/support/contact) para definir el alcance.
 
+## Landslide
+
+Para los kits [Grillo Slide](/es/hardware/grillo-slide). Grillo Cloud muestra cada red, una base y sus rovers, en un mapa, cuánto y a qué velocidad se ha movido cada rover desde su línea base, y el estado de cada dispositivo. Envía alertas por correo electrónico cuando un rover se mueve más rápido que su umbral o un dispositivo deja de reportar, y registra bajo pedido observaciones GNSS brutas para su propio procesamiento.
+
+Consulte [Plan Landslide](/es/dashboard/landslide).
+
 ## Ver su plan
 
 Los propietarios y administradores pueden ver el plan en **Project settings → General**. El selector de proyecto también muestra el plan de cada proyecto.
@@ -43,6 +50,8 @@ Los propietarios y administradores pueden ver el plan en **Project settings → 
 ## Cambiar de plan
 
 Grillo cambia los planes por usted. [Contacte con el soporte de Grillo](/es/support/contact) para pasar a otro plan.
+
+Un proyecto Landslide sigue siendo Landslide, y ningún otro proyecto puede pasar a ese plan: los dispositivos Grillo Slide y los sensores sísmicos siempre están en proyectos distintos.
 
 ## Páginas fuera de su plan
 

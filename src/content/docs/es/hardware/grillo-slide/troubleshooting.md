@@ -41,7 +41,7 @@ El rover llegó a la base pero no obtuvo una posición precisa en ese ciclo. Dej
 
 ## El desplazamiento parece incorrecto
 
-- **Todos los rovers saltaron la misma cantidad:** la base o su antena se movió. Vuelva a colocarla o fíjela en su sitio, quite la tapa y pulse el botón **RESET** de la base para [hacer de nuevo el levantamiento](/es/hardware/grillo-slide/installation#hacer-el-levantamiento-de-la-base), y luego restablezca la referencia del grupo de sensores.
+- **Todos los rovers saltaron la misma cantidad:** la base o su antena se movió. Vuelva a colocarla o fíjela en su sitio, quite la tapa y pulse el botón **RESET** de la base para [hacer de nuevo el levantamiento](/es/hardware/grillo-slide/installation#hacer-el-levantamiento-de-la-base), y luego [restablezca la línea base](/es/dashboard/landslide/sensors#restablecer-la-línea-base-de-un-rover) de cada rover.
 - **Un solo rover saltó:** compruebe su soporte y su antena, y luego restablezca la referencia de ese rover.
 - **Las lecturas se dispersan uno o dos centímetros:** es normal en lecturas individuales. Observe la tendencia a lo largo de varios días.
 
@@ -50,7 +50,7 @@ El rover llegó a la base pero no obtuvo una posición precisa en ese ciclo. Dej
 [Contacte con el soporte de Grillo](/es/support/contact) indicando:
 
 - El ID `slide-…` de la etiqueta del dispositivo
-- Los nombres de su sitio y de su grupo de sensores
+- Los nombres de su proyecto y de su red
 - La hora del último informe en el panel
 - Su proveedor de SIM y el APN, para problemas de la base
 - Fotografías de la instalación

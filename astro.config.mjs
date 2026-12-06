@@ -20,6 +20,21 @@ export default defineConfig({
   // 'preserve' writes page.html files like 'file', but keeps links and canonical URLs extensionless.
   trailingSlash: 'never',
   build: {format: 'preserve'},
+  // Grillo Slide's dashboard became the Landslide plan in Grillo Cloud (December 2026).
+  redirects: {
+    '/slide-cloud': '/dashboard/landslide',
+    '/slide-cloud/sites-and-devices': '/dashboard/landslide/sensors',
+    '/slide-cloud/exports': '/dashboard/landslide/raw-data',
+    '/slide-cloud/firmware-and-api': '/dashboard/landslide',
+    '/fr/slide-cloud': '/fr/dashboard/landslide',
+    '/fr/slide-cloud/sites-and-devices': '/fr/dashboard/landslide/sensors',
+    '/fr/slide-cloud/exports': '/fr/dashboard/landslide/raw-data',
+    '/fr/slide-cloud/firmware-and-api': '/fr/dashboard/landslide',
+    '/es/slide-cloud': '/es/dashboard/landslide',
+    '/es/slide-cloud/sites-and-devices': '/es/dashboard/landslide/sensors',
+    '/es/slide-cloud/exports': '/es/dashboard/landslide/raw-data',
+    '/es/slide-cloud/firmware-and-api': '/es/dashboard/landslide',
+  },
   integrations: [
     // Must come before Starlight so it sees ```mermaid blocks first.
     mermaid({
@@ -165,14 +180,16 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Grillo Cloud for Slide',
-          translations: {fr: 'Grillo Cloud pour Slide', es: 'Grillo Cloud para Slide'},
+          label: 'Landslide plan',
+          translations: {fr: 'Forfait Landslide', es: 'Plan Landslide'},
           collapsed: true,
           items: [
-            overview('slide-cloud'),
-            'slide-cloud/sites-and-devices',
-            'slide-cloud/exports',
-            'slide-cloud/firmware-and-api',
+            overview('dashboard/landslide'),
+            'dashboard/landslide/live',
+            'dashboard/landslide/sensors',
+            'dashboard/landslide/movement',
+            'dashboard/landslide/alerts',
+            'dashboard/landslide/raw-data',
           ],
         },
         {

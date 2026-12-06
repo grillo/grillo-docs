@@ -41,7 +41,7 @@ The rover reached the base but did not get a precise position fix in that cycle.
 
 ## Movement looks wrong
 
-- **Every rover jumped by the same amount:** the base or its antenna moved. Put it back or fix it in place, remove the cover and press the base's **RESET** button to [survey it again](/hardware/grillo-slide/installation#survey-the-base), then reset the baseline for the sensor group.
+- **Every rover jumped by the same amount:** the base or its antenna moved. Put it back or fix it in place, remove the cover and press the base's **RESET** button to [survey it again](/hardware/grillo-slide/installation#survey-the-base), then [reset the baseline](/dashboard/landslide/sensors#reset-a-rovers-baseline) of every rover.
 - **One rover jumped:** check its mount and antenna, then reset that rover's baseline.
 - **Readings scatter by a centimetre or two:** this is normal for single readings. Look at the trend over several days.
 
@@ -50,7 +50,7 @@ The rover reached the base but did not get a precise position fix in that cycle.
 [Contact Grillo Support](/support/contact) with:
 
 - The `slide-…` ID on the device label
-- Your site and sensor group names
+- Your project and network names
 - The time of the last report on the dashboard
 - Your SIM provider and APN, for base problems
 - Photographs of the installation

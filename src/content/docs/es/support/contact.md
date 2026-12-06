@@ -24,7 +24,6 @@ Estos cambios los hace Grillo, no se hacen en el panel. Incluya el nombre de su 
 - Enviar sus datos sísmicos a su propio servidor, o de vuelta a Grillo
 - Cambiar su [plan](/es/dashboard/plans) o su contrato
 - Emitir o revocar una clave de la [Data API](/es/dashboard/data/api)
-- Para Slide: crear un acceso, o cambiar lo que una cuenta puede hacer
 
 ## Qué incluir en un problema con un sensor
 
@@ -51,7 +50,7 @@ Estos cambios los hace Grillo, no se hacen en el panel. Incluya el nombre de su 
 
 **Grillo Slide**
 
-- El nombre del sitio y del grupo de sensores
+- El nombre del proyecto y de la red
 - Si el problema es de la base o de un rover
 - Para la base: su proveedor de SIM y el APN que configuró
 - La hora del último reporte en el panel

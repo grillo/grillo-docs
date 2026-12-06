@@ -2,9 +2,9 @@
 title: Grillo Cloud
 ---
 
-Grillo Cloud, sur [cloud.grillo.io](https://cloud.grillo.io), est l'endroit où vous surveillez vos capteurs Grillo Pulse et Grillo One et travaillez avec leurs données : voyez les séismes au moment où ils sont détectés, vérifiez l'état et la connectivité de chaque capteur, parcourez les événements ou les déclenchements, et affichez et téléchargez les formes d'onde enregistrées.
+Grillo Cloud, sur [cloud.grillo.io](https://cloud.grillo.io), est l'endroit où vous surveillez vos capteurs Grillo et travaillez avec leurs données : voyez les séismes au moment où ils sont détectés, vérifiez l'état et la connectivité de chaque capteur, parcourez les événements ou les déclenchements, affichez et téléchargez les formes d'onde enregistrées, et suivez les déplacements du terrain sur un versant.
 
-Grillo Slide utilise un tableau de bord distinct. Voir [Grillo Cloud pour Slide](/fr/slide-cloud).
+Les kits Grillo Slide relèvent du [forfait Landslide](/fr/dashboard/landslide), qui a ses propres pages.
 
 <video controls preload="metadata" poster="/videos/dashboard/first-look.fr.jpg" width="1280" height="720" style="width:100%;height:auto">
   <source src="/videos/dashboard/first-look.fr.mp4" type="video/mp4" />
@@ -17,7 +17,7 @@ Grillo Slide utilise un tableau de bord distinct. Voir [Grillo Cloud pour Slide]
 
 ## Ce que vous pouvez faire
 
-Avec tous les forfaits :
+Pour les capteurs Grillo Pulse et Grillo One, avec tous les forfaits :
 
 - Voir tous les capteurs dans une seule liste, avec leur état, leur connexion, leur micrologiciel et leur dernier rapport
 - Vérifier la connectivité de chaque capteur sur les dernières 24 heures à 90 jours, son signal, ses coupures et redémarrages, et son emplacement
@@ -28,6 +28,7 @@ Ensuite, selon le [forfait](/fr/dashboard/plans) de votre projet :
 - **Structural :** Grillo Cloud enregistre des [déclenchements](/fr/dashboard/triggers) lorsque les secousses à vos capteurs dépassent le seuil du projet, et envoie des [alertes de déclenchement](/fr/dashboard/alerts) par e-mail, webhook ou SMS
 - **Network :** vos capteurs envoient leurs données sismiques vers [votre propre serveur](/fr/dashboard/data/data-server) ; Grillo Cloud conserve leur état et leur connectivité
 - **Seismic et Enterprise :** [détection automatique des séismes](/fr/events), une [carte en direct](/fr/events/live-map), un [catalogue d'événements](/fr/events/event-catalog), des [alertes sismiques](/fr/events/earthquake-alerts) et des [formes d'onde](/fr/dashboard/data/waveforms)
+- **Landslide :** vos réseaux Grillo Slide sur une carte, le [déplacement](/fr/dashboard/landslide/movement) de chaque rover, des [alertes glissement de terrain](/fr/dashboard/landslide/alerts) par e-mail et des [données GNSS brutes](/fr/dashboard/landslide/raw-data) sur demande
 
 ## Navigation
 
@@ -38,6 +39,7 @@ Les onglets en haut de chaque page dépendent du forfait du projet :
 | **Seismic**, **Enterprise** | Live, Sensors, Events, Alerts, Waveforms |
 | **Structural** | Live, Sensors, Triggers, Waveforms |
 | **Network** | Sensors |
+| **Landslide** | Live, Sensors, Movement, Alerts, Raw data |
 
 | Onglet | Utilisez-le pour |
 |---|---|
@@ -48,7 +50,9 @@ Les onglets en haut de chaque page dépendent du forfait du projet :
 | **Triggers** | Parcourir les secousses enregistrées par vos capteurs. Voir [Déclenchements](/fr/dashboard/triggers). |
 | **Waveforms** | Afficher les formes d'onde enregistrées sous forme de graphiques, et les télécharger. Voir [Formes d'onde](/fr/dashboard/data/waveforms). |
 
-Les lecteurs voient moins d'onglets ; voir [Rôles](/fr/dashboard/organizations#rôles).
+Avec le forfait Landslide, **Live**, **Sensors** et **Alerts** ont leurs propres pages, à côté de **Movement** et **Raw data**. Voir [Forfait Landslide](/fr/dashboard/landslide#onglets).
+
+Les lecteurs voient moins d'onglets, sauf avec le forfait Landslide ; voir [Rôles](/fr/dashboard/organizations#rôles).
 
 À droite des onglets :
 

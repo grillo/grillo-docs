@@ -41,7 +41,7 @@ Le rover a atteint la base mais n'a pas obtenu de position précise pendant ce c
 
 ## Le déplacement semble incorrect
 
-- **Tous les rovers ont sauté de la même valeur :** la base ou son antenne a bougé. Remettez-la en place ou fixez-la, retirez le capot et appuyez sur le bouton **RESET** de la base pour [effectuer un nouveau levé](/fr/hardware/grillo-slide/installation#effectuer-le-levé-de-la-base), puis réinitialisez la référence du groupe de capteurs.
+- **Tous les rovers ont sauté de la même valeur :** la base ou son antenne a bougé. Remettez-la en place ou fixez-la, retirez le capot et appuyez sur le bouton **RESET** de la base pour [effectuer un nouveau levé](/fr/hardware/grillo-slide/installation#effectuer-le-levé-de-la-base), puis [réinitialisez la référence](/fr/dashboard/landslide/sensors#réinitialiser-la-référence-dun-rover) de chaque rover.
 - **Un seul rover a sauté :** vérifiez son support et son antenne, puis réinitialisez la référence de ce rover.
 - **Les mesures se dispersent d'un ou deux centimètres :** c'est normal pour des mesures individuelles. Observez la tendance sur plusieurs jours.
 
@@ -50,7 +50,7 @@ Le rover a atteint la base mais n'a pas obtenu de position précise pendant ce c
 [Contactez le support Grillo](/fr/support/contact) en indiquant :
 
 - L'identifiant `slide-…` figurant sur l'étiquette de l'appareil
-- Les noms de votre site et de votre groupe de capteurs
+- Les noms de votre projet et de votre réseau
 - L'heure du dernier rapport sur le tableau de bord
 - Votre fournisseur de carte SIM et l'APN, pour les problèmes liés à la base
 - Des photos de l'installation

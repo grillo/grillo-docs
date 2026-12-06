@@ -31,9 +31,8 @@ src/content/docs/
 │   ├── grillo-pulse/
 │   ├── grillo-one/
 │   └── grillo-slide/     # Includes the Grillo Field app steps
-├── dashboard/            # Grillo Cloud for Pulse and One (cloud.grillo.io)
+├── dashboard/            # Grillo Cloud (cloud.grillo.io); landslide/ is the Landslide plan for Grillo Slide
 ├── events/               # Earthquake detection (Seismic and Enterprise plans): events and live map
-├── slide-cloud/          # Grillo Cloud for Slide (slide.grillo.io)
 ├── modules/              # Structural monitoring
 ├── concepts/             # Seismic and EEW background
 └── support/              # FAQ and contact

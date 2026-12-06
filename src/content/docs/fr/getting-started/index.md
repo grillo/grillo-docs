@@ -20,10 +20,10 @@ Grillo fabrique des capteurs pour la surveillance des séismes et des glissement
 | Lire vos données depuis votre propre logiciel (Enterprise) | [API de données](/fr/dashboard/data/api) |
 | Recevoir des alertes de séisme par e-mail, webhook ou SMS | [Alertes de séisme](/fr/events/earthquake-alerts) |
 | Envoyer les données sismiques vers votre propre serveur | [Envoyer les données vers votre propre serveur](/fr/dashboard/data/data-server) |
-| Exporter les mesures de glissements de terrain | [Exporter les données Slide](/fr/slide-cloud/exports) |
+| Télécharger les données GNSS brutes de Slide | [Données brutes](/fr/dashboard/landslide/raw-data) |
 | Mettre à jour le micrologiciel des capteurs | [Mettre à jour le micrologiciel](/fr/dashboard/sensors/firmware-updates) |
 | Consulter les séismes détectés | [Détection des séismes](/fr/events) |
-| Consulter les mesures de déplacement du terrain | [Grillo Cloud pour Slide](/fr/slide-cloud) |
+| Consulter les mesures de déplacement du terrain | [Forfait Landslide](/fr/dashboard/landslide) |
 
 ## Comment les produits s’articulent
 
@@ -31,11 +31,11 @@ Grillo fabrique des capteurs pour la surveillance des séismes et des glissement
 |---|---|---|
 | **Grillo Pulse** | Capteur sismique avec géophone et accéléromètre | Grillo Cloud, [cloud.grillo.io](https://cloud.grillo.io) |
 | **Grillo One** | Capteur sismique pour les fortes secousses, avec accéléromètre | Grillo Cloud, [cloud.grillo.io](https://cloud.grillo.io) |
-| **Grillo Slide** | Base et mobiles GNSS qui mesurent les déplacements du terrain | Grillo Cloud pour Slide, [slide.grillo.io](https://slide.grillo.io) |
+| **Grillo Slide** | Base et mobiles GNSS qui mesurent les déplacements du terrain | Grillo Cloud, [cloud.grillo.io](https://cloud.grillo.io), au forfait Landslide |
 
-Chaque projet Grillo Cloud est associé à un [forfait](/fr/dashboard/plans). **Structural** enregistre les secousses détectées par chaque capteur sous forme de déclenchements, avec des alertes par e-mail. **Network** transmet les données en continu et permet de télécharger des formes d’onde ou de les recevoir en temps réel. **Seismic** et **Enterprise** ajoutent la détection automatique des séismes et un catalogue d’événements.
+Chaque projet Grillo Cloud est associé à un [forfait](/fr/dashboard/plans). **Structural** enregistre les secousses détectées par chaque capteur sous forme de déclenchements, avec des alertes par e-mail. **Network** transmet les données en continu et permet de télécharger des formes d’onde ou de les recevoir en temps réel. **Seismic** et **Enterprise** ajoutent la détection automatique des séismes et un catalogue d’événements. **Landslide** est destiné à Grillo Slide : déplacements, état des appareils et alertes de mouvement.
 
-Grillo Cloud et Grillo Cloud pour Slide sont deux tableaux de bord distincts, avec des connexions séparées. Dans les deux cas, Grillo configure votre compte et votre projet.
+Grillo configure votre compte et votre projet. Les appareils Grillo Slide sont toujours dans un projet Landslide à part, distinct de vos éventuels capteurs sismiques.
 
 ## À la réception de vos capteurs
 
@@ -57,4 +57,4 @@ Grillo configure votre kit et l’associe à votre compte avant de l’expédier
 1. Installez **Grillo Field** sur un téléphone Android à partir du lien envoyé par Grillo, puis connectez-vous.
 2. [Insérez la carte SIM et configurez l’APN](/fr/hardware/grillo-slide/sim-and-apn) de la base.
 3. [Installez les appareils](/fr/hardware/grillo-slide/installation) et laissez la base déterminer sa position.
-4. [Vérifiez les premières mesures](/fr/slide-cloud/sites-and-devices) sur slide.grillo.io.
+4. [Vérifiez les premières mesures](/fr/dashboard/landslide/sensors) dans Grillo Cloud.

@@ -12,7 +12,7 @@ Grillo builds connected sensors and cloud software for earthquake and landslide 
 
 ## Grillo Cloud
 
-[Grillo Cloud](/dashboard) at [cloud.grillo.io](https://cloud.grillo.io) is the web application for Pulse and One. Use it to:
+[Grillo Cloud](/dashboard) at [cloud.grillo.io](https://cloud.grillo.io) is the web application for every Grillo sensor. For Pulse and One, use it to:
 
 - Claim sensors by Device ID and place them on the map
 - See every sensor's state, connectivity, signal, and firmware in one table
@@ -29,13 +29,13 @@ What else Grillo Cloud does depends on the project's [plan](/dashboard/plans):
 
 The Enterprise plan adds the read-only [Data API](/dashboard/data/api).
 
-## Grillo Cloud for Slide
+### Landslide plan
 
-[Grillo Cloud for Slide](/slide-cloud) at [slide.grillo.io](https://slide.grillo.io) shows each rover's movement, device health, and battery, and lets you export the data and raw GNSS files. Slide firmware is updated over the air.
+Grillo Slide kits are on the [Landslide plan](/dashboard/landslide), in the same Grillo Cloud. It shows each rover's movement, device health, and battery, emails movement and device alerts, and records raw GNSS files on request. Slide firmware is updated over the air.
 
 ## Grillo Field app
 
-**Grillo Field** is the phone app for setting up Grillo Slide over Bluetooth, including the base's APN. It is on Android now; the iPhone version is coming soon.
+**Grillo Field** is the phone app for setting up Grillo Slide over Bluetooth, including the base's APN. You sign in to it with your Grillo Cloud account. It is on Android now; the iPhone version is coming soon.
 
 ## Your own seismic system
 

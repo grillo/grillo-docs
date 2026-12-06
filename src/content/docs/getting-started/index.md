@@ -20,10 +20,10 @@ Grillo makes sensors for monitoring earthquakes and landslides, and the cloud so
 | Read your data from your own software (Enterprise) | [Data API](/dashboard/data/api) |
 | Get earthquake alerts by email, webhook, or SMS | [Earthquake Alerts](/events/earthquake-alerts) |
 | Send seismic data to your own server | [Send Data to Your Own Server](/dashboard/data/data-server) |
-| Export landslide readings | [Export Slide Data](/slide-cloud/exports) |
+| Download raw GNSS data from Slide | [Raw Data](/dashboard/landslide/raw-data) |
 | Update sensor firmware | [Update Firmware](/dashboard/sensors/firmware-updates) |
 | See detected earthquakes | [Earthquake Detection](/events) |
-| Read landslide movement data | [Grillo Cloud for Slide](/slide-cloud) |
+| Read landslide movement data | [Landslide Plan](/dashboard/landslide) |
 
 ## How the products fit together
 
@@ -31,11 +31,11 @@ Grillo makes sensors for monitoring earthquakes and landslides, and the cloud so
 |---|---|---|
 | **Grillo Pulse** | Seismic sensor with a geophone and accelerometer | Grillo Cloud, [cloud.grillo.io](https://cloud.grillo.io) |
 | **Grillo One** | Strong-motion seismic sensor with an accelerometer | Grillo Cloud, [cloud.grillo.io](https://cloud.grillo.io) |
-| **Grillo Slide** | GNSS base and rovers that measure ground movement | Grillo Cloud for Slide, [slide.grillo.io](https://slide.grillo.io) |
+| **Grillo Slide** | GNSS base and rovers that measure ground movement | Grillo Cloud, [cloud.grillo.io](https://cloud.grillo.io), on the Landslide plan |
 
-Every Grillo Cloud project has a [plan](/dashboard/plans). **Structural** records shaking at each sensor as triggers, with email alerts. **Network** streams continuously, with waveform download and a real-time feed. **Seismic** and **Enterprise** add automatic earthquake detection and an event catalog.
+Every Grillo Cloud project has a [plan](/dashboard/plans). **Structural** records shaking at each sensor as triggers, with email alerts. **Network** streams continuously, with waveform download and a real-time feed. **Seismic** and **Enterprise** add automatic earthquake detection and an event catalog. **Landslide** is for Grillo Slide: movement, device health, and movement alerts.
 
-Grillo Cloud and Grillo Cloud for Slide are separate dashboards with separate sign-ins. In both, Grillo sets up your account and project for you.
+Grillo sets up your account and project for you. Grillo Slide devices are always in a Landslide project of their own, separate from any seismic sensors.
 
 ## When your sensors arrive
 
@@ -57,4 +57,4 @@ Grillo sets up your kit and links it to your account before it ships.
 1. Install **Grillo Field** on an Android phone from the link Grillo sends you, and sign in.
 2. [Fit the SIM and set the APN](/hardware/grillo-slide/sim-and-apn) on the base.
 3. [Install the devices](/hardware/grillo-slide/installation) and let the base survey its position.
-4. [Check the first readings](/slide-cloud/sites-and-devices) at slide.grillo.io.
+4. [Check the first readings](/dashboard/landslide/sensors) in Grillo Cloud.

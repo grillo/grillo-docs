@@ -24,7 +24,6 @@ Ces opérations sont effectuées par Grillo, pas dans le tableau de bord. Indiqu
 - Envoyer vos données sismiques à votre propre serveur, ou de nouveau à Grillo
 - Changer de [forfait](/fr/dashboard/plans) ou de contrat
 - Émettre ou révoquer une clé de la [Data API](/fr/dashboard/data/api)
-- Pour Slide : créer un identifiant de connexion, ou modifier ce qu'un compte peut faire
 
 ## À fournir pour un problème de capteur
 
@@ -51,7 +50,7 @@ Ces opérations sont effectuées par Grillo, pas dans le tableau de bord. Indiqu
 
 **Grillo Slide**
 
-- Le nom du site et du groupe de capteurs
+- Le nom du projet et du réseau
 - Si le problème concerne la base ou un rover
 - Pour la base : votre fournisseur de carte SIM et l'APN que vous avez défini
 - L'heure du dernier rapport sur le tableau de bord

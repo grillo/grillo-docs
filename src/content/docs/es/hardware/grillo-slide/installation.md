@@ -77,19 +77,19 @@ En un rover, lo normal es que la luz parpadee, se quede fija y luego se apague. 
 
 ## Comprobar antes de irse
 
-Abra [slide.grillo.io](https://slide.grillo.io) en su teléfono y revise el sitio:
+Abra [cloud.grillo.io](https://cloud.grillo.io) en su teléfono y revise la página **Sensors** de la red:
 
-- La base y todos los rovers aparecen y muestran **Reporting**.
-- La hora de la última muestra de cada rover corresponde al ciclo que acaba de ejecutarse.
+- La base y todos los rovers aparecen. La base muestra **uploaded** y cada rover **RTK fixed**.
+- El **Last report** de cada dispositivo corresponde al ciclo que acaba de ejecutarse.
 - Hay valores de batería y de señal.
 
-Consulte [Sitios y dispositivos](/es/slide-cloud/sites-and-devices) para saber qué significa cada valor.
+Consulte [Sensores y páginas de los dispositivos](/es/dashboard/landslide/sensors) para saber qué significa cada valor.
 
 La primera lectura válida de cada rover se convierte en su cero. El desplazamiento se mide a partir de ese punto.
 
 ## Si mueve algo más adelante
 
-- **La base o su antena se mueve:** el desplazamiento de todos los rovers cambia en la misma cantidad. Después, [restablezca la referencia de desplazamiento](/es/slide-cloud/sites-and-devices#restablecer-la-referencia-de-desplazamiento) del grupo de sensores.
+- **La base o su antena se mueve:** el desplazamiento de todos los rovers cambia en la misma cantidad. Después, [restablezca la línea base](/es/dashboard/landslide/sensors#restablecer-la-línea-base-de-un-rover) de cada rover.
 - **Mueve o vuelve a montar un rover:** restablezca la referencia de ese rover.
 - **Apaga y enciende la base o pulsa RESET:** vuelve a hacer un levantamiento. En el mismo punto, esto no cambia las lecturas.
-- **Mueve la base a un punto nuevo:** pulse **RESET** para hacer el levantamiento de la nueva posición y luego restablezca la referencia del grupo de sensores.
+- **Mueve la base a un punto nuevo:** pulse **RESET** para hacer el levantamiento de la nueva posición y luego restablezca la línea base de cada rover.

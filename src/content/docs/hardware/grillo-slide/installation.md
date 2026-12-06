@@ -77,19 +77,19 @@ On a rover, expect the light to blink, go solid, then go off. A light that is of
 
 ## Check before you leave
 
-Open [slide.grillo.io](https://slide.grillo.io) on your phone and check the site:
+Open [cloud.grillo.io](https://cloud.grillo.io) on your phone and check the network's **Sensors** page:
 
-- The base and every rover appear and show **Reporting**.
-- Each rover's last sample time is from the cycle that just ran.
+- The base and every rover appear. The base shows **uploaded** and each rover **RTK fixed**.
+- Each device's **Last report** is from the cycle that just ran.
 - Battery and signal values are present.
 
-See [Sites and Devices](/slide-cloud/sites-and-devices) for what each value means.
+See [Sensors and Device Pages](/dashboard/landslide/sensors) for what each value means.
 
 The first valid reading from each rover becomes its zero. Movement is reported from that point on.
 
 ## If you move something later
 
-- **The base or its antenna moves:** every rover's movement shifts by the same amount. [Reset the movement baseline](/slide-cloud/sites-and-devices#reset-the-movement-baseline) for the sensor group afterwards.
+- **The base or its antenna moves:** every rover's movement shifts by the same amount. Afterwards, [reset the baseline](/dashboard/landslide/sensors#reset-a-rovers-baseline) of every rover.
 - **You move or remount a rover:** reset that rover's baseline.
 - **You power-cycle the base or press **RESET**:** it surveys again. On the same spot, this does not change the readings.
-- **You move the base to a new spot:** press **RESET** to survey the new position, then reset the baseline for the sensor group.
+- **You move the base to a new spot:** press **RESET** to survey the new position, then reset the baseline of every rover.

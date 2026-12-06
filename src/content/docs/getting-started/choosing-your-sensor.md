@@ -13,7 +13,7 @@ title: Choosing your sensor
 | Data in the dashboard | Health, waveforms, and triggers or earthquake detection, by [plan](/dashboard/plans) | Health, waveforms, and earthquake detection, by [plan](/dashboard/plans) | Movement in mm, health, exports, raw GNSS files |
 | Firmware updates | By Grillo for now | Over the air from Grillo Cloud | Over the air |
 | Typical site | Field and remote stations | Buildings and sites with mains power and a network | Slopes and embankments |
-| Dashboard | [Grillo Cloud](/dashboard) | [Grillo Cloud](/dashboard) | [Grillo Cloud for Slide](/slide-cloud) |
+| Dashboard | [Grillo Cloud](/dashboard) | [Grillo Cloud](/dashboard) | [Grillo Cloud](/dashboard/landslide), Landslide plan |
 
 ## Grillo Pulse
 

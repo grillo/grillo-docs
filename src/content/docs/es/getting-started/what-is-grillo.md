@@ -12,7 +12,7 @@ Grillo desarrolla sensores conectados y software en la nube para monitorear sism
 
 ## Grillo Cloud
 
-[Grillo Cloud](/es/dashboard), disponible en [cloud.grillo.io](https://cloud.grillo.io), es la aplicación web para Pulse y One. Puede usarla para:
+[Grillo Cloud](/es/dashboard), disponible en [cloud.grillo.io](https://cloud.grillo.io), es la aplicación web para todos los sensores Grillo. Para Pulse y One, puede usarla para:
 
 - Vincular sensores por su identificador (Device ID) y ubicarlos en el mapa
 - Consultar el estado, la conectividad, la señal y el firmware de cada sensor en una tabla
@@ -29,13 +29,13 @@ El resto de las funciones de Grillo Cloud depende del [plan](/es/dashboard/plans
 
 El plan Enterprise añade una [API de datos](/es/dashboard/data/api) de solo lectura.
 
-## Grillo Cloud para Slide
+### Plan Landslide
 
-[Grillo Cloud para Slide](/es/slide-cloud), disponible en [slide.grillo.io](https://slide.grillo.io), muestra el movimiento, el estado y el nivel de batería de cada receptor móvil. Puede exportar los datos y los archivos GNSS sin procesar. El firmware de Slide se actualiza de forma remota.
+Los kits Grillo Slide están en el [plan Landslide](/es/dashboard/landslide), en el mismo Grillo Cloud. Muestra el movimiento, el estado y el nivel de batería de cada rover, envía por correo alertas de movimiento y de los dispositivos, y registra bajo pedido archivos GNSS brutos. El firmware de Slide se actualiza de forma remota.
 
 ## Aplicación Grillo Field
 
-**Grillo Field** es la aplicación móvil para configurar Grillo Slide por Bluetooth, incluido el APN de la base. Está disponible para Android. La versión para iPhone está en camino.
+**Grillo Field** es la aplicación móvil para configurar Grillo Slide por Bluetooth, incluido el APN de la base. Se inicia sesión con la cuenta de Grillo Cloud. Está disponible para Android. La versión para iPhone está en camino.
 
 ## Tu propio sistema sísmico
 

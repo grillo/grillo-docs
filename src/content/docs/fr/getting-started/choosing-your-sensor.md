@@ -13,7 +13,7 @@ title: Choisir votre capteur
 | Données dans le tableau de bord | État, formes d’onde et déclenchements ou détection des séismes, selon le [forfait](/fr/dashboard/plans) | État, formes d’onde et détection des séismes, selon le [forfait](/fr/dashboard/plans) | Déplacement en mm, état, exports, fichiers GNSS bruts |
 | Mises à jour du micrologiciel | Par Grillo pour l’instant | À distance depuis Grillo Cloud | À distance |
 | Site type | Stations de terrain et sites isolés | Bâtiments et sites raccordés au secteur et à un réseau | Pentes et talus |
-| Tableau de bord | [Grillo Cloud](/fr/dashboard) | [Grillo Cloud](/fr/dashboard) | [Grillo Cloud pour Slide](/fr/slide-cloud) |
+| Tableau de bord | [Grillo Cloud](/fr/dashboard) | [Grillo Cloud](/fr/dashboard) | [Grillo Cloud](/fr/dashboard/landslide), forfait Landslide |
 
 ## Grillo Pulse
 

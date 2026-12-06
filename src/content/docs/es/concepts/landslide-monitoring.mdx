@@ -26,7 +26,7 @@ El movimiento de cada rover es el cambio de su posición respecto de la base. Es
 - La base primero **levanta** su propia posición promediando el GNSS durante varios minutos. Consulte [Levantar la posición de la base](/es/hardware/grillo-slide/installation#hacer-el-levantamiento-de-la-base).
 - La primera lectura válida de cada rover es su **línea base**, su cero. Las lecturas posteriores se reportan como movimiento hacia el este, hacia el norte y hacia arriba respecto de esa línea base, en milímetros.
 
-Si un dispositivo se mueve a propósito, restablezca su línea base para que el traslado no cuente como movimiento del terreno. Consulte [Restablecer la línea base de movimiento](/es/slide-cloud/sites-and-devices#restablecer-la-referencia-de-desplazamiento).
+Si un dispositivo se mueve a propósito, restablezca su línea base para que el traslado no cuente como movimiento del terreno. Consulte [Restablecer la línea base de un rover](/es/dashboard/landslide/sensors#restablecer-la-línea-base-de-un-rover).
 
 ## Interpretar los resultados
 
@@ -51,11 +51,12 @@ Grillo Slide toma una lectura cada 6 horas. Esto se adapta a las laderas de movi
 
 ## Usar los datos de forma responsable
 
-Los datos de movimiento apoyan las decisiones; no las toman. Interprételos con un ingeniero geotécnico o un geólogo que conozca el sitio, y defina con ellos cualquier umbral de respuesta. Grillo Slide no envía actualmente alertas de movimiento.
+Los datos de movimiento apoyan las decisiones; no las toman. Interprételos con un ingeniero geotécnico o un geólogo que conozca el sitio, y defina con ellos cualquier umbral de respuesta. Grillo Cloud puede [enviar una alerta por correo](/es/dashboard/landslide/alerts) cuando un rover se mueve más rápido que un umbral que usted define; es una ayuda para el monitoreo, no un sistema de alerta para la seguridad de las personas.
 
 ## Guías relacionadas
 
 - [Grillo Slide](/es/hardware/grillo-slide)
 - [Instalar Grillo Slide en el sitio](/es/hardware/grillo-slide/installation)
-- [Sitios y dispositivos](/es/slide-cloud/sites-and-devices)
-- [Exportar datos](/es/slide-cloud/exports), incluidos los archivos GNSS brutos para su propio procesamiento
+- [Plan Landslide](/es/dashboard/landslide)
+- [Movimiento](/es/dashboard/landslide/movement)
+- [Datos brutos](/es/dashboard/landslide/raw-data), los archivos GNSS brutos para su propio procesamiento

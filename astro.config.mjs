@@ -4,7 +4,9 @@ import react from '@astrojs/react';
 import starlight from '@astrojs/starlight';
 import mermaid from 'astro-mermaid';
 import starlightLinksValidator from 'starlight-links-validator';
+import trailingSlashRedirects from './scripts/trailing-slash-redirects.mjs';
 
+const SITE = 'https://docs.grillo.io';
 const INTERCOM_APP_ID = 'hkgzlx5c';
 
 /** @param {string} slug */
@@ -15,7 +17,7 @@ const overview = (slug) => ({
 });
 
 export default defineConfig({
-  site: 'https://docs.grillo.io',
+  site: SITE,
   // Same URLs as the Docusaurus site: /hardware/grillo-pulse, served from hardware/grillo-pulse.html.
   // 'preserve' writes page.html files like 'file', but keeps links and canonical URLs extensionless.
   trailingSlash: 'never',
@@ -36,6 +38,8 @@ export default defineConfig({
     '/es/slide-cloud/firmware-and-api': '/es/dashboard/landslide',
   },
   integrations: [
+    // /page/ links (e.g. from newsletters) redirect to /page instead of a 404.
+    trailingSlashRedirects(SITE),
     // Must come before Starlight so it sees ```mermaid blocks first.
     mermaid({
       theme: 'base',

@@ -1,0 +1,488 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>Grillo</Source>
+  <Module>ObsPy 1.5.2</Module>
+  <ModuleURI>https://www.obspy.org</ModuleURI>
+  <Created>2026-12-19T00:21:13.461591Z</Created>
+  <Network code="XX">
+    <Station code="PULSE" startDate="2026-12-01T00:00:00.000000Z">
+      <Latitude unit="DEGREES">0.0</Latitude>
+      <Longitude unit="DEGREES">0.0</Longitude>
+      <Elevation unit="METERS">0.0</Elevation>
+      <Site>
+        <Name>Grillo Pulse v5</Name>
+      </Site>
+      <Channel code="EHZ" startDate="2026-12-01T00:00:00.000000Z" locationCode="00">
+        <Latitude unit="DEGREES">0.0</Latitude>
+        <Longitude unit="DEGREES">0.0</Longitude>
+        <Elevation unit="METERS">0.0</Elevation>
+        <Depth unit="METERS">0.0</Depth>
+        <Azimuth unit="DEGREES">0.0</Azimuth>
+        <Dip unit="DEGREES">-90.0</Dip>
+        <SampleRate>100.0</SampleRate>
+        <Sensor>
+          <Type>Geophone</Type>
+          <Description>4.5 Hz vertical geophone (nominal values)</Description>
+        </Sensor>
+        <DataLogger>
+          <Type>Grillo Pulse v5</Type>
+          <Description>32-bit digitizer, 100 sps</Description>
+        </DataLogger>
+        <Response>
+          <InstrumentSensitivity>
+            <Value>74503281000.44913</Value>
+            <Frequency>5.0</Frequency>
+            <InputUnits>
+              <Name>m/s</Name>
+            </InputUnits>
+            <OutputUnits>
+              <Name>counts</Name>
+            </OutputUnits>
+          </InstrumentSensitivity>
+          <Stage number="1">
+            <PolesZeros name="geophone">
+              <InputUnits>
+                <Name>m/s</Name>
+                <Description>ground velocity</Description>
+              </InputUnits>
+              <OutputUnits>
+                <Name>V</Name>
+                <Description>volts at the geophone output</Description>
+              </OutputUnits>
+              <PzTransferFunctionType>LAPLACE (RADIANS/SECOND)</PzTransferFunctionType>
+              <NormalizationFactor>1.2821433353476717</NormalizationFactor>
+              <NormalizationFrequency unit="HERTZ">5.0</NormalizationFrequency>
+              <Zero number="0">
+                <Real>0.0</Real>
+                <Imaginary>0.0</Imaginary>
+              </Zero>
+              <Zero number="1">
+                <Real>0.0</Real>
+                <Imaginary>0.0</Imaginary>
+              </Zero>
+              <Zero number="2">
+                <Real>-3.5</Real>
+                <Imaginary>-3.570714214271425</Imaginary>
+              </Zero>
+              <Zero number="3">
+                <Real>-3.5</Real>
+                <Imaginary>3.570714214271425</Imaginary>
+              </Zero>
+              <Zero number="4">
+                <Real>-3.5843159025355718</Real>
+                <Imaginary>-3.581917673220075</Imaginary>
+              </Zero>
+              <Zero number="5">
+                <Real>-3.5843159025355718</Real>
+                <Imaginary>3.581917673220075</Imaginary>
+              </Zero>
+              <Pole number="0">
+                <Real>-3.4784383611378944</Real>
+                <Imaginary>-3.6302758714177243</Imaginary>
+              </Pole>
+              <Pole number="1">
+                <Real>-3.4784383611378944</Real>
+                <Imaginary>3.6302758714177243</Imaginary>
+              </Pole>
+              <Pole number="2">
+                <Real>-3.5758239461218255</Real>
+                <Imaginary>-3.599556587472391</Imaginary>
+              </Pole>
+              <Pole number="3">
+                <Real>-3.5758239461218255</Real>
+                <Imaginary>3.599556587472391</Imaginary>
+              </Pole>
+              <Pole number="4">
+                <Real>-19.85992123847672</Real>
+                <Imaginary>-19.403959842949007</Imaginary>
+              </Pole>
+              <Pole number="5">
+                <Real>-19.85992123847672</Real>
+                <Imaginary>19.403959842949007</Imaginary>
+              </Pole>
+            </PolesZeros>
+            <StageGain>
+              <Value>21.78952613751598</Value>
+              <Frequency>5.0</Frequency>
+            </StageGain>
+          </Stage>
+          <Stage number="2">
+            <PolesZeros name="input">
+              <InputUnits>
+                <Name>V</Name>
+                <Description>volts</Description>
+              </InputUnits>
+              <OutputUnits>
+                <Name>V</Name>
+                <Description>volts at the digitizer input</Description>
+              </OutputUnits>
+              <PzTransferFunctionType>LAPLACE (RADIANS/SECOND)</PzTransferFunctionType>
+              <NormalizationFactor>1.0</NormalizationFactor>
+              <NormalizationFrequency unit="HERTZ">5.0</NormalizationFrequency>
+            </PolesZeros>
+            <StageGain>
+              <Value>1.0</Value>
+              <Frequency>5.0</Frequency>
+            </StageGain>
+          </Stage>
+          <Stage number="3">
+            <Coefficients name="digitizer">
+              <InputUnits>
+                <Name>V</Name>
+              </InputUnits>
+              <OutputUnits>
+                <Name>counts</Name>
+              </OutputUnits>
+              <CfTransferFunctionType>DIGITAL</CfTransferFunctionType>
+              <Numerator>1.0</Numerator>
+            </Coefficients>
+            <Decimation>
+              <InputSampleRate unit="HERTZ">28800.0</InputSampleRate>
+              <Factor>1</Factor>
+              <Offset>0</Offset>
+              <Delay>0.0</Delay>
+              <Correction>0.0</Correction>
+            </Decimation>
+            <StageGain>
+              <Value>3435973836.8</Value>
+              <Frequency>5.0</Frequency>
+            </StageGain>
+          </Stage>
+          <Stage number="4">
+            <FIR name="digitizer_filter">
+              <InputUnits>
+                <Name>counts</Name>
+              </InputUnits>
+              <OutputUnits>
+                <Name>counts</Name>
+              </OutputUnits>
+              <Symmetry>NONE</Symmetry>
+              <NumeratorCoefficient>3.7210886297820455e-08</NumeratorCoefficient>
+              <NumeratorCoefficient>1.4884354519128182e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>3.7210886297820454e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>7.442177259564091e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>1.302381020423716e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>2.0838096326779453e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>3.125714449016918e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>4.465306355738455e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>6.139796239140375e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>8.1863949855205e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>1.064231348117665e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>1.3544762612406646e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>1.6930953265508307e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>2.0838096326779455e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>2.530340268251791e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>3.036408321902149e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>3.605734882258802e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>4.242041037951532e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>4.9490478776101205e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>5.73047648986435e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>6.590047963344002e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>7.53148338667886e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>8.558503848498705e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>9.674830437433318e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00010884184242112483</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00012190286351165981</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00013596857853223594</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00015107619836915104</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00016726293390870295</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00018456599603718945</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0002030225956409084</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00022266994360615759</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00024354525081923486</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00026568572816643805</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0002891285865340649</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00031391103680841336</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00034007028987578114</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00036764355662246607</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00039666804793476605</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0004271809746989788</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00045921954780140224</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0004928209781283341</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0005280224765660723</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0005648612540009145</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0006033745213191587</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0006435994894071025</NumeratorCoefficient>
+              <NumeratorCoefficient>0.000685573369151044</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0007293333714372809</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0007749167071521109</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0008223605871818321</NumeratorCoefficient>
+              <NumeratorCoefficient>0.000871702222412742</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0009229788237311385</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0009762276020233196</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001031485768175583</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0010887905330742265</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001148179107605548</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0012096887026558452</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001273356529111416</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001339219797858558</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0014073157197835697</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0014776815057727481</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0015503543667123915</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0016253715134887975</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001702770156988264</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001782587508097089</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00186486077770157</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001949627176688005</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002036923915942692</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002126788206351928</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002219257258802012</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002314368284179241</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0024121584933699133</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002512516253715135</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002615329932556013</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0027204878972336534</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0028278785150891634</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0029373901534636487</NumeratorCoefficient>
+              <NumeratorCoefficient>0.003048911179698217</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0031623299611339734</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0032775348651120258</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0033944142589734795</NumeratorCoefficient>
+              <NumeratorCoefficient>0.003512856510059442</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0036327499857110195</NumeratorCoefficient>
+              <NumeratorCoefficient>0.003753983053269319</NumeratorCoefficient>
+              <NumeratorCoefficient>0.003876444080075446</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004000021433470507</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00412460348079561</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004250078589391861</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004376335126600366</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0045032614597622315</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004630745956218564</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004758676983310471</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004886942908379058</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005015432098765432</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0051440329218107</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005272633744855967</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005401122935242341</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005529388860310928</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005657319887402835</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005784804383859168</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005911730717021033</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006037987254229538</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006163462362825789</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006288044410150892</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006411621763545953</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006534082790352081</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006655315857910379</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006775209333561957</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006893651584647919</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007010530978509373</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007125735882487425</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007239154663923182</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0073506756901577505</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007460187328532236</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007567577946387746</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007672735911065386</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007775549589906264</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007875907350251486</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007973697559442158</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008068808584819388</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00816112879372428</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008250546553497943</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00833695023148148</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008420228195016003</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008500268811442616</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008576960448102423</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008650191472336534</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008719850251486054</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00878582515289209</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008848004543895747</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008906276791838134</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008960530264060356</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00901065332790352</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009056534350708733</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009098061699817101</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00913512374256973</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009167608846307728</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0091954053783722</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009218401706104253</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009236486196844994</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009249547217935528</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009257473136716965</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009260152320530407</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009257473136716965</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009249547217935528</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009236486196844994</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009218401706104253</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0091954053783722</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009167608846307728</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00913512374256973</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009098061699817101</NumeratorCoefficient>
+              <NumeratorCoefficient>0.009056534350708733</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00901065332790352</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008960530264060356</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008906276791838134</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008848004543895747</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00878582515289209</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008719850251486054</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008650191472336534</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008576960448102423</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008500268811442616</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008420228195016003</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00833695023148148</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008250546553497943</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00816112879372428</NumeratorCoefficient>
+              <NumeratorCoefficient>0.008068808584819388</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007973697559442158</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007875907350251486</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007775549589906264</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007672735911065386</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007567577946387746</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007460187328532236</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0073506756901577505</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007239154663923182</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007125735882487425</NumeratorCoefficient>
+              <NumeratorCoefficient>0.007010530978509373</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006893651584647919</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006775209333561957</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006655315857910379</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006534082790352081</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006411621763545953</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006288044410150892</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006163462362825789</NumeratorCoefficient>
+              <NumeratorCoefficient>0.006037987254229538</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005911730717021033</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005784804383859168</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005657319887402835</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005529388860310928</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005401122935242341</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005272633744855967</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0051440329218107</NumeratorCoefficient>
+              <NumeratorCoefficient>0.005015432098765432</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004886942908379058</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004758676983310471</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004630745956218564</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0045032614597622315</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004376335126600366</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004250078589391861</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00412460348079561</NumeratorCoefficient>
+              <NumeratorCoefficient>0.004000021433470507</NumeratorCoefficient>
+              <NumeratorCoefficient>0.003876444080075446</NumeratorCoefficient>
+              <NumeratorCoefficient>0.003753983053269319</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0036327499857110195</NumeratorCoefficient>
+              <NumeratorCoefficient>0.003512856510059442</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0033944142589734795</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0032775348651120258</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0031623299611339734</NumeratorCoefficient>
+              <NumeratorCoefficient>0.003048911179698217</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0029373901534636487</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0028278785150891634</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0027204878972336534</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002615329932556013</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002512516253715135</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0024121584933699133</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002314368284179241</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002219257258802012</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002126788206351928</NumeratorCoefficient>
+              <NumeratorCoefficient>0.002036923915942692</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001949627176688005</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00186486077770157</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001782587508097089</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001702770156988264</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0016253715134887975</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0015503543667123915</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0014776815057727481</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0014073157197835697</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001339219797858558</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001273356529111416</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0012096887026558452</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001148179107605548</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0010887905330742265</NumeratorCoefficient>
+              <NumeratorCoefficient>0.001031485768175583</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0009762276020233196</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0009229788237311385</NumeratorCoefficient>
+              <NumeratorCoefficient>0.000871702222412742</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0008223605871818321</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0007749167071521109</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0007293333714372809</NumeratorCoefficient>
+              <NumeratorCoefficient>0.000685573369151044</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0006435994894071025</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0006033745213191587</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0005648612540009145</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0005280224765660723</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0004928209781283341</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00045921954780140224</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0004271809746989788</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00039666804793476605</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00036764355662246607</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00034007028987578114</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00031391103680841336</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0002891285865340649</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00026568572816643805</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00024354525081923486</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00022266994360615759</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0002030225956409084</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00018456599603718945</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00016726293390870295</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00015107619836915104</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00013596857853223594</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00012190286351165981</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00010884184242112483</NumeratorCoefficient>
+              <NumeratorCoefficient>9.674830437433318e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>8.558503848498705e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>7.53148338667886e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>6.590047963344002e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>5.73047648986435e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>4.9490478776101205e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>4.242041037951532e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>3.605734882258802e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>3.036408321902149e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>2.530340268251791e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>2.0838096326779455e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>1.6930953265508307e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>1.3544762612406646e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>1.064231348117665e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>8.1863949855205e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>6.139796239140375e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>4.465306355738455e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>3.125714449016918e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>2.0838096326779453e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>1.302381020423716e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>7.442177259564091e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>3.7210886297820454e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>1.4884354519128182e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>3.7210886297820455e-08</NumeratorCoefficient>
+            </FIR>
+            <Decimation>
+              <InputSampleRate unit="HERTZ">28800.0</InputSampleRate>
+              <Factor>72</Factor>
+              <Offset>0</Offset>
+              <Delay>0.004930555555555555</Delay>
+              <Correction>0.0</Correction>
+            </Decimation>
+            <StageGain>
+              <Value>1.0</Value>
+              <Frequency>5.0</Frequency>
+            </StageGain>
+          </Stage>
+          <Stage number="5">
+            <FIR name="average_4">
+              <InputUnits>
+                <Name>counts</Name>
+              </InputUnits>
+              <OutputUnits>
+                <Name>counts</Name>
+              </OutputUnits>
+              <Symmetry>NONE</Symmetry>
+              <NumeratorCoefficient>0.25</NumeratorCoefficient>
+              <NumeratorCoefficient>0.25</NumeratorCoefficient>
+              <NumeratorCoefficient>0.25</NumeratorCoefficient>
+              <NumeratorCoefficient>0.25</NumeratorCoefficient>
+            </FIR>
+            <Decimation>
+              <InputSampleRate unit="HERTZ">400.0</InputSampleRate>
+              <Factor>4</Factor>
+              <Offset>0</Offset>
+              <Delay>0.00375</Delay>
+              <Correction>0.0</Correction>
+            </Decimation>
+            <StageGain>
+              <Value>1.0</Value>
+              <Frequency>5.0</Frequency>
+            </StageGain>
+          </Stage>
+        </Response>
+      </Channel>
+    </Station>
+  </Network>
+</FDSNStationXML>

@@ -106,6 +106,7 @@ export default defineConfig({
             'hardware/grillo-pulse/sim-card-setup',
             'hardware/grillo-pulse/physical-installation',
             'hardware/grillo-pulse/troubleshooting',
+            'hardware/grillo-pulse/instrument-response',
           ],
         },
         {

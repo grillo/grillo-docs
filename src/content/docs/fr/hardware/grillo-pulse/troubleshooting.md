@@ -8,7 +8,7 @@ Commencez par le voyant d'état côté connecteurs, puis Grillo Cloud. N'ouvrez 
 
 ## Voyant d'état
 
-Grillo Pulse possède un voyant d'état côté connecteurs, à côté de la prise GPS. Il indique l'état du capteur par sa couleur :
+Grillo Pulse possède un voyant d'état côté connecteurs, à côté de la prise GNSS. Il indique l'état du capteur par sa couleur :
 
 | Voyant | Signification |
 |---|---|

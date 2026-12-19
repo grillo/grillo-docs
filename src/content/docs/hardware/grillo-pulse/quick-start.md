@@ -11,7 +11,7 @@ Power the sensor only from 9–16 V DC (12 V nominal), through its M12 power con
 ```mermaid
 flowchart TD
   A[1. Inspect and record] --> B[2. Claim it in Grillo Cloud] --> D{3. Connect it}
-  D -->|Pulse Cellular| E[Fit the GPS antenna]
+  D -->|Pulse Cellular| E[Fit the GNSS antenna]
   D -->|Pulse Ethernet| F[Connect the Ethernet cable]
   E --> G[4. Power on from 9–16 V DC]
   F --> G
@@ -42,7 +42,7 @@ The sensor appears in the list as **not seen**. That is expected until it is pow
 
 **Pulse Cellular**
 
-- [ ] Screw the GPS puck antenna onto the SMA socket marked `gps`. The cellular antenna is built in.
+- [ ] Screw the GNSS puck antenna onto the SMA socket marked `gps`. The cellular antenna is built in.
 - [ ] Check that you have mobile coverage where you are testing.
 
 If Grillo supplied the SIM, it is already set up; there is nothing to configure.
@@ -50,7 +50,7 @@ If Grillo supplied the SIM, it is already set up; there is nothing to configure.
 **Pulse Ethernet**
 
 - [ ] Connect the M12-to-Ethernet cable to the M12 Ethernet connector, and the other end to a port that gives out addresses automatically (DHCP).
-- [ ] To use GPS timing, screw the GPS puck antenna onto the SMA GPS connector.
+- [ ] To use GNSS timing, screw the GNSS puck antenna onto the SMA GNSS connector.
 - [ ] Make sure the network allows outbound UDP on ports 5683 and 5684.
 
 ## 4. Power on
@@ -60,7 +60,7 @@ Connect the M12-to-DC power cable to the M12 power connector, then connect it to
 - Pulse Ethernet usually comes online within a minute.
 - Pulse Cellular can take up to 5 minutes the first time, while it registers on the mobile network and sets its clock.
 
-Watch the status light on the connector end, next to the GPS socket: see [Status light](/hardware/grillo-pulse/troubleshooting#status-light). Then confirm in Grillo Cloud.
+Watch the status light on the connector end, next to the GNSS socket: see [Status light](/hardware/grillo-pulse/troubleshooting#status-light). Then confirm in Grillo Cloud.
 
 ## 5. Check Grillo Cloud
 

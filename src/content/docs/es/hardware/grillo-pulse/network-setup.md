@@ -10,7 +10,7 @@ Cada Pulse usa una sola conexión, determinada por su versión. Consulte su pedi
 
 Pulse Cellular se conecta por LTE. Si su pedido incluye una SIM de Grillo, Grillo la instala y la configura, y usted no necesita introducir ningún APN ni ningún otro ajuste.
 
-1. Enrosque la antena GPS tipo disco en la toma SMA marcada `gps`. La antena celular está integrada, así que no hay nada más que montar.
+1. Enrosque la antena GNSS tipo disco en la toma SMA marcada `gps`. La antena celular está integrada, así que no hay nada más que montar.
 2. Compruebe que hay cobertura móvil en el punto de instalación.
 3. Conecte 12 V CC al conector de alimentación M12, con el cable de alimentación M12 a CC.
 
@@ -21,8 +21,8 @@ La primera conexión puede tardar hasta 5 minutos. Consulte [Celular y SIM](/es/
 Pulse Ethernet se conecta a una red cableada 10/100.
 
 1. Conecte el cable M12 a Ethernet al conector Ethernet M12 y apriételo por completo. Conecte el otro extremo a su red.
-2. Para usar la sincronización GPS, enrosque la antena GPS tipo disco en el conector GPS SMA.
-3. Conecte 12 V CC al conector de alimentación M12, con el cable de alimentación M12 a CC.
+2. Para usar la sincronización GNSS, enrosque la antena GNSS tipo disco en el conector GNSS SMA.
+3. Conecte 12 V CC al conector de alimentación M12, con el cable de alimentación M12 a CC. Si su Pulse Ethernet tiene la opción PoE, puede alimentarlo en su lugar por el cable de red, desde un switch o un inyector PoE.
 
 La red debe:
 

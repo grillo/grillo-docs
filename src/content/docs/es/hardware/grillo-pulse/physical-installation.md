@@ -15,7 +15,7 @@ Prefiera una ubicación que esté:
 - Lejos de maquinaria, bombas, equipos de climatización, puertas, carreteras y zonas de paso
 - Protegida de inundaciones, agua estancada, golpes, manipulaciones y tensiones en los cables
 - Accesible para el mantenimiento
-- Adecuada para la conexión: cobertura móvil para Pulse Cellular (su antena está dentro de la carcasa, así que no dentro de una caja metálica), o un cable de red para Pulse Ethernet, y una vista despejada del cielo para la antena GPS
+- Adecuada para la conexión: cobertura móvil para Pulse Cellular (su antena está dentro de la carcasa, así que no dentro de una caja metálica), o un cable de red para Pulse Ethernet, y una vista despejada del cielo para la antena GNSS
 
 Anote las fuentes de ruido ambiental inevitables.
 
@@ -43,7 +43,7 @@ Atornille la placa base de acero plana sobre una superficie horizontal, con la c
 
 ## Alimentación y estanqueidad
 
-- Alimente el sensor con 9–16 V CC (12 V nominales) a través de su conector de alimentación M12.
+- Alimente el sensor con 9–16 V CC (12 V nominales) a través de su conector de alimentación M12 o, en Pulse Ethernet con la opción PoE, por su cable Ethernet.
 - No abra ni modifique el sensor, salvo que el soporte de Grillo se lo pida.
 - Asegúrese de que todos los conectores M12 y SMA estén completamente apretados.
 - Coloque un tapón en cada toma que no use, y compruebe el alivio de tensión antes de dar alimentación.

@@ -36,7 +36,7 @@ El sensor ajusta su reloj a partir de la red una vez conectado. En celular, la p
 
 ## Si no se conecta
 
-- Compruebe que la antena GPS está enroscada en la toma SMA marcada `gps`, y que el sensor no está dentro de una caja o un armario metálico.
+- Compruebe que la antena GNSS está enroscada en la toma SMA marcada `gps`, y que el sensor no está dentro de una caja o un armario metálico.
 - Compruebe la cobertura en el sitio, o pruebe en un lugar con mejor señal.
 - Desconecte la alimentación de 12 V CC, espere 30 segundos y vuelva a conectarla.
 - Espere 5 minutos y luego compruebe Grillo Cloud.

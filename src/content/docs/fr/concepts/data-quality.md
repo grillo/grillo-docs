@@ -95,7 +95,7 @@ Comparez les heures d'arrivée entre les stations et examinez la télémétrie d
 
 - **Santé et disponibilité :** Grillo Cloud affiche pour chaque capteur son état en ligne, son dernier rapport, son signal, son alimentation et un [historique de connectivité](/fr/dashboard/sensors/sensor-details#connectivité) des interruptions et des redémarrages. Utilisez-le pour distinguer « le capteur s'est arrêté » de « le chemin des données s'est arrêté ».
 - **Formes d'onde :** Grillo Cloud affiche une forme d'onde et un spectrogramme en direct, ainsi que les formes d'onde enregistrées avec leurs lacunes signalées. Vous pouvez [télécharger les échantillons](/fr/dashboard/data/waveforms) pour vos propres analyses.
-- **Horodatage :** Grillo Pulse règle son horloge par GPS ou par l'heure réseau (NTP), et Grillo One par l'heure réseau (NTP). Les données enregistrées dans les premières minutes après la mise sous tension, avant que l'horloge soit réglée, peuvent être mal horodatées.
+- **Horodatage :** Grillo Pulse règle son horloge par GNSS ou par l'heure réseau (NTP), et Grillo One par l'heure réseau (NTP). Les données enregistrées dans les premières minutes après la mise sous tension, avant que l'horloge soit réglée, peuvent être mal horodatées.
 - **Valeurs :** les formes d'onde dans Grillo Cloud sont des counts bruts, pas un mouvement du sol étalonné. Convertissez-les avec la réponse de l'instrument avant de comparer des amplitudes entre types de capteurs.
 
 Pour des spectres étalonnés, des statistiques de complétude et une analyse détaillée de la qualité, utilisez votre propre logiciel sismologique sur les données téléchargées, ou [envoyez les données à votre propre serveur](/fr/dashboard/data/data-server).

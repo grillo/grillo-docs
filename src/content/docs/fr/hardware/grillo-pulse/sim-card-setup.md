@@ -36,7 +36,7 @@ Le capteur règle son horloge à partir du réseau une fois connecté. En cellul
 
 ## S'il ne se connecte pas
 
-- Vérifiez que l'antenne GPS est vissée sur la prise SMA marquée `gps`, et que le capteur n'est pas dans un coffret ou une armoire métallique.
+- Vérifiez que l'antenne GNSS est vissée sur la prise SMA marquée `gps`, et que le capteur n'est pas dans un coffret ou une armoire métallique.
 - Vérifiez la couverture sur le site, ou essayez à un endroit où le signal est plus fort.
 - Débranchez l'alimentation 12 V CC, attendez 30 secondes et rebranchez-la.
 - Patientez 5 minutes, puis vérifiez Grillo Cloud.

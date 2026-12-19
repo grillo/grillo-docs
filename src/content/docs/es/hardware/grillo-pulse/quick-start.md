@@ -11,7 +11,7 @@ Alimente el sensor solo con 9–16 V CC (12 V nominales), a través de su conect
 ```mermaid
 flowchart TD
   A[1. Inspeccionar y anotar] --> B[2. Vincularlo a Grillo Cloud] --> D{3. Conectarlo}
-  D -->|Pulse Cellular| E[Montar la antena GPS]
+  D -->|Pulse Cellular| E[Montar la antena GNSS]
   D -->|Pulse Ethernet| F[Conectar el cable Ethernet]
   E --> G[4. Encender con 9–16 V CC]
   F --> G
@@ -42,7 +42,7 @@ El sensor aparece en la lista como **not seen**. Es lo esperado hasta que esté 
 
 **Pulse Cellular**
 
-- [ ] Enrosque la antena GPS tipo disco en la toma SMA marcada `gps`. La antena celular está integrada.
+- [ ] Enrosque la antena GNSS tipo disco en la toma SMA marcada `gps`. La antena celular está integrada.
 - [ ] Compruebe que tiene cobertura móvil en el lugar de la prueba.
 
 Si Grillo suministró la SIM, ya está configurada; no hay nada que ajustar.
@@ -50,7 +50,7 @@ Si Grillo suministró la SIM, ya está configurada; no hay nada que ajustar.
 **Pulse Ethernet**
 
 - [ ] Conecte el cable M12 a Ethernet al conector Ethernet M12, y el otro extremo a un puerto que asigne direcciones automáticamente (DHCP).
-- [ ] Para usar la sincronización GPS, enrosque la antena GPS tipo disco en el conector GPS SMA.
+- [ ] Para usar la sincronización GNSS, enrosque la antena GNSS tipo disco en el conector GNSS SMA.
 - [ ] Asegúrese de que la red permite UDP saliente en los puertos 5683 y 5684.
 
 ## 4. Encender
@@ -60,7 +60,7 @@ Conecte el cable de alimentación M12 a CC al conector de alimentación M12 y lu
 - Pulse Ethernet suele estar en línea en menos de un minuto.
 - Pulse Cellular puede tardar hasta 5 minutos la primera vez, mientras se registra en la red móvil y ajusta su reloj.
 
-Observe la luz de estado en el extremo de los conectores, junto a la toma GPS: consulte [Luz de estado](/es/hardware/grillo-pulse/troubleshooting#luz-de-estado). Luego confírmelo en Grillo Cloud.
+Observe la luz de estado en el extremo de los conectores, junto a la toma GNSS: consulte [Luz de estado](/es/hardware/grillo-pulse/troubleshooting#luz-de-estado). Luego confírmelo en Grillo Cloud.
 
 ## 5. Comprobar Grillo Cloud
 

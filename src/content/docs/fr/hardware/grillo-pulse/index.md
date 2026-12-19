@@ -4,23 +4,24 @@ title: Grillo Pulse
 
 Grillo Pulse est un capteur sismique qui réunit deux capteurs dans un même boîtier : un géophone pour les petits séismes lointains et un accéléromètre pour les fortes secousses. Il transmet ses données en temps réel par réseau cellulaire ou Ethernet.
 
-:::caution[Alimentez-le uniquement en 12 V CC]
-Grillo Pulse fonctionne entre 9 et 16 V CC (12 V nominal) via son connecteur d'alimentation M12. Ses ports USB ne transportent que des données et ne peuvent pas alimenter le capteur. N'utilisez pas les ports USB, sauf si le support Grillo vous le demande.
+:::caution[Alimentez-le en 12 V CC, pas par USB]
+Grillo Pulse fonctionne entre 9 et 16 V CC (12 V nominal) via son connecteur d'alimentation M12, ou, sur Pulse Ethernet avec l'option PoE, par son câble Ethernet. Ses ports USB ne transportent que des données et ne peuvent pas alimenter le capteur. N'utilisez pas les ports USB, sauf si le support Grillo vous le demande.
 :::
 
 ## En bref
 
 | | |
 |---|---|
-| Géophone | 4,5 Hz vertical, convertisseur 32 bits. Canal `EHZ`. |
-| Accéléromètre | MEMS triaxial. Canaux `HNZ`, `HNN`, `HNE` à 125 échantillons par seconde. |
-| Connectivité | **Pulse Cellular :** LTE Cat-1. **Pulse Ethernet :** Ethernet filaire 10/100 via un connecteur M12. |
-| Alimentation | 9–16 V CC (12 V nominal), via le connecteur d'alimentation M12 à 4 broches. Pas de panneau solaire ni de batterie intégrés. |
-| Connecteurs | Alimentation M12 et antenne GPS SMA sur les deux versions, plus Ethernet M12 sur Pulse Ethernet. Pulse Cellular possède une antenne cellulaire intégrée. Voir [Contenu de la boîte](/fr/hardware/grillo-pulse/whats-in-the-box). |
-| Synchronisation | GPS, ou heure réseau (NTP) |
-| Boîtier | Coque en plastique IP68 sur une plaque de base en acier, 194 × 97 mm, 54,5 mm de haut. |
+| Géophone | 4,5 Hz vertical, convertisseur 32 bits, 100 échantillons par seconde. Réponse plate de 0,7 à 43 Hz après correction. Canal `EHZ`. |
+| Accéléromètre | MEMS triaxial, ±2, ±4 ou ±8 g, réglable à distance. Canaux `HNZ`, `HNN`, `HNE` à 125 échantillons par seconde. |
+| Connectivité | **Pulse Cellular :** LTE Cat 1, avec repli en 2G. **Pulse Ethernet :** Ethernet filaire 10/100 via un connecteur M12. |
+| Alimentation | 9–16 V CC (12 V nominal), via le connecteur d'alimentation M12 à 4 broches. Pas de panneau solaire ni de batterie intégrés. Pulse Ethernet peut aussi être alimenté par son câble Ethernet (PoE), en option. |
+| Connecteurs | Alimentation M12 et antenne GNSS SMA sur les deux versions, plus Ethernet M12 sur Pulse Ethernet. Pulse Cellular possède une antenne cellulaire intégrée. Voir [Contenu de la boîte](/fr/hardware/grillo-pulse/whats-in-the-box). |
+| Synchronisation | GNSS, ou heure réseau (NTP) |
+| Boîtier | Coque en plastique IP67 sur une plaque de base en acier, 194 × 103 mm, 52,5 mm de haut. |
 | Voyant d'état | Côté connecteurs. Voir [Voyant d'état](/fr/hardware/grillo-pulse/troubleshooting#voyant-détat). |
 | Géré dans | [Grillo Cloud](/fr/dashboard) |
+| Fiche technique | [Fiche technique de Grillo Pulse (PDF, en anglais)](https://grillo.io/assets/datasheets/grillo-pulse-datasheet.pdf) : seuil de détection, bruit propre, niveau d'écrêtage et dynamique |
 
 ## Deux versions
 
@@ -48,7 +49,7 @@ Dans Grillo Cloud :
 
 ## Alimentation autonome
 
-Pulse dispose d'une seule entrée d'alimentation : 12 V CC, sur son connecteur d'alimentation M12. Il n'a ni panneau solaire ni batterie intégrés. Pour un site sans alimentation secteur, branchez un kit solaire, c'est-à-dire un panneau solaire et une batterie qui fournissent du 12 V CC. Grillo en propose deux :
+Pulse est alimenté en 12 V CC sur son connecteur d'alimentation M12. Il n'a ni panneau solaire ni batterie intégrés. Pour un site sans alimentation secteur, branchez un kit solaire, c'est-à-dire un panneau solaire et une batterie qui fournissent du 12 V CC. Grillo en propose deux :
 
 - **Pour l'enregistrement continu**, lorsque le capteur enregistre et transmet des données en permanence.
 - **Pour l'enregistrement sur déclenchement**, lorsque le capteur enregistre sur déclenchement, par exemple pour la surveillance de l'état des structures.

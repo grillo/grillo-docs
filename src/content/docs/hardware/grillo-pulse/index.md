@@ -4,23 +4,24 @@ title: Grillo Pulse
 
 Grillo Pulse is a seismic sensor with two sensors in one enclosure: a geophone for small, distant earthquakes and an accelerometer for strong shaking. It sends its data in real time over cellular or Ethernet.
 
-:::caution[Power it only from 12 V DC]
-Grillo Pulse runs from 9–16 V DC (12 V nominal) through its M12 power connector. Its USB ports carry data only and cannot power the sensor. Leave the USB ports alone unless Grillo Support asks you to use them.
+:::caution[Power it from 12 V DC, not USB]
+Grillo Pulse runs from 9–16 V DC (12 V nominal) through its M12 power connector, or, on Pulse Ethernet with the PoE option, from its Ethernet cable. Its USB ports carry data only and cannot power the sensor. Leave the USB ports alone unless Grillo Support asks you to use them.
 :::
 
 ## At a glance
 
 | | |
 |---|---|
-| Geophone | 4.5 Hz vertical, 32-bit converter. Channel `EHZ`. |
-| Accelerometer | Three-axis MEMS. Channels `HNZ`, `HNN`, `HNE` at 125 samples per second. |
-| Connectivity | **Pulse Cellular:** LTE Cat-1. **Pulse Ethernet:** 10/100 wired Ethernet through an M12 connector. |
-| Power | 9–16 V DC (12 V nominal), through the M12 4-pin power connector. No built-in solar or battery. |
-| Connectors | M12 power and SMA GPS antenna on both variants, plus M12 Ethernet on Pulse Ethernet. Pulse Cellular has a built-in cellular antenna. See [What's in the Box](/hardware/grillo-pulse/whats-in-the-box). |
-| Timing | GPS, or network time (NTP) |
-| Enclosure | IP68 plastic shell on a steel base plate, 194 × 97 mm, 54.5 mm tall. |
+| Geophone | 4.5 Hz vertical, 32-bit converter, 100 samples per second. Flat from 0.7 to 43 Hz after response correction. Channel `EHZ`. |
+| Accelerometer | Three-axis MEMS, ±2, ±4 or ±8 g, set remotely. Channels `HNZ`, `HNN`, `HNE` at 125 samples per second. |
+| Connectivity | **Pulse Cellular:** LTE Cat 1, with 2G fallback. **Pulse Ethernet:** 10/100 wired Ethernet through an M12 connector. |
+| Power | 9–16 V DC (12 V nominal), through the M12 4-pin power connector. No built-in solar or battery. Pulse Ethernet can also be powered over its Ethernet cable (PoE), an optional extra. |
+| Connectors | M12 power and SMA GNSS antenna on both variants, plus M12 Ethernet on Pulse Ethernet. Pulse Cellular has a built-in cellular antenna. See [What's in the Box](/hardware/grillo-pulse/whats-in-the-box). |
+| Timing | GNSS, or network time (NTP) |
+| Enclosure | IP67 plastic shell on a steel base plate, 194 × 103 mm, 52.5 mm tall. |
 | Status light | On the connector end. See [Status light](/hardware/grillo-pulse/troubleshooting#status-light). |
 | Managed in | [Grillo Cloud](/dashboard) |
+| Datasheet | [Grillo Pulse datasheet (PDF)](https://grillo.io/assets/datasheets/grillo-pulse-datasheet.pdf): detection threshold, self-noise, clip level and dynamic range |
 
 ## Two variants
 
@@ -48,7 +49,7 @@ In Grillo Cloud:
 
 ## Off-grid power
 
-Pulse has one power input: 12 V DC, on its M12 power connector. It has no built-in solar or battery. For a site without mains power, plug in a solar kit, which is a solar panel and battery that supply 12 V DC. Grillo offers two:
+Pulse takes 12 V DC on its M12 power connector. It has no built-in solar or battery. For a site without mains power, plug in a solar kit, which is a solar panel and battery that supply 12 V DC. Grillo offers two:
 
 - **For continuous recording**, where the sensor records and sends data all the time.
 - **For triggered recording**, where the sensor records on trigger, for example structural health monitoring.

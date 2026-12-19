@@ -8,16 +8,16 @@ A Grillo Pulse ships as the sensor in its enclosure. Cables, antennas, and solar
 
 ## The sensor
 
-Every Pulse box contains the sensor: an IP68 plastic shell screwed to a black steel base plate. The geophone, the accelerometer and, on Pulse Cellular, the cellular antenna are all inside, connected and ready. You do not need to open it.
+Every Pulse box contains the sensor: an IP67 plastic shell screwed to a black steel base plate. The geophone, the accelerometer and, on Pulse Cellular, the cellular antenna are all inside, connected and ready. You do not need to open it.
 
 Everything else connects to the connector end:
 
-![The Pulse connector end: an SMA socket for the GPS antenna, the status light, an M12 Ethernet socket and an M12 12 V DC connector, marked gps, eth and dc 12v. Pulse Cellular has no eth socket.](/img/products/grillo-pulse-connectors.webp)
+![The Pulse connector end: an SMA socket for the GNSS antenna, the status light, an M12 Ethernet socket and an M12 12 V DC connector, marked gps, eth and dc 12v. Pulse Cellular has no eth socket.](/img/products/grillo-pulse-connectors.webp)
 
 | Connector | Pulse Cellular | Pulse Ethernet |
 |---|---|---|
 | M12 4-pin, power (9–16 V DC in, 12 V nominal) | ✓ | ✓ |
-| SMA, GPS antenna | ✓ | ✓ |
+| SMA, GNSS antenna | ✓ | ✓ |
 | M12, Ethernet | | ✓ |
 
 The variant, Cellular or Ethernet, is on your order and on the enclosure label.
@@ -29,7 +29,7 @@ Accessories are listed separately on your order. If an item is not on your packi
 | Accessory | For | What it does |
 |---|---|---|
 | M12-to-DC power cable | Both variants | Connects the M12 power connector to a 12 V DC supply or solar kit |
-| GPS puck antenna | Both variants | Connects to the SMA GPS connector, for GPS timing |
+| GNSS puck antenna | Both variants | Connects to the SMA GNSS connector, for GNSS timing |
 | M12-to-Ethernet cable | Pulse Ethernet | Connects the M12 Ethernet connector to your network |
 | Solar kit for continuous recording | Both variants | Solar panel and battery for an off-grid sensor that records all the time |
 | Solar kit for triggered recording | Both variants | Solar panel and battery for an off-grid sensor that records on trigger, for example structural health monitoring |

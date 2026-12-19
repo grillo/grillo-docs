@@ -8,16 +8,16 @@ Un Grillo Pulse se envía como el sensor dentro de su caja. Los cables, las ante
 
 ## El sensor
 
-Cada caja de Pulse contiene el sensor: una carcasa de plástico IP68 atornillada a una placa base de acero negra. El geófono, el acelerómetro y, en Pulse Cellular, la antena celular están todos dentro, conectados y listos. No necesita abrirlo.
+Cada caja de Pulse contiene el sensor: una carcasa de plástico IP67 atornillada a una placa base de acero negra. El geófono, el acelerómetro y, en Pulse Cellular, la antena celular están todos dentro, conectados y listos. No necesita abrirlo.
 
 Todo lo demás se conecta en el extremo de los conectores:
 
-![El extremo de los conectores de Pulse: una toma SMA para la antena GPS, la luz de estado, una toma Ethernet M12 y un conector M12 de 12 V CC, marcados gps, eth y dc 12v. Pulse Cellular no tiene la toma eth.](/img/products/grillo-pulse-connectors.webp)
+![El extremo de los conectores de Pulse: una toma SMA para la antena GNSS, la luz de estado, una toma Ethernet M12 y un conector M12 de 12 V CC, marcados gps, eth y dc 12v. Pulse Cellular no tiene la toma eth.](/img/products/grillo-pulse-connectors.webp)
 
 | Conector | Pulse Cellular | Pulse Ethernet |
 |---|---|---|
 | M12 de 4 pines, alimentación (entrada de 9–16 V CC, 12 V nominales) | ✓ | ✓ |
-| SMA, antena GPS | ✓ | ✓ |
+| SMA, antena GNSS | ✓ | ✓ |
 | M12, Ethernet | | ✓ |
 
 La versión, Cellular o Ethernet, figura en su pedido y en la etiqueta de la caja.
@@ -29,7 +29,7 @@ Los accesorios figuran por separado en su pedido. Si un artículo no está en su
 | Accesorio | Para | Función |
 |---|---|---|
 | Cable de alimentación M12 a CC | Ambas versiones | Conecta el conector de alimentación M12 a una fuente de 12 V CC o a un kit solar |
-| Antena GPS tipo disco | Ambas versiones | Se conecta al conector GPS SMA, para la sincronización GPS |
+| Antena GNSS tipo disco | Ambas versiones | Se conecta al conector GNSS SMA, para la sincronización GNSS |
 | Cable M12 a Ethernet | Pulse Ethernet | Conecta el conector Ethernet M12 a su red |
 | Kit solar para registro continuo | Ambas versiones | Panel solar y batería para un sensor autónomo que registra todo el tiempo |
 | Kit solar para registro por disparo | Ambas versiones | Panel solar y batería para un sensor autónomo que registra al activarse un disparo, por ejemplo en la monitorización de la salud estructural |

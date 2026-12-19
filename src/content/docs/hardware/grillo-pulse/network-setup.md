@@ -10,7 +10,7 @@ Each Pulse uses one connection, set by its variant. Check your order or the encl
 
 Pulse Cellular connects over LTE. If your order includes a Grillo SIM, Grillo fits and sets it up, and you do not need to enter an APN or any other setting.
 
-1. Screw the GPS puck antenna onto the SMA socket marked `gps`. The cellular antenna is built in, so there is nothing else to fit.
+1. Screw the GNSS puck antenna onto the SMA socket marked `gps`. The cellular antenna is built in, so there is nothing else to fit.
 2. Check there is mobile coverage at the installation point.
 3. Connect 12 V DC to the M12 power connector, using the M12-to-DC power cable.
 
@@ -21,8 +21,8 @@ The first connection can take up to 5 minutes. See [Cellular and SIM](/hardware/
 Pulse Ethernet connects to a wired 10/100 network.
 
 1. Connect the M12-to-Ethernet cable to the M12 Ethernet connector and tighten it fully. Connect the other end to your network.
-2. To use GPS timing, screw the GPS puck antenna onto the SMA GPS connector.
-3. Connect 12 V DC to the M12 power connector, using the M12-to-DC power cable.
+2. To use GNSS timing, screw the GNSS puck antenna onto the SMA GNSS connector.
+3. Connect 12 V DC to the M12 power connector, using the M12-to-DC power cable. If your Pulse Ethernet has the PoE option, you can instead power it over its network cable from a PoE switch or injector.
 
 The network must:
 

@@ -15,7 +15,7 @@ Prefer a location that is:
 - Away from machinery, pumps, HVAC equipment, doors, roads, and foot traffic
 - Protected from flooding, standing water, impact, tampering, and cable strain
 - Accessible for maintenance
-- Suitable for the connection: mobile coverage for Pulse Cellular (its antenna is inside the shell, so not inside a metal box), or a network cable for Pulse Ethernet, and a clear view of the sky for the GPS antenna
+- Suitable for the connection: mobile coverage for Pulse Cellular (its antenna is inside the shell, so not inside a metal box), or a network cable for Pulse Ethernet, and a clear view of the sky for the GNSS antenna
 
 Record unavoidable sources of environmental noise.
 
@@ -43,7 +43,7 @@ Bolt the steel base plate flat to a horizontal surface, shell up. It has two 5.5
 
 ## Power and weatherproofing
 
-- Power the sensor with 9–16 V DC (12 V nominal) through its M12 power connector.
+- Power the sensor with 9–16 V DC (12 V nominal) through its M12 power connector, or, on Pulse Ethernet with the PoE option, over its Ethernet cable.
 - Do not open or modify the sensor unless Grillo Support asks you to.
 - Make sure every M12 and SMA connector is fully tightened.
 - Fit a cap on any socket you do not use, and check the strain relief before applying power.

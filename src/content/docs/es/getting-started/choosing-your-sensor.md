@@ -7,21 +7,21 @@ title: Cómo elegir su sensor
 | Qué mide | Sismos, de leves a fuertes | Sacudidas fuertes del suelo | Movimientos lentos del terreno |
 | Sensores | Geófono vertical y acelerómetro de tres ejes | Acelerómetro de tres ejes | GNSS RTK y acelerómetro de bajo consumo para detectar movimiento |
 | Conectividad | Red móvil o Ethernet, según la variante | Ethernet o Wi-Fi | LTE en la base. Los receptores móviles usan una red de radio en malla. |
-| Sincronización | GPS o tiempo de red (NTP) | Tiempo de red (NTP) | GPS (GNSS) |
-| Alimentación | Entrada de 12 V CC. En sitios sin red eléctrica, kit solar con panel y batería. | USB-C, 5 V | Batería interna con entrada solar |
+| Sincronización | GNSS o tiempo de red (NTP) | Tiempo de red (NTP) | GPS (GNSS) |
+| Alimentación | Entrada de 12 V CC, o PoE como opción en la versión Ethernet. En sitios sin red eléctrica, kit solar con panel y batería. | USB-C, 5 V | Batería interna con entrada solar |
 | Mediciones | Continuas en tiempo real o activadas por sacudidas | Continuas en tiempo real | Cada 6 horas |
 | Datos en el panel | Estado, formas de onda y disparos o detección de sismos, según el [plan](/es/dashboard/plans) | Estado, formas de onda y detección de sismos, según el [plan](/es/dashboard/plans) | Desplazamiento en mm, estado, exportaciones y archivos GNSS sin procesar |
-| Actualizaciones de firmware | A cargo de Grillo por ahora | De forma remota desde Grillo Cloud | De forma remota |
+| Actualizaciones de firmware | De forma remota, a cargo de Grillo | De forma remota desde Grillo Cloud | De forma remota |
 | Sitio típico | Estaciones de campo y sitios remotos | Edificios y sitios con conexión eléctrica y de red | Laderas y terraplenes |
 | Panel | [Grillo Cloud](/es/dashboard) | [Grillo Cloud](/es/dashboard) | [Grillo Cloud](/es/dashboard/landslide), plan Landslide |
 
 ## Grillo Pulse
 
-![Grillo Pulse: una carcasa de plástico naranja sobre una placa base de acero negra, con sus tomas de GPS, Ethernet y 12 V CC en un extremo](/img/products/grillo-pulse.webp)
+![Grillo Pulse: una carcasa de plástico naranja sobre una placa base de acero negra, con sus tomas de GNSS, Ethernet y 12 V CC en un extremo](/img/products/grillo-pulse.webp)
 
 Elija Pulse para una red sísmica que deba registrar tanto sismos leves como fuertes. Use la variante móvil para sitios sin red cableada o la variante Ethernet para sitios con esa conexión.
 
-Pulse tiene una sola entrada de alimentación de 12 V CC. No tiene panel solar ni batería integrados. En un sitio sin red eléctrica, aliméntelo con un kit solar de Grillo o con un controlador de carga solar y una batería que suministren 12 V CC.
+Pulse se alimenta con 12 V CC, y la versión Ethernet también puede alimentarse por su cable de red (PoE), como opción. No tiene panel solar ni batería integrados. En un sitio sin red eléctrica, aliméntelo con un kit solar de Grillo o con un controlador de carga solar y una batería que suministren 12 V CC.
 
 [Instalar un Grillo Pulse →](/es/hardware/grillo-pulse)
 

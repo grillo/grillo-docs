@@ -8,16 +8,16 @@ Un Grillo Pulse est livré sous la forme du capteur dans son boîtier. Les câbl
 
 ## Le capteur
 
-Chaque boîte Pulse contient le capteur : une coque en plastique IP68 vissée sur une plaque de base en acier noir. Le géophone, l'accéléromètre et, sur Pulse Cellular, l'antenne cellulaire se trouvent tous à l'intérieur, branchés et prêts. Vous n'avez pas besoin de l'ouvrir.
+Chaque boîte Pulse contient le capteur : une coque en plastique IP67 vissée sur une plaque de base en acier noir. Le géophone, l'accéléromètre et, sur Pulse Cellular, l'antenne cellulaire se trouvent tous à l'intérieur, branchés et prêts. Vous n'avez pas besoin de l'ouvrir.
 
 Tout le reste se branche côté connecteurs :
 
-![Le côté connecteurs du Pulse : une prise SMA pour l'antenne GPS, le voyant d'état, une prise Ethernet M12 et un connecteur 12 V CC M12, marqués gps, eth et dc 12v. Pulse Cellular n'a pas de prise eth.](/img/products/grillo-pulse-connectors.webp)
+![Le côté connecteurs du Pulse : une prise SMA pour l'antenne GNSS, le voyant d'état, une prise Ethernet M12 et un connecteur 12 V CC M12, marqués gps, eth et dc 12v. Pulse Cellular n'a pas de prise eth.](/img/products/grillo-pulse-connectors.webp)
 
 | Connecteur | Pulse Cellular | Pulse Ethernet |
 |---|---|---|
 | M12 à 4 broches, alimentation (entrée 9–16 V CC, 12 V nominal) | ✓ | ✓ |
-| SMA, antenne GPS | ✓ | ✓ |
+| SMA, antenne GNSS | ✓ | ✓ |
 | M12, Ethernet | | ✓ |
 
 La version, Cellular ou Ethernet, figure sur votre commande et sur l'étiquette du boîtier.
@@ -29,7 +29,7 @@ Les accessoires sont indiqués séparément sur votre commande. Si un article ne
 | Accessoire | Pour | Fonction |
 |---|---|---|
 | Câble d'alimentation M12 vers CC | Les deux versions | Relie le connecteur d'alimentation M12 à une alimentation 12 V CC ou à un kit solaire |
-| Antenne GPS (palet) | Les deux versions | Se branche sur le connecteur GPS SMA, pour la synchronisation GPS |
+| Antenne GNSS (palet) | Les deux versions | Se branche sur le connecteur GNSS SMA, pour la synchronisation GNSS |
 | Câble M12 vers Ethernet | Pulse Ethernet | Relie le connecteur Ethernet M12 à votre réseau |
 | Kit solaire pour enregistrement continu | Les deux versions | Panneau solaire et batterie pour un capteur autonome qui enregistre en permanence |
 | Kit solaire pour enregistrement sur déclenchement | Les deux versions | Panneau solaire et batterie pour un capteur autonome qui enregistre sur déclenchement, par exemple pour la surveillance de l'état des structures |

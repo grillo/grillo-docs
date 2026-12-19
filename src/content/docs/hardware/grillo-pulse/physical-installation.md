@@ -43,7 +43,7 @@ Bolt the steel base plate flat to a horizontal surface, shell up. It has two 5.5
 
 ## Power and weatherproofing
 
-- Power the sensor with 9–16 V DC (12 V nominal) through its M12 power connector.
+- Power the sensor with 9–16 V DC (12 V nominal) through its M12 power connector, or, on Pulse Ethernet with the PoE option, over its Ethernet cable.
 - Do not open or modify the sensor unless Grillo Support asks you to.
 - Make sure every M12 and SMA connector is fully tightened.
 - Fit a cap on any socket you do not use, and check the strain relief before applying power.

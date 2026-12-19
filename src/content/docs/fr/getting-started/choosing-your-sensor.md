@@ -8,10 +8,10 @@ title: Choisir votre capteur
 | Capteurs | Géophone vertical et accéléromètre à trois axes | Accéléromètre à trois axes | GNSS RTK et accéléromètre basse consommation pour détecter les mouvements |
 | Connectivité | Réseau mobile ou Ethernet selon la version | Ethernet ou Wi-Fi | LTE pour la base. Les mobiles utilisent un réseau radio maillé. |
 | Synchronisation horaire | GNSS ou heure réseau (NTP) | Heure réseau (NTP) | GPS (GNSS) |
-| Alimentation | Entrée 12 V CC. Fonctionnement autonome avec un kit solaire (panneau et batterie). | USB-C, 5 V | Batterie interne avec entrée solaire |
+| Alimentation | Entrée 12 V CC, ou PoE en option sur la version Ethernet. Fonctionnement autonome avec un kit solaire (panneau et batterie). | USB-C, 5 V | Batterie interne avec entrée solaire |
 | Mesures | En continu et en temps réel, ou déclenchées par des secousses | En continu et en temps réel | Toutes les 6 heures |
 | Données dans le tableau de bord | État, formes d’onde et déclenchements ou détection des séismes, selon le [forfait](/fr/dashboard/plans) | État, formes d’onde et détection des séismes, selon le [forfait](/fr/dashboard/plans) | Déplacement en mm, état, exports, fichiers GNSS bruts |
-| Mises à jour du micrologiciel | Par Grillo pour l’instant | À distance depuis Grillo Cloud | À distance |
+| Mises à jour du micrologiciel | À distance, par Grillo | À distance depuis Grillo Cloud | À distance |
 | Site type | Stations de terrain et sites isolés | Bâtiments et sites raccordés au secteur et à un réseau | Pentes et talus |
 | Tableau de bord | [Grillo Cloud](/fr/dashboard) | [Grillo Cloud](/fr/dashboard) | [Grillo Cloud](/fr/dashboard/landslide), forfait Landslide |
 
@@ -21,7 +21,7 @@ title: Choisir votre capteur
 
 Choisissez Pulse pour un réseau sismique qui doit enregistrer les séismes faibles comme les plus forts. Installez la version mobile sur les sites sans réseau filaire ou la version Ethernet sur les sites qui en disposent.
 
-Pulse possède une seule entrée d’alimentation, en 12 V CC. Il ne comporte ni panneau solaire ni batterie intégrés. Sur un site hors réseau, alimentez-le avec un kit solaire Grillo ou avec votre propre régulateur de charge solaire et une batterie qui fournissent du 12 V CC.
+Pulse est alimenté en 12 V CC, et la version Ethernet peut aussi l’être par son câble réseau (PoE), en option. Il ne comporte ni panneau solaire ni batterie intégrés. Sur un site hors réseau, alimentez-le avec un kit solaire Grillo ou avec votre propre régulateur de charge solaire et une batterie qui fournissent du 12 V CC.
 
 [Installer un Grillo Pulse →](/fr/hardware/grillo-pulse)
 

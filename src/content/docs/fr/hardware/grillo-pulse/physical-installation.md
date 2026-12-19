@@ -43,7 +43,7 @@ Boulonnez la plaque de base en acier à plat sur une surface horizontale, coque 
 
 ## Alimentation et étanchéité
 
-- Alimentez le capteur en 9–16 V CC (12 V nominal) via son connecteur d'alimentation M12.
+- Alimentez le capteur en 9–16 V CC (12 V nominal) via son connecteur d'alimentation M12 ou, sur Pulse Ethernet avec l'option PoE, par son câble Ethernet.
 - N'ouvrez pas et ne modifiez pas le capteur, sauf à la demande du support Grillo.
 - Assurez-vous que chaque connecteur M12 et SMA est serré à fond.
 - Posez un capuchon sur chaque prise inutilisée et vérifiez les serre-câbles avant de mettre sous tension.

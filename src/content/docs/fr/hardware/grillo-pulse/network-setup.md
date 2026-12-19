@@ -22,7 +22,7 @@ Pulse Ethernet se connecte à un réseau filaire 10/100.
 
 1. Branchez le câble M12 vers Ethernet sur le connecteur Ethernet M12 et serrez-le à fond. Branchez l'autre extrémité sur votre réseau.
 2. Pour utiliser la synchronisation GNSS, vissez l'antenne GNSS (palet) sur le connecteur GNSS SMA.
-3. Branchez le 12 V CC sur le connecteur d'alimentation M12, à l'aide du câble d'alimentation M12 vers CC.
+3. Branchez le 12 V CC sur le connecteur d'alimentation M12, à l'aide du câble d'alimentation M12 vers CC. Si votre Pulse Ethernet a l'option PoE, vous pouvez plutôt l'alimenter par son câble réseau, depuis un commutateur ou un injecteur PoE.
 
 Le réseau doit :
 

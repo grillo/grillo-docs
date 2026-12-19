@@ -22,7 +22,7 @@ Pulse Ethernet connects to a wired 10/100 network.
 
 1. Connect the M12-to-Ethernet cable to the M12 Ethernet connector and tighten it fully. Connect the other end to your network.
 2. To use GNSS timing, screw the GNSS puck antenna onto the SMA GNSS connector.
-3. Connect 12 V DC to the M12 power connector, using the M12-to-DC power cable.
+3. Connect 12 V DC to the M12 power connector, using the M12-to-DC power cable. If your Pulse Ethernet has the PoE option, you can instead power it over its network cable from a PoE switch or injector.
 
 The network must:
 

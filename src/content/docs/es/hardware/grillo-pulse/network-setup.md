@@ -22,7 +22,7 @@ Pulse Ethernet se conecta a una red cableada 10/100.
 
 1. Conecte el cable M12 a Ethernet al conector Ethernet M12 y apriételo por completo. Conecte el otro extremo a su red.
 2. Para usar la sincronización GNSS, enrosque la antena GNSS tipo disco en el conector GNSS SMA.
-3. Conecte 12 V CC al conector de alimentación M12, con el cable de alimentación M12 a CC.
+3. Conecte 12 V CC al conector de alimentación M12, con el cable de alimentación M12 a CC. Si su Pulse Ethernet tiene la opción PoE, puede alimentarlo en su lugar por el cable de red, desde un switch o un inyector PoE.
 
 La red debe:
 

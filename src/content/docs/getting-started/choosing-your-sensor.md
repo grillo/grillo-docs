@@ -8,10 +8,10 @@ title: Choosing your sensor
 | Sensors | Vertical geophone and three-axis accelerometer | Three-axis accelerometer | RTK GNSS, plus a low-power accelerometer for motion detection |
 | Connectivity | Cellular or Ethernet, by variant | Ethernet or Wi-Fi | LTE at the base; rovers use a radio mesh |
 | Timing | GNSS, or network time (NTP) | Network time (NTP) | GPS (GNSS) |
-| Power | 12 V DC input; off-grid with a solar kit (panel and battery) | USB-C, 5 V | Internal battery with solar input |
+| Power | 12 V DC input, or PoE on the Ethernet variant as an optional extra; off-grid with a solar kit (panel and battery) | USB-C, 5 V | Internal battery with solar input |
 | Readings | Continuous in real time, or triggered by shaking | Continuous, in real time | Every 6 hours |
 | Data in the dashboard | Health, waveforms, and triggers or earthquake detection, by [plan](/dashboard/plans) | Health, waveforms, and earthquake detection, by [plan](/dashboard/plans) | Movement in mm, health, exports, raw GNSS files |
-| Firmware updates | By Grillo for now | Over the air from Grillo Cloud | Over the air |
+| Firmware updates | Over the air, by Grillo | Over the air from Grillo Cloud | Over the air |
 | Typical site | Field and remote stations | Buildings and sites with mains power and a network | Slopes and embankments |
 | Dashboard | [Grillo Cloud](/dashboard) | [Grillo Cloud](/dashboard) | [Grillo Cloud](/dashboard/landslide), Landslide plan |
 
@@ -21,7 +21,7 @@ title: Choosing your sensor
 
 Choose Pulse for a seismic network that needs to record small earthquakes as well as strong ones. Pick the cellular variant for sites without a wired network, or the Ethernet variant where you have one.
 
-Pulse has a single 12 V DC input. It has no built-in solar or battery: at an off-grid site, power it from a Grillo solar kit, or from your own solar charge controller and battery that supply 12 V DC.
+Pulse takes 12 V DC, and the Ethernet variant can also be powered over its network cable (PoE) as an optional extra. It has no built-in solar or battery: at an off-grid site, power it from a Grillo solar kit, or from your own solar charge controller and battery that supply 12 V DC.
 
 [Install a Grillo Pulse →](/hardware/grillo-pulse)
 

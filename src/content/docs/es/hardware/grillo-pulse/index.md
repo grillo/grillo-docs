@@ -4,23 +4,24 @@ title: Grillo Pulse
 
 Grillo Pulse es un sensor sísmico con dos sensores en una misma caja: un geófono para sismos pequeños y lejanos y un acelerómetro para sacudidas fuertes. Envía sus datos en tiempo real por red celular o Ethernet.
 
-:::caution[Aliméntelo solo con 12 V CC]
-Grillo Pulse funciona con 9–16 V CC (12 V nominales) a través de su conector de alimentación M12. Sus puertos USB solo transmiten datos y no pueden alimentar el sensor. No use los puertos USB, salvo que el soporte de Grillo se lo pida.
+:::caution[Aliméntelo con 12 V CC, no por USB]
+Grillo Pulse funciona con 9–16 V CC (12 V nominales) a través de su conector de alimentación M12 o, en Pulse Ethernet con la opción PoE, por su cable Ethernet. Sus puertos USB solo transmiten datos y no pueden alimentar el sensor. No use los puertos USB, salvo que el soporte de Grillo se lo pida.
 :::
 
 ## De un vistazo
 
 | | |
 |---|---|
-| Geófono | 4,5 Hz vertical, convertidor de 32 bits. Canal `EHZ`. |
-| Acelerómetro | MEMS triaxial. Canales `HNZ`, `HNN`, `HNE` a 125 muestras por segundo. |
-| Conectividad | **Pulse Cellular:** LTE Cat-1. **Pulse Ethernet:** Ethernet cableado 10/100 mediante un conector M12. |
-| Alimentación | 9–16 V CC (12 V nominales), a través del conector de alimentación M12 de 4 pines. Sin panel solar ni batería integrados. |
+| Geófono | 4,5 Hz vertical, convertidor de 32 bits, 100 muestras por segundo. Respuesta plana de 0,7 a 43 Hz tras la corrección. Canal `EHZ`. |
+| Acelerómetro | MEMS triaxial, ±2, ±4 o ±8 g, configurable de forma remota. Canales `HNZ`, `HNN`, `HNE` a 125 muestras por segundo. |
+| Conectividad | **Pulse Cellular:** LTE Cat 1, con respaldo 2G. **Pulse Ethernet:** Ethernet cableado 10/100 mediante un conector M12. |
+| Alimentación | 9–16 V CC (12 V nominales), a través del conector de alimentación M12 de 4 pines. Sin panel solar ni batería integrados. Pulse Ethernet también puede alimentarse por su cable Ethernet (PoE), como opción. |
 | Conectores | Alimentación M12 y antena GNSS SMA en ambas versiones, y además Ethernet M12 en Pulse Ethernet. Pulse Cellular tiene una antena celular integrada. Consulte [Contenido de la caja](/es/hardware/grillo-pulse/whats-in-the-box). |
 | Sincronización | GNSS, u hora de red (NTP) |
-| Caja | Carcasa de plástico IP67 sobre una placa base de acero, de 194 × 97 mm y 54,5 mm de alto. |
+| Caja | Carcasa de plástico IP67 sobre una placa base de acero, de 194 × 103 mm y 52,5 mm de alto. |
 | Luz de estado | En el extremo de los conectores. Consulte [Luz de estado](/es/hardware/grillo-pulse/troubleshooting#luz-de-estado). |
 | Se gestiona en | [Grillo Cloud](/es/dashboard) |
+| Ficha técnica | [Ficha técnica de Grillo Pulse (PDF, en inglés)](https://grillo.io/assets/datasheets/grillo-pulse-datasheet.pdf): umbral de detección, ruido propio, nivel de saturación y rango dinámico |
 
 ## Dos versiones
 
@@ -48,7 +49,7 @@ En Grillo Cloud:
 
 ## Alimentación autónoma
 
-Pulse tiene una sola entrada de alimentación: 12 V CC, en su conector de alimentación M12. No tiene panel solar ni batería integrados. Para un sitio sin red eléctrica, conecte un kit solar, es decir, un panel solar y una batería que suministran 12 V CC. Grillo ofrece dos:
+Pulse se alimenta con 12 V CC en su conector de alimentación M12. No tiene panel solar ni batería integrados. Para un sitio sin red eléctrica, conecte un kit solar, es decir, un panel solar y una batería que suministran 12 V CC. Grillo ofrece dos:
 
 - **Para registro continuo**, cuando el sensor registra y envía datos todo el tiempo.
 - **Para registro por disparo**, cuando el sensor registra al activarse un disparo, por ejemplo en la monitorización de la salud estructural.

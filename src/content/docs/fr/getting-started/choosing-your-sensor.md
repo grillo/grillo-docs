@@ -7,7 +7,7 @@ title: Choisir votre capteur
 | Mesure | Séismes, de faible à forte amplitude | Fortes secousses du sol | Déplacements lents du terrain |
 | Capteurs | Géophone vertical et accéléromètre à trois axes | Accéléromètre à trois axes | GNSS RTK et accéléromètre basse consommation pour détecter les mouvements |
 | Connectivité | Réseau mobile ou Ethernet selon la version | Ethernet ou Wi-Fi | LTE pour la base. Les mobiles utilisent un réseau radio maillé. |
-| Synchronisation horaire | GPS ou heure réseau (NTP) | Heure réseau (NTP) | GPS (GNSS) |
+| Synchronisation horaire | GNSS ou heure réseau (NTP) | Heure réseau (NTP) | GPS (GNSS) |
 | Alimentation | Entrée 12 V CC. Fonctionnement autonome avec un kit solaire (panneau et batterie). | USB-C, 5 V | Batterie interne avec entrée solaire |
 | Mesures | En continu et en temps réel, ou déclenchées par des secousses | En continu et en temps réel | Toutes les 6 heures |
 | Données dans le tableau de bord | État, formes d’onde et déclenchements ou détection des séismes, selon le [forfait](/fr/dashboard/plans) | État, formes d’onde et détection des séismes, selon le [forfait](/fr/dashboard/plans) | Déplacement en mm, état, exports, fichiers GNSS bruts |
@@ -17,7 +17,7 @@ title: Choisir votre capteur
 
 ## Grillo Pulse
 
-![Grillo Pulse : une coque en plastique orange sur une plaque de base en acier noir, avec ses prises GPS, Ethernet et 12 V CC à une extrémité](/img/products/grillo-pulse.webp)
+![Grillo Pulse : une coque en plastique orange sur une plaque de base en acier noir, avec ses prises GNSS, Ethernet et 12 V CC à une extrémité](/img/products/grillo-pulse.webp)
 
 Choisissez Pulse pour un réseau sismique qui doit enregistrer les séismes faibles comme les plus forts. Installez la version mobile sur les sites sans réseau filaire ou la version Ethernet sur les sites qui en disposent.
 

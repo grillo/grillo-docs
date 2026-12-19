@@ -57,7 +57,7 @@ Un Grillo One n'envoie de données sismiques qu'une fois associé et après avoi
 
 ### Où se trouve le voyant d'état du Pulse ?
 
-Côté connecteurs, à côté de la prise GPS. Voir [Voyant d'état](/fr/hardware/grillo-pulse/troubleshooting#voyant-détat) pour la signification de ses couleurs, et utilisez Grillo Cloud pour les détails.
+Côté connecteurs, à côté de la prise GNSS. Voir [Voyant d'état](/fr/hardware/grillo-pulse/troubleshooting#voyant-détat) pour la signification de ses couleurs, et utilisez Grillo Cloud pour les détails.
 
 ### J'ai un ancien Grillo One qui ne se connecte pas
 

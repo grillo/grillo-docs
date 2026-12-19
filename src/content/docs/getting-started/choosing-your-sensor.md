@@ -7,7 +7,7 @@ title: Choosing your sensor
 | Measures | Earthquakes, from small to strong | Strong ground shaking | Slow ground movement |
 | Sensors | Vertical geophone and three-axis accelerometer | Three-axis accelerometer | RTK GNSS, plus a low-power accelerometer for motion detection |
 | Connectivity | Cellular or Ethernet, by variant | Ethernet or Wi-Fi | LTE at the base; rovers use a radio mesh |
-| Timing | GPS, or network time (NTP) | Network time (NTP) | GPS (GNSS) |
+| Timing | GNSS, or network time (NTP) | Network time (NTP) | GPS (GNSS) |
 | Power | 12 V DC input; off-grid with a solar kit (panel and battery) | USB-C, 5 V | Internal battery with solar input |
 | Readings | Continuous in real time, or triggered by shaking | Continuous, in real time | Every 6 hours |
 | Data in the dashboard | Health, waveforms, and triggers or earthquake detection, by [plan](/dashboard/plans) | Health, waveforms, and earthquake detection, by [plan](/dashboard/plans) | Movement in mm, health, exports, raw GNSS files |
@@ -17,7 +17,7 @@ title: Choosing your sensor
 
 ## Grillo Pulse
 
-![Grillo Pulse: an orange plastic shell on a black steel base plate, with its GPS, Ethernet and 12 V DC sockets on one end](/img/products/grillo-pulse.webp)
+![Grillo Pulse: an orange plastic shell on a black steel base plate, with its GNSS, Ethernet and 12 V DC sockets on one end](/img/products/grillo-pulse.webp)
 
 Choose Pulse for a seismic network that needs to record small earthquakes as well as strong ones. Pick the cellular variant for sites without a wired network, or the Ethernet variant where you have one.
 

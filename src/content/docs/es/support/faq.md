@@ -57,7 +57,7 @@ Un Grillo One solo envía datos sísmicos después de ser vinculado y de recibir
 
 ### ¿Dónde está la luz de estado del Pulse?
 
-En el extremo de los conectores, junto a la toma GPS. Consulte [Luz de estado](/es/hardware/grillo-pulse/troubleshooting#luz-de-estado) para saber qué significan sus colores, y use Grillo Cloud para ver los detalles.
+En el extremo de los conectores, junto a la toma GNSS. Consulte [Luz de estado](/es/hardware/grillo-pulse/troubleshooting#luz-de-estado) para saber qué significan sus colores, y use Grillo Cloud para ver los detalles.
 
 ### Tengo un Grillo One antiguo que no se conecta
 

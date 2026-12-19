@@ -16,9 +16,9 @@ Grillo Pulse runs from 9–16 V DC (12 V nominal) through its M12 power connecto
 | Accelerometer | Three-axis MEMS. Channels `HNZ`, `HNN`, `HNE` at 125 samples per second. |
 | Connectivity | **Pulse Cellular:** LTE Cat-1. **Pulse Ethernet:** 10/100 wired Ethernet through an M12 connector. |
 | Power | 9–16 V DC (12 V nominal), through the M12 4-pin power connector. No built-in solar or battery. |
-| Connectors | M12 power and SMA GPS antenna on both variants, plus M12 Ethernet on Pulse Ethernet. Pulse Cellular has a built-in cellular antenna. See [What's in the Box](/hardware/grillo-pulse/whats-in-the-box). |
-| Timing | GPS, or network time (NTP) |
-| Enclosure | IP68 plastic shell on a steel base plate, 194 × 97 mm, 54.5 mm tall. |
+| Connectors | M12 power and SMA GNSS antenna on both variants, plus M12 Ethernet on Pulse Ethernet. Pulse Cellular has a built-in cellular antenna. See [What's in the Box](/hardware/grillo-pulse/whats-in-the-box). |
+| Timing | GNSS, or network time (NTP) |
+| Enclosure | IP67 plastic shell on a steel base plate, 194 × 97 mm, 54.5 mm tall. |
 | Status light | On the connector end. See [Status light](/hardware/grillo-pulse/troubleshooting#status-light). |
 | Managed in | [Grillo Cloud](/dashboard) |
 

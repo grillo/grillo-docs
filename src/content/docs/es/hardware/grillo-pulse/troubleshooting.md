@@ -8,7 +8,7 @@ Empiece por la luz de estado del extremo de los conectores y luego por Grillo Cl
 
 ## Luz de estado
 
-Grillo Pulse tiene una luz de estado en el extremo de los conectores, junto a la toma GPS. Muestra el estado del sensor por colores:
+Grillo Pulse tiene una luz de estado en el extremo de los conectores, junto a la toma GNSS. Muestra el estado del sensor por colores:
 
 | Luz | Significado |
 |---|---|

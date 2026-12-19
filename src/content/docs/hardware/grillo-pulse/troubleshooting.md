@@ -8,7 +8,7 @@ Start with the status light on the connector end, then Grillo Cloud. Do not open
 
 ## Status light
 
-Grillo Pulse has a status light on its connector end, next to the GPS socket. It shows the sensor's status in colour:
+Grillo Pulse has a status light on its connector end, next to the GNSS socket. It shows the sensor's status in colour:
 
 | Light | Meaning |
 |---|---|

@@ -15,7 +15,7 @@ Prefer a location that is:
 - Away from machinery, pumps, HVAC equipment, doors, roads, and foot traffic
 - Protected from flooding, standing water, impact, tampering, and cable strain
 - Accessible for maintenance
-- Suitable for the connection: mobile coverage for Pulse Cellular (its antenna is inside the shell, so not inside a metal box), or a network cable for Pulse Ethernet, and a clear view of the sky for the GPS antenna
+- Suitable for the connection: mobile coverage for Pulse Cellular (its antenna is inside the shell, so not inside a metal box), or a network cable for Pulse Ethernet, and a clear view of the sky for the GNSS antenna
 
 Record unavoidable sources of environmental noise.
 

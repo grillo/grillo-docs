@@ -57,7 +57,7 @@ A Grillo One only sends seismic data after it is claimed and has received its st
 
 ### Where is the Pulse status light?
 
-On the connector end, next to the GPS socket. See [Status light](/hardware/grillo-pulse/troubleshooting#status-light) for what its colours mean, and use Grillo Cloud for the details.
+On the connector end, next to the GNSS socket. See [Status light](/hardware/grillo-pulse/troubleshooting#status-light) for what its colours mean, and use Grillo Cloud for the details.
 
 ### I have an old Grillo One that will not connect
 

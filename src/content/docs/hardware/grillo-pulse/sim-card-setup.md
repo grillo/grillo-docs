@@ -36,7 +36,7 @@ The sensor sets its clock from the network once it connects. On cellular, the fi
 
 ## If it does not connect
 
-- Check that the GPS antenna is screwed onto the SMA socket marked `gps`, and that the sensor is not inside a metal box or cabinet.
+- Check that the GNSS antenna is screwed onto the SMA socket marked `gps`, and that the sensor is not inside a metal box or cabinet.
 - Check coverage at the site, or try somewhere with a stronger signal.
 - Disconnect the 12 V DC power, wait 30 seconds, and reconnect it.
 - Give it 5 minutes, then check Grillo Cloud.

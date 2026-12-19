@@ -11,7 +11,7 @@ Alimentez le capteur uniquement en 9–16 V CC (12 V nominal), via son connecteu
 ```mermaid
 flowchart TD
   A[1. Inspecter et noter] --> B[2. L'associer dans Grillo Cloud] --> D{3. Le connecter}
-  D -->|Pulse Cellular| E[Monter l'antenne GPS]
+  D -->|Pulse Cellular| E[Monter l'antenne GNSS]
   D -->|Pulse Ethernet| F[Brancher le câble Ethernet]
   E --> G[4. Mettre sous tension en 9–16 V CC]
   F --> G
@@ -42,7 +42,7 @@ Le capteur apparaît dans la liste avec l'état **not seen**. C'est normal tant 
 
 **Pulse Cellular**
 
-- [ ] Vissez l'antenne GPS (palet) sur la prise SMA marquée `gps`. L'antenne cellulaire est intégrée.
+- [ ] Vissez l'antenne GNSS (palet) sur la prise SMA marquée `gps`. L'antenne cellulaire est intégrée.
 - [ ] Vérifiez que vous avez une couverture mobile à l'endroit du test.
 
 Si Grillo a fourni la carte SIM, elle est déjà configurée ; il n'y a rien à paramétrer.
@@ -50,7 +50,7 @@ Si Grillo a fourni la carte SIM, elle est déjà configurée ; il n'y a rien à 
 **Pulse Ethernet**
 
 - [ ] Branchez le câble M12 vers Ethernet sur le connecteur Ethernet M12, et l'autre extrémité sur un port qui attribue les adresses automatiquement (DHCP).
-- [ ] Pour utiliser la synchronisation GPS, vissez l'antenne GPS (palet) sur le connecteur GPS SMA.
+- [ ] Pour utiliser la synchronisation GNSS, vissez l'antenne GNSS (palet) sur le connecteur GNSS SMA.
 - [ ] Assurez-vous que le réseau autorise l'UDP sortant sur les ports 5683 et 5684.
 
 ## 4. Mettre sous tension
@@ -60,7 +60,7 @@ Branchez le câble d'alimentation M12 vers CC sur le connecteur d'alimentation M
 - Pulse Ethernet est généralement en ligne en moins d'une minute.
 - Pulse Cellular peut mettre jusqu'à 5 minutes la première fois, le temps de s'enregistrer sur le réseau mobile et de régler son horloge.
 
-Observez le voyant d'état côté connecteurs, à côté de la prise GPS : voir [Voyant d'état](/fr/hardware/grillo-pulse/troubleshooting#voyant-détat). Confirmez ensuite dans Grillo Cloud.
+Observez le voyant d'état côté connecteurs, à côté de la prise GNSS : voir [Voyant d'état](/fr/hardware/grillo-pulse/troubleshooting#voyant-détat). Confirmez ensuite dans Grillo Cloud.
 
 ## 5. Vérifier Grillo Cloud
 

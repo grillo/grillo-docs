@@ -15,7 +15,7 @@ Prefiera una ubicación que esté:
 - Lejos de maquinaria, bombas, equipos de climatización, puertas, carreteras y zonas de paso
 - Protegida de inundaciones, agua estancada, golpes, manipulaciones y tensiones en los cables
 - Accesible para el mantenimiento
-- Adecuada para la conexión: cobertura móvil para Pulse Cellular (su antena está dentro de la carcasa, así que no dentro de una caja metálica), o un cable de red para Pulse Ethernet, y una vista despejada del cielo para la antena GPS
+- Adecuada para la conexión: cobertura móvil para Pulse Cellular (su antena está dentro de la carcasa, así que no dentro de una caja metálica), o un cable de red para Pulse Ethernet, y una vista despejada del cielo para la antena GNSS
 
 Anote las fuentes de ruido ambiental inevitables.
 

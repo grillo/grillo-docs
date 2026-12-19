@@ -16,9 +16,9 @@ Grillo Pulse funciona con 9–16 V CC (12 V nominales) a través de su conector 
 | Acelerómetro | MEMS triaxial. Canales `HNZ`, `HNN`, `HNE` a 125 muestras por segundo. |
 | Conectividad | **Pulse Cellular:** LTE Cat-1. **Pulse Ethernet:** Ethernet cableado 10/100 mediante un conector M12. |
 | Alimentación | 9–16 V CC (12 V nominales), a través del conector de alimentación M12 de 4 pines. Sin panel solar ni batería integrados. |
-| Conectores | Alimentación M12 y antena GPS SMA en ambas versiones, y además Ethernet M12 en Pulse Ethernet. Pulse Cellular tiene una antena celular integrada. Consulte [Contenido de la caja](/es/hardware/grillo-pulse/whats-in-the-box). |
-| Sincronización | GPS, u hora de red (NTP) |
-| Caja | Carcasa de plástico IP68 sobre una placa base de acero, de 194 × 97 mm y 54,5 mm de alto. |
+| Conectores | Alimentación M12 y antena GNSS SMA en ambas versiones, y además Ethernet M12 en Pulse Ethernet. Pulse Cellular tiene una antena celular integrada. Consulte [Contenido de la caja](/es/hardware/grillo-pulse/whats-in-the-box). |
+| Sincronización | GNSS, u hora de red (NTP) |
+| Caja | Carcasa de plástico IP67 sobre una placa base de acero, de 194 × 97 mm y 54,5 mm de alto. |
 | Luz de estado | En el extremo de los conectores. Consulte [Luz de estado](/es/hardware/grillo-pulse/troubleshooting#luz-de-estado). |
 | Se gestiona en | [Grillo Cloud](/es/dashboard) |
 
